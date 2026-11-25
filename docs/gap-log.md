@@ -21,6 +21,12 @@ Format: `date · phase · what happened · what the skill should encode`.
 - 2026-11-25 · acquire · Server filenames are semantically wrong for this corpus (`aer-2005.pdf` is the full report). Had to be asked by the owner what the naming convention was. → *Skill: state the canonical naming rule (`<series><year>_<part>_<lang>`) in step 1 and keep server names in the manifest only.*
 - 2026-11-25 · structure · Scans from the 2005 digitisation batch carry good OCR; the crude dictionary-hit score (0.37–0.49 across scans and born-digital alike) could not distinguish them from clean text, so it is a floor detector, not a quality ranking. Letter-spaced headings need a collapse regex before heading detection. → *Skill: keep the triage as a gate (text-less / noisy pages), and add the heading-collapse regex to the segmentation step.*
 
+- 2026-11-25 · structure · Scan headings are letter-spaced and broken across lines; line-wise matching and a letter-spacing regex both failed. What works: compare letters only (all spacing stripped) against the upper-case characters in the page head. → *Skill: ship this matcher; never match scan headings line by line.*
+- 2026-11-25 · structure · Chapter titles recur in running text and in the list of tables; a text-only detector mis-anchored 2005 chapters I/II and V/VI. Born-digital PDFs carry bookmarks that settle this exactly — check `doc.get_toc()` first. → *Skill: detector order bookmarks → font size → scan heuristic; anchors must be monotone in page order.*
+- 2026-11-25 · structure · Crosswalk titles must match the printed heading, not the TOC paraphrase ("Money and Credit" vs printed "Money, Credit and Capital Markets"); the first segmentation pass is also the crosswalk's proof-read. → *Skill: a MISSING anchor is first a crosswalk-title error, then a detector error.*
+- 2026-11-25 · structure · PyMuPDF blocks over-fragment (median 5 words): tables and chart labels. Tagging prose vs fragment by length, letter share and punctuation gives ~75 % prose-word yield on full reports. → *Skill: tag, don't drop; tables are data for the institutional layer.*
+- 2026-11-25 · structure · Modern Annual Report (2025) bookmarks number sections "1 –", "2 –" while the crosswalk used titles; the AER's untitled front essay ("At a crossroads…", p. 11) precedes Chapter I and is not in the crosswalk yet. → *Skill: harvest the bookmark outline into the crosswalk draft automatically for born-digital years.*
+
 ## Open gaps to watch
 
 - Segmentation of scans from TOC + running headers.

@@ -2,7 +2,7 @@
 
 ## Current status
 
-**Phase 0 (pilot) in progress.** Repo scaffolded and pushed 2026-11-25. Six pilot PDFs acquired, manifest and OCR triage done, crosswalk v0.1 drafted. Remaining: segmentation prototype, 1931 FR check, gate decision.
+**Phase 0 (pilot) in progress.** Repo scaffolded and pushed 2026-11-25. Six pilot PDFs acquired; manifest, OCR triage, crosswalk v0.1 and segmentation prototype done (paragraph table: 17,958 blocks, 4,331 prose). Remaining: 1931 FR check (blocked), gate decision by the owner.
 
 ## Phase 0 — Pilot (1931, 1961, 1986, 2005, 2025)
 
@@ -13,7 +13,7 @@
 - [x] Manifest with SHA-256 and page counts (`corpus/manifest.csv`)
 - [x] OCR triage run: all six "usable as is" (`corpus/triage/files.csv`)
 - [ ] Drafting-language check 1931 (EN vs FR) — FR edition not exposed on the new site; locate first
-- [ ] Segmentation prototype on 2005 and 1961
+- [x] Segmentation prototype: all 33 chapters anchored across the six files (`segment.py`; bookmarks → fonts → upper-case scan heuristic); prose/fragment tagging
 - [x] First crosswalk draft from the five tables of contents (`corpus/crosswalk/crosswalk_pilot.csv`)
 - [ ] Gate decision: OCR usable? crosswalk workable? language scope?
 
