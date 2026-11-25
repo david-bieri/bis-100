@@ -39,7 +39,7 @@ Requirements: Python 3.10+, `pymupdf`; Tesseract 5 with `eng fra deu` for re-OCR
 | Years | Pattern |
 |---|---|
 | 1931–1996 | `publ/arpdf/archive/arYYYY_{en,fr,de,it}.pdf` (scans with OCR layer) |
-| 1997–2017 | `publ/arpdf/arYYYY{e,f,g,i,s}.pdf`; chapters `arYYYYeN.pdf` |
+| 1997–2017 | `publications/aer-YYYY.pdf` = the full report (e.g. 2005: 233 pp); `publications/annual-report-YYYY.pdf` = activities/financial extract only (71 pp). Legacy `publ/arpdf/arYYYYe.pdf` redirects to HTML; chapter files `arYYYYeN.pdf` may still resolve |
 | 2018– | `publications/aer-YYYY.pdf` (economic) and `publications/annual-report-YYYY.pdf` (bank) |
 
-Note: `publications/annual-report-YYYY` for pre-2018 years serves only the activities/financial extract, not the full report.
+Rule: HEAD-check every URL with redirects followed and accept only a final `Content-Type: application/pdf`; bis.org retires PDF paths by redirecting them to HTML pages.

@@ -1,0 +1,41 @@
+year,part,chapter_no,chapter_title,category,notes
+1931,full,,Letter of transmittal (whole report; no chapters),bank_activities,"First report is a 36-page letter: deposits & investments, trustee/agent functions, balance sheet; no economic survey yet"
+1931,full,,Annexes I–V (shareholders; balance sheet; P&L),financial_statements,
+1961,full,,Introduction,intro_conclusion,
+1961,full,Part I,Problems of Economic and Financial Policy in 1960-61,world_economy,"Policy-problems essay; doctrinal voice sits here and in Conclusion (Jacobsson era just ended; Gilbert from 1960)"
+1961,full,II.I,The Formation and Use of the National Product,world_economy,
+1961,full,II.II,Money and Credit,monetary_policy,
+1961,full,II.III,Domestic and World-Market Prices,world_economy,
+1961,full,II.IV,World Trade and Payments,capital_flows_debt,
+1961,full,II.V,"Gold, Reserves and Foreign Exchange",ims_exchange_rates,
+1961,full,II.VI,The European Monetary Agreement,ims_exchange_rates,
+1961,full,Part III,Activities of the Bank,bank_activities,"Includes changes in Board and Executive Officers"
+1961,full,,Conclusion,intro_conclusion,
+1961,full,,Balance sheet and P&L,financial_statements,
+1986,full,,Introduction,intro_conclusion,
+1986,full,I,A Favourable Balance,intro_conclusion,"Chapter I is the Introduction essay (Lamfalussy era)"
+1986,full,II,Economic Recovery and the Changing Policy Mix,world_economy,
+1986,full,III,International Trade and Payments,capital_flows_debt,
+1986,full,IV,Financial Market Trends,financial_markets,
+1986,full,V,International Financial Markets,financial_markets,"International banking sector — proto financial-stability material"
+1986,full,VI,Monetary Policy: Intermediate Targets and Operating Procedures,monetary_policy,
+1986,full,VII,The International Monetary System,ims_exchange_rates,
+1986,full,VIII,Activities of the Bank,bank_activities,
+1986,full,,Conclusion,intro_conclusion,
+1986,full,,Balance Sheet and P&L,financial_statements,
+2005,full,I,"Introduction: so far, so good",intro_conclusion,"White era; Knight GM"
+2005,full,II,The global economy,world_economy,
+2005,full,III,Issues in emerging market economies,world_economy,
+2005,full,IV,Monetary policy in the advanced industrial economies,monetary_policy,
+2005,full,V,Foreign exchange markets,ims_exchange_rates,
+2005,full,VI,Financial markets,financial_markets,
+2005,full,VII,The financial sector,banking_stability,
+2005,full,VIII,Conclusion: how might imbalances be fixed?,intro_conclusion,
+2005,full,,"Organisation, governance and activities",bank_activities,"Also issued separately as publications/annual-report-2005.pdf (71 pp)"
+2005,full,,Board of Directors and senior officials; Financial statements,governance,"Split governance vs financial_statements at segmentation"
+2025,aer,I,Sustaining stability amid uncertainty and fragmentation,intro_conclusion,"AER Ch. I is the Introduction/Conclusion equivalent post-2018"
+2025,aer,II,Financial conditions in a changing global financial system,financial_markets,
+2025,aer,III,The next-generation monetary and financial system,banking_stability,"Tokenisation/CBDC — new category candidate: innovation"
+2025,bank,,Promoting global monetary and financial stability; In-depth analysis; Promoting international cooperation; The bank for central banks; Digital innovation; The way we work,bank_activities,"Six narrative sections (pp. 13–146)"
+2025,bank,,Governance and organisation,governance,
+2025,bank,,Financial results and profit allocation; Financial statements,financial_statements,

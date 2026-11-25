@@ -2,19 +2,19 @@
 
 ## Current status
 
-**Phase 0 (pilot) in progress.** Repo scaffolded 2026-11-25. Scripts in place; pilot PDFs not yet downloaded (network allowlist blocks bis.org from Claude's shells).
+**Phase 0 (pilot) in progress.** Repo scaffolded and pushed 2026-11-25. Six pilot PDFs acquired, manifest and OCR triage done, crosswalk v0.1 drafted. Remaining: segmentation prototype, 1931 FR check, gate decision.
 
 ## Phase 0 — Pilot (1931, 1961, 1986, 2005, 2025)
 
 - [x] Research plan written (`docs/plan.md`)
 - [x] URL regimes verified for all four eras
 - [x] `fetch_pilot.py` and `ocr_triage.py` written
-- [ ] Pilot PDFs in `corpus/raw/<year>/` (manual browser download, or allowlist bis.org)
-- [ ] Manifest with SHA-256 and page counts
-- [ ] OCR triage run; verdict per file
-- [ ] Drafting-language check 1931 (EN vs FR)
-- [ ] Segmentation prototype on 2005 (chapter files) and 1961 (scan)
-- [ ] First crosswalk draft from the five tables of contents
+- [x] Pilot PDFs in `corpus/raw/<year>/` (owner's browser; bis.org blocked from Claude's shells)
+- [x] Manifest with SHA-256 and page counts (`corpus/manifest.csv`)
+- [x] OCR triage run: all six "usable as is" (`corpus/triage/files.csv`)
+- [ ] Drafting-language check 1931 (EN vs FR) — FR edition not exposed on the new site; locate first
+- [ ] Segmentation prototype on 2005 and 1961
+- [x] First crosswalk draft from the five tables of contents (`corpus/crosswalk/crosswalk_pilot.csv`)
 - [ ] Gate decision: OCR usable? crosswalk workable? language scope?
 
 ## Decisions pending from the owner
@@ -25,7 +25,7 @@
 
 ## Blocked
 
-- Downloads from bis.org (see DECISIONS ADR-003).
+- Full-series download still needs `www.bis.org` on the org allowlist, or an owner-side script (ADR-003). Non-English scans: location unknown after the site migration.
 
 ## Next phases
 

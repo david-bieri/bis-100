@@ -24,3 +24,8 @@
 **Status:** Accepted (2026-11-25)
 **Decision:** The chapter crosswalk lives in `corpus/crosswalk/` as editable tables; OCR choices, segmentation rules and codebook versions are recorded in `docs/corpus-notes.md`.
 **Rationale:** The crosswalk is an interpretive artefact the book's critics should be able to contest; it must be visible.
+
+## ADR-006 — Canonical file names, provenance in the manifest
+**Status:** Accepted (2026-11-25)
+**Decision:** Raw files are named `arYYYY_<part>_<lang>.pdf` with part ∈ {full, aer, bank}; derived files keep the stem. The server's filename, URL, SHA-256 and fetch time live in `corpus/manifest.csv`.
+**Rationale:** bis.org's own names are misleading (its `aer-2005.pdf` is the full 75th Annual Report; `annual-report-2005.pdf` is a 71-page extract) and have changed once already in the site migration; a stable local name decouples the corpus from the CMS.

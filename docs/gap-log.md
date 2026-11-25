@@ -15,6 +15,12 @@ Format: `date · phase · what happened · what the skill should encode`.
 - 2026-11-25 · structure · Workspace lacked PyMuPDF; Tesseract 5 present (eng, fra, deu). → *Skill: toolchain check as step 0.*
 - 2026-11-25 · repo · Repo had to be scaffolded to the owner's house conventions (CLAUDE.md, README, PROGRESS, DECISIONS, SESSION_NOTES) before any corpus work. → *Skill: `serial-corpus` ships a repo template with these files and the corpus layout; `core:session-handover` owns SESSION_NOTES.*
 
+- 2026-11-25 · acquire · Second URL correction: for 1997–2017 the legacy `publ/arpdf/arYYYYe.pdf` redirects to an HTML page; the full report is `publications/aer-YYYY.pdf` (2005: 233 pp) and `publications/annual-report-YYYY.pdf` is the 71-page activities extract. PowerShell's `Invoke-WebRequest` loop stopped at the first 404 without try/catch. → *Skill: HEAD-check with redirects followed, accept only final `application/pdf`; browser-side download snippets must be per-URL fault-tolerant and print ok/FAIL per file.*
+
+- 2026-11-25 · acquire · Third URL correction: the whole `publ/arpdf/archive/` tree is gone; search engines and WebFetch still return the dead paths (stale index/cache), so "URL verified by search" is not verification. The listing page `about/annual-report` carries the real per-year slug, which for 1931 is `202609-guidelines-bis-1st-annual-report`. → *Skill: build the manifest from the institution's own listing page, never from templated or search-indexed URLs; verify with a HEAD from the same network that will download.*
+- 2026-11-25 · acquire · Server filenames are semantically wrong for this corpus (`aer-2005.pdf` is the full report). Had to be asked by the owner what the naming convention was. → *Skill: state the canonical naming rule (`<series><year>_<part>_<lang>`) in step 1 and keep server names in the manifest only.*
+- 2026-11-25 · structure · Scans from the 2005 digitisation batch carry good OCR; the crude dictionary-hit score (0.37–0.49 across scans and born-digital alike) could not distinguish them from clean text, so it is a floor detector, not a quality ranking. Letter-spaced headings need a collapse regex before heading detection. → *Skill: keep the triage as a gate (text-less / noisy pages), and add the heading-collapse regex to the segmentation step.*
+
 ## Open gaps to watch
 
 - Segmentation of scans from TOC + running headers.

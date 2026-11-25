@@ -1,0 +1,7 @@
+file,pages,pages_scanned_look,pages_no_text,median_chars,median_quality,p10_quality,verdict
+ar1931_full_en.pdf,36,36,1,1403,0.444,0.267,usable as is
+ar1961_full_en.pdf,195,195,0,2933,0.488,0.408,usable as is
+ar1986_full_en.pdf,200,200,0,3086,0.464,0.388,usable as is
+ar2005_full_en.pdf,233,0,7,2861,0.421,0.345,usable as is
+ar2025_aer_en.pdf,126,6,5,3110,0.373,0.301,usable as is
+ar2025_bank_en.pdf,262,27,18,1852,0.406,0.324,usable as is

@@ -39,7 +39,13 @@ def candidates(year: int, lang: str):
     if year <= 1996:
         items.append(("full", f"{BASE}/publ/arpdf/archive/ar{year}_{lang}.pdf"))
     elif year <= 2017:
-        items.append(("full", f"{BASE}/publ/arpdf/ar{year}{l1}.pdf"))
+        # verified 2005: publications/aer-2005.pdf is the full 233-page report;
+        # publications/annual-report-2005.pdf is only the 71-page activities extract;
+        # legacy publ/arpdf/arYYYYe.pdf now redirects to an HTML page.
+        if lang == "en":
+            items.append(("full", f"{BASE}/publications/aer-{year}.pdf"))
+            items.append(("activities-extract", f"{BASE}/publications/annual-report-{year}.pdf"))
+        items.append(("full-alt", f"{BASE}/publ/arpdf/ar{year}{l1}.pdf"))
     else:
         # verified 2025: publications/aer-2025.pdf (126 pp), publications/annual-report-2025.pdf (262 pp)
         items.append(("aer", f"{BASE}/publications/aer-{year}.pdf"))
@@ -51,12 +57,17 @@ def candidates(year: int, lang: str):
 
 
 def head_ok(url: str):
+    """HEAD the URL, follow redirects, accept only a final application/pdf.
+    bis.org redirects retired PDF paths to HTML pages, so Content-Type is the test."""
     req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             ctype = r.headers.get("Content-Type", "")
             clen = r.headers.get("Content-Length")
-            return r.status == 200 and "pdf" in ctype.lower(), ctype, int(clen) if clen else None
+            final = r.geturl()
+            ok = r.status == 200 and "pdf" in ctype.lower()
+            note = ctype if final == url else f"{ctype} (redirected to {final})"
+            return ok, note, int(clen) if clen else None
     except urllib.error.HTTPError as e:
         return False, f"HTTP {e.code}", None
     except Exception as e:  # noqa: BLE001
