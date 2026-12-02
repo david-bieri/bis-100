@@ -1,0 +1,11 @@
+local_path,url,fallback_url
+raw/2008/ar2008_full_en.pdf,https://www.bis.org/publications/aer-2008.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2008e.pdf
+raw/2009/ar2009_full_en.pdf,https://www.bis.org/publications/aer-2009.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2009e.pdf
+raw/2010/ar2010_full_en.pdf,https://www.bis.org/publications/aer-2010.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2010e.pdf
+raw/2011/ar2011_full_en.pdf,https://www.bis.org/publications/aer-2011.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2011e.pdf
+raw/2012/ar2012_full_en.pdf,https://www.bis.org/publications/aer-2012.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2012e.pdf
+raw/2013/ar2013_full_en.pdf,https://www.bis.org/publications/aer-2013.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2013e.pdf
+raw/2014/ar2014_full_en.pdf,https://www.bis.org/publications/aer-2014.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2014e.pdf
+raw/2015/ar2015_full_en.pdf,https://www.bis.org/publications/aer-2015.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2015e.pdf
+raw/2016/ar2016_full_en.pdf,https://www.bis.org/publications/aer-2016.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2016e.pdf
+raw/2017/ar2017_full_en.pdf,https://www.bis.org/publications/aer-2017.pdf,https://web.archive.org/web/2023id_/https://www.bis.org/publ/arpdf/ar2017e.pdf
