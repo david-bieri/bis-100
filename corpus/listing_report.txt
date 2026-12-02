@@ -1,0 +1,46 @@
+ar: 104 entries on https://www.bis.org/about/annual-report
+NO PDF on https://www.bis.org/publications/authors
+NO PDF on https://www.bis.org/publications/aer
+NO PDF on https://www.bis.org/publications/qr
+NO PDF on https://www.bis.org/publications/bulletin
+NO PDF on https://www.bis.org/publications/bis-paper
+NO PDF on https://www.bis.org/publications/working-paper
+NO PDF on https://www.bis.org/publications/research/open-tech
+aer: 18 entries on https://www.bis.org/publications/aer
+NO PDF on https://www.bis.org/publications/authors
+NO PDF on https://www.bis.org/publications/aer
+NO PDF on https://www.bis.org/publications/qr
+NO PDF on https://www.bis.org/publications/bulletin
+NO PDF on https://www.bis.org/publications/bis-paper
+NO PDF on https://www.bis.org/publications/working-paper
+NO PDF on https://www.bis.org/publications/research/open-tech
+year coverage (full/bank): 1931–2026, missing: [1957, 1958]
+DUPLICATE (2001, 'full'): ['https://www.bis.org/publications/annual-report-2001-0.pdf', 'https://www.bis.org/publications/annual-report-2001.pdf']
+DUPLICATE (2018, 'bank'): ['https://www.atlantafed.org/-/media/Project/Atlanta/FRBA/Documents/research/publication/working-paper/2026/08/03/11-mortgage-lock-in-review-of-the-literature.pdf', 'https://www.ecb.europa.eu//pub/pdf/scpwps/ecb.wp3266~e62e35205b.en.pdf', 'https://www.esrb.europa.eu//pub/pdf/wp/esrb.wp155.en.pdf', 'https://www.federalreserve.gov/econres/feds/files/2026053pap.pdf', 'https://www.federalreserve.gov/econres/feds/files/2026052pap.pdf', 'https://www.dallasfed.org/~/media/documents/research/papers/2026/wp2620.pdf', 'https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2026/wp26-36.pdf', 'https://www.frbsf.org/wp-content/uploads/wp2026-13.pdf', 'https://www.federalreserve.gov/econres/ifdp/files/ifdp1442.pdf', 'https://www.bis.org/publications/annual-report-2018.pdf']
+DUPLICATE (2026, 'bank'): ['https://www.bis.org/forum/research/review_research_sa.pdf', 'https://www.bis.org/publications/annual-report-2026.pdf']
+ODD SLUG 2026 bank: https://www.bis.org/publications/research
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+ODD SLUG 2018 bank: https://www.bis.org/publications/central-bank
+EXTRACT (not full report) 2007: https://www.bis.org/publications/annual-report-2007.pdf (80 pp)
+EXTRACT (not full report) 2006: https://www.bis.org/publications/annual-report-2006.pdf (74 pp)
+EXTRACT (not full report) 2005: https://www.bis.org/publications/annual-report-2005.pdf (71 pp)
+EXTRACT (not full report) 2004: https://www.bis.org/publications/annual-report-2004.pdf (62 pp)
+EXTRACT (not full report) 2003: https://www.bis.org/publications/annual-report-2003.pdf (58 pp)
+EXTRACT (not full report) 2002: https://www.bis.org/publications/annual-report-2002.pdf (39 pp)
+EXTRACT (not full report) 2001: https://www.bis.org/publications/annual-report-2001.pdf (36 pp)
+ODD SLUG 1952 full: https://www.bis.org/publications/bis-22nd-annual-report
+EXTRACT (not full report) 1946: https://www.bis.org/publications/annual-report-1946.pdf (69 pp)
+EXTRACT (not full report) 1936: https://www.bis.org/publications/annual-report-1936.pdf (96 pp)
+EXTRACT (not full report) 1935: https://www.bis.org/publications/annual-report-1935.pdf (93 pp)
+EXTRACT (not full report) 1934: https://www.bis.org/publications/annual-report-1934.pdf (82 pp)
+EXTRACT (not full report) 1933: https://www.bis.org/publications/annual-report-1933.pdf (80 pp)
+ODD SLUG 1932 full: https://www.bis.org/publications/annual-report-2026-0
+EXTRACT (not full report) 1932: https://www.bis.org/publications/annual-report-2026-0.pdf (68 pp)
+ODD SLUG 1931 full: https://www.bis.org/publications/202609-guidelines-bis-1st-annual-report

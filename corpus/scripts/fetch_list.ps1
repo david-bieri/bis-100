@@ -1,8 +1,10 @@
 # Download every row of corpus\download_list.csv into corpus\<local_path>, skipping files already present.
-# Run from the repo root:  powershell -ExecutionPolicy Bypass -File corpus\scripts\fetch_list.ps1
-$list = Import-Csv corpus\download_list.csv
+# Run from the repo root:  powershell -ExecutionPolicy Bypass -File corpus\scripts\fetch_list.ps1 [-ListPath corpus/download_gaps.csv]
+param([string]$ListPath = "corpus/download_list.csv")
+$rows = @(Import-Csv $ListPath)
+"reading $($rows.Count) rows from $ListPath"
 $ok = 0; $fail = 0
-foreach ($row in $list) {
+foreach ($row in $rows) {
   $dest = Join-Path "corpus" $row.local_path
   if (Test-Path $dest) { continue }
   New-Item -ItemType Directory -Force (Split-Path $dest) | Out-Null
