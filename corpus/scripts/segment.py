@@ -8,6 +8,15 @@ PyMuPDF text blocks. Writes corpus/text/paragraphs.csv (one row per paragraph) a
 corpus/text/chapters.csv (one row per chapter with page spans) and prints a QA table.
 
 Usage: python segment.py --root corpus [--years 2005 1961]
+
+Full-corpus mode (--auto): page spans come from corpus/crosswalk/chapters_auto.csv (written by
+toc_chapters.py), so no anchor search is needed and every file is covered, both editions and
+both volumes of the two-part years (2008-17 full + bank extract; 2018-26 AER + Annual Report).
+Writes one paragraph table per file, corpus/text/paragraphs/<file stem>.csv, and
+corpus/text/chapters_full.csv (one row per chapter with words, prose words and paragraphs).
+Pages before the first chapter (title, contents) are not emitted.
+
+Usage: python segment.py --root corpus --auto [--jobs 4] [--files ar1955_full_en.pdf ...]
 """
 import argparse
 import csv
@@ -15,6 +24,8 @@ import re
 from pathlib import Path
 
 import pymupdf
+
+from textlayer import page_blocks_fixed
 
 SPACED = re.compile(r"(?<=\b[A-Za-z]) (?=[A-Za-z]\b)")  # letter-spaced scan headings (applied repeatedly in norm)
 DOTS = re.compile(r"(\s?\.){3,}\s*\d*\s*$")               # TOC leader dots
@@ -70,7 +81,8 @@ def page_paragraphs(page):
     """Join PyMuPDF blocks into paragraphs; drop running headers/footers and page numbers."""
     out = []
     h = page.rect.height
-    for b in page.get_text("blocks"):
+    blocks, _ = page_blocks_fixed(page)   # letter-spaced OCR repaired (textlayer.py)
+    for b in blocks:
         x0, y0, x1, y1, text, *_ = b
         text = " ".join(text.split())
         if not text:
@@ -80,6 +92,11 @@ def page_paragraphs(page):
         if re.fullmatch(r"[—–\-\s]*\d{1,3}[—–\-\s]*", text):          # bare page number
             continue
         text = re.sub(r"(\w)- (\w)", r"\1\2", text)                      # de-hyphenate
+        # a block that stops mid-sentence and a next block that opens in lower case are one
+        # paragraph (letter-spaced scan pages come out of MuPDF in many small blocks)
+        if out and re.search(r"[A-Za-zÀ-ÿ,;\-]$", out[-1]) and re.match(r"[a-zà-ÿ(]", text):
+            out[-1] = re.sub(r"(\w)-$", r"\1", out[-1]) + ("" if out[-1].endswith("-") else " ") + text
+            continue
         out.append(text)
     return out
 
@@ -132,14 +149,81 @@ def segment(pdf: Path, chapters, toc_pages=6):
         return rows, chap_rows
 
 
+def segment_auto(job):
+    """Paragraph rows for one file, chapters given with explicit PDF page spans."""
+    pdf, chapters = job
+    rows, chap_rows = [], []
+    with pymupdf.open(pdf) as doc:
+        for ch in chapters:
+            if not ch["first_page"]:
+                chap_rows.append({**{k: ch[k] for k in CH_KEYS}, "paragraphs": 0, "words": 0, "prose_words": 0})
+                continue
+            a, b = int(ch["first_page"]) - 1, int(ch["last_page"])
+            n = w = pw = 0
+            for pno in range(a, b):
+                for j, para in enumerate(page_paragraphs(doc[pno])):
+                    k = block_kind(para)
+                    nw = len(para.split())
+                    rows.append({
+                        "year": ch["year"], "part": ch["part"], "lang": ch["lang"], "seq": ch["seq"],
+                        "chapter_no": ch["chapter_no"], "chapter_title": ch["chapter_title"],
+                        "chapter_kind": ch["kind"], "page": pno + 1, "para": j + 1,
+                        "words": nw, "kind": k, "text": para,
+                    })
+                    n += 1
+                    w += nw
+                    pw += nw if k == "prose" else 0
+            chap_rows.append({**{k: ch[k] for k in CH_KEYS}, "paragraphs": n, "words": w, "prose_words": pw})
+    return pdf, rows, chap_rows
+
+
+CH_KEYS = ["year", "part", "lang", "file", "seq", "chapter_no", "chapter_title", "kind",
+           "first_page", "last_page", "pages", "method", "check"]
+
+
+def main_auto(args):
+    from concurrent.futures import ProcessPoolExecutor
+    root = Path(args.root)
+    chapters = list(csv.DictReader(open(root / "crosswalk" / "chapters_auto.csv", encoding="utf-8")))
+    by_file = {}
+    for c in chapters:
+        if args.files and c["file"] not in args.files:
+            continue
+        by_file.setdefault(c["file"], []).append(c)
+    jobs = [(root / "raw" / cs[0]["year"] / f, cs) for f, cs in sorted(by_file.items())]
+    out = root / "text" / "paragraphs"
+    out.mkdir(parents=True, exist_ok=True)
+    all_chaps = []
+    with ProcessPoolExecutor(max_workers=max(1, args.jobs)) as ex:
+        for pdf, rows, chap_rows in ex.map(segment_auto, jobs):
+            all_chaps += chap_rows
+            if rows:
+                with open(out / (pdf.stem + ".csv"), "w", newline="", encoding="utf-8") as fh:
+                    w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+                    w.writeheader()
+                    w.writerows(rows)
+            body = sum(c["words"] for c in chap_rows if c["kind"] == "body")
+            prose = sum(c["prose_words"] for c in chap_rows if c["kind"] == "body")
+            print(f"{pdf.name:22s} {len(chap_rows):3d} ch {len(rows):6d} paras  body {body:7d} w  prose {prose:7d} w")
+    with open(root / "text" / "chapters_full.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(all_chaps[0].keys()))
+        w.writeheader()
+        w.writerows(all_chaps)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--root", required=True)
     ap.add_argument("--years", nargs="*", type=int)
+    ap.add_argument("--auto", action="store_true", help="full corpus from crosswalk/chapters_auto.csv")
+    ap.add_argument("--files", nargs="*")
+    ap.add_argument("--jobs", type=int, default=1)
     args = ap.parse_args()
+    if args.auto:
+        return main_auto(args)
     root = Path(args.root)
     cw = []
-    for f in sorted((root / "crosswalk").glob("*.csv")):
+    for f in sorted((root / "crosswalk").glob("crosswalk_*.csv")):
         cw += list(csv.DictReader(open(f, encoding="utf-8")))
     groups = {}
     for r in cw:

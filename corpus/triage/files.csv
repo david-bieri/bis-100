@@ -1,7 +1,146 @@
-file,pages,pages_scanned_look,pages_no_text,median_chars,median_quality,p10_quality,verdict
-ar1931_full_en.pdf,36,36,1,1403,0.444,0.267,usable as is
-ar1961_full_en.pdf,195,195,0,2933,0.488,0.408,usable as is
-ar1986_full_en.pdf,200,200,0,3086,0.464,0.388,usable as is
-ar2005_full_en.pdf,233,0,7,2861,0.421,0.345,usable as is
-ar2025_aer_en.pdf,126,6,5,3110,0.373,0.301,usable as is
-ar2025_bank_en.pdf,262,27,18,1852,0.406,0.324,usable as is
+file,year,part,lang,pages,pages_scanned_look,pages_no_text,median_chars,median_quality,p10_quality,spaced_pages_raw,spaced_pages_fixed,spaced_share_raw,spaced_share_fixed,verdict
+ar1931_full_en.pdf,1931,full,en,36,36,1,1402,0.441,0.267,1,0,0.028,0.017,usable as is
+ar1931_full_fr.pdf,1931,full,fr,37,37,2,1472,0.396,0.28,1,0,0.025,0.024,usable as is
+ar1932_full_en.pdf,1932,full,en,68,68,1,1653,0.474,0.278,1,1,0.021,0.019,usable as is
+ar1932_full_fr.pdf,1932,full,fr,76,76,1,1953,0.396,0.205,2,2,0.026,0.024,usable as is
+ar1933_full_en.pdf,1933,full,en,80,80,1,2746,0.504,0.262,22,1,0.119,0.014,usable after letter-spacing repair (textlayer.py)
+ar1933_full_fr.pdf,1933,full,fr,93,93,1,2402,0.418,0.25,0,0,0.018,0.017,usable as is
+ar1934_full_en.pdf,1934,full,en,82,82,1,3234,0.508,0.273,15,0,0.099,0.009,usable after letter-spacing repair (textlayer.py)
+ar1934_full_fr.pdf,1934,full,fr,100,100,1,2799,0.426,0.286,1,0,0.018,0.016,usable as is
+ar1935_full_en.pdf,1935,full,en,93,93,1,3194,0.509,0.352,1,0,0.016,0.008,usable as is
+ar1935_full_fr.pdf,1935,full,fr,117,117,1,2904,0.432,0.347,20,0,0.121,0.021,usable after letter-spacing repair (textlayer.py)
+ar1936_full_en.pdf,1936,full,en,96,96,1,3217,0.516,0.373,10,0,0.055,0.009,usable after letter-spacing repair (textlayer.py)
+ar1936_full_fr.pdf,1936,full,fr,122,122,1,2970,0.444,0.358,0,0,0.02,0.017,usable as is
+ar1937_full_en.pdf,1937,full,en,126,126,1,3047,0.516,0.401,11,0,0.046,0.012,usable as is
+ar1937_full_fr.pdf,1937,full,fr,150,150,1,2784,0.443,0.371,0,0,0.023,0.017,usable as is
+ar1938_full_en.pdf,1938,full,en,127,127,1,2788,0.507,0.397,11,0,0.06,0.013,usable as is
+ar1938_full_fr.pdf,1938,full,fr,154,154,1,2719,0.432,0.36,46,0,0.229,0.028,usable after letter-spacing repair (textlayer.py)
+ar1939_full_en.pdf,1939,full,en,147,147,2,2802,0.506,0.433,1,0,0.019,0.014,usable as is
+ar1939_full_fr.pdf,1939,full,fr,176,176,1,2672,0.434,0.389,2,0,0.032,0.019,usable as is
+ar1940_full_en.pdf,1940,full,en,163,163,1,2849,0.503,0.441,5,0,0.029,0.014,usable as is
+ar1940_full_fr.pdf,1940,full,fr,198,198,1,2732,0.425,0.374,47,0,0.206,0.025,usable after letter-spacing repair (textlayer.py)
+ar1941_full_en.pdf,1941,full,en,195,195,1,2865,0.495,0.438,1,0,0.023,0.016,usable as is
+ar1941_full_fr.pdf,1941,full,fr,241,241,1,2717,0.438,0.383,3,0,0.034,0.016,usable as is
+ar1942_full_en.pdf,1942,full,en,225,225,1,3150,0.495,0.445,1,1,0.019,0.014,usable as is
+ar1942_full_fr.pdf,1942,full,fr,275,275,1,2883,0.431,0.388,101,1,0.281,0.026,usable after letter-spacing repair (textlayer.py)
+ar1943_full_en.pdf,1943,full,en,332,332,1,3143,0.489,0.433,4,1,0.022,0.012,usable as is
+ar1943_full_fr.pdf,1943,full,fr,399,399,1,2918,0.433,0.38,186,3,0.326,0.028,usable after letter-spacing repair (textlayer.py)
+ar1944_full_en.pdf,1944,full,en,317,317,1,3177,0.48,0.416,7,1,0.031,0.015,usable as is
+ar1944_full_fr.pdf,1944,full,fr,381,381,1,2966,0.426,0.377,175,1,0.312,0.026,usable after letter-spacing repair (textlayer.py)
+ar1945_full_en.pdf,1945,full,en,163,163,1,3154,0.482,0.428,2,2,0.026,0.019,usable as is
+ar1945_full_fr.pdf,1945,full,fr,193,193,1,2942,0.415,0.365,70,2,0.26,0.025,usable after letter-spacing repair (textlayer.py)
+ar1946_full_en.pdf,1946,full,en,69,69,1,2942,0.481,0.429,3,0,0.043,0.016,usable as is
+ar1946_full_fr.pdf,1946,full,fr,82,82,1,2698,0.413,0.373,2,1,0.044,0.025,usable as is
+ar1947_full_en.pdf,1947,full,en,177,177,1,3072,0.486,0.424,75,2,0.308,0.026,usable after letter-spacing repair (textlayer.py)
+ar1947_full_fr.pdf,1947,full,fr,212,212,1,2823,0.423,0.372,77,1,0.263,0.026,usable after letter-spacing repair (textlayer.py)
+ar1948_full_en.pdf,1948,full,en,178,178,1,2878,0.497,0.413,7,2,0.083,0.018,usable as is
+ar1948_full_fr.pdf,1948,full,fr,211,211,2,2675,0.425,0.369,9,1,0.052,0.022,usable as is
+ar1949_full_en.pdf,1949,full,en,263,263,1,2974,0.496,0.419,111,1,0.32,0.027,usable after letter-spacing repair (textlayer.py)
+ar1949_full_fr.pdf,1949,full,fr,296,296,1,2857,0.418,0.361,111,0,0.274,0.032,usable after letter-spacing repair (textlayer.py)
+ar1950_full_en.pdf,1950,full,en,314,314,2,2843,0.492,0.407,8,2,0.061,0.021,usable as is
+ar1950_full_fr.pdf,1950,full,fr,345,345,1,2746,0.421,0.361,32,2,0.066,0.024,usable as is
+ar1951_full_en.pdf,1951,full,en,258,258,1,2862,0.501,0.424,9,1,0.065,0.025,usable as is
+ar1951_full_fr.pdf,1951,full,fr,285,285,1,2803,0.425,0.378,22,0,0.077,0.031,usable as is
+ar1952_full_en.pdf,1952,full,en,275,275,1,2987,0.504,0.414,148,1,0.365,0.029,usable after letter-spacing repair (textlayer.py)
+ar1952_full_fr.pdf,1952,full,fr,302,302,1,2858,0.419,0.361,139,1,0.32,0.038,usable after letter-spacing repair (textlayer.py)
+ar1953_full_en.pdf,1953,full,en,246,246,1,2753,0.506,0.431,16,0,0.086,0.025,usable as is
+ar1953_full_fr.pdf,1953,full,fr,267,267,1,2793,0.423,0.365,125,0,0.327,0.037,usable after letter-spacing repair (textlayer.py)
+ar1954_full_en.pdf,1954,full,en,241,241,1,2953,0.504,0.429,130,2,0.384,0.034,usable after letter-spacing repair (textlayer.py)
+ar1954_full_fr.pdf,1954,full,fr,266,266,1,2726,0.424,0.38,8,1,0.046,0.028,usable as is
+ar1955_full_en.pdf,1955,full,en,254,254,2,2778,0.502,0.431,10,1,0.072,0.03,usable as is
+ar1955_full_fr.pdf,1955,full,fr,275,275,0,2718,0.423,0.366,122,2,0.306,0.04,usable after letter-spacing repair (textlayer.py)
+ar1956_full_en.pdf,1956,full,en,242,242,0,2967,0.504,0.416,127,3,0.377,0.032,usable after letter-spacing repair (textlayer.py)
+ar1956_full_fr.pdf,1956,full,fr,265,265,0,2777,0.429,0.37,7,1,0.044,0.025,usable as is
+ar1957_full_en.pdf,1957,full,en,258,258,0,2682,0.497,0.414,15,3,0.064,0.031,usable as is
+ar1957_full_fr.pdf,1957,full,fr,289,289,0,2710,0.435,0.372,113,1,0.272,0.036,usable after letter-spacing repair (textlayer.py)
+ar1958_full_en.pdf,1958,full,en,240,240,0,2929,0.496,0.406,104,5,0.319,0.035,usable after letter-spacing repair (textlayer.py)
+ar1958_full_fr.pdf,1958,full,fr,276,276,0,2733,0.438,0.381,24,1,0.073,0.029,usable as is
+ar1959_full_en.pdf,1959,full,en,256,256,0,2817,0.497,0.413,17,4,0.07,0.028,usable as is
+ar1959_full_fr.pdf,1959,full,fr,300,300,0,2767,0.437,0.364,28,3,0.077,0.028,usable as is
+ar1960_full_en.pdf,1960,full,en,203,203,0,2984,0.497,0.398,88,4,0.328,0.035,usable after letter-spacing repair (textlayer.py)
+ar1960_full_fr.pdf,1960,full,fr,243,243,0,2810,0.43,0.363,87,3,0.254,0.038,usable after letter-spacing repair (textlayer.py)
+ar1961_full_en.pdf,1961,full,en,195,195,0,2928,0.489,0.421,12,3,0.069,0.037,usable as is
+ar1962_full_en.pdf,1962,full,en,190,190,0,2904,0.487,0.416,76,4,0.29,0.037,usable after letter-spacing repair (textlayer.py)
+ar1963_full_en.pdf,1963,full,en,183,183,0,2896,0.496,0.406,11,1,0.046,0.014,usable as is
+ar1964_full_en.pdf,1964,full,en,176,176,0,2907,0.496,0.38,61,1,0.257,0.018,usable after letter-spacing repair (textlayer.py)
+ar1965_full_en.pdf,1965,full,en,177,177,0,2962,0.493,0.387,13,3,0.05,0.015,usable as is
+ar1966_full_en.pdf,1966,full,en,186,186,0,3043,0.493,0.327,52,5,0.199,0.025,usable after letter-spacing repair (textlayer.py)
+ar1967_full_en.pdf,1967,full,en,187,187,0,2945,0.497,0.324,15,4,0.06,0.017,usable as is
+ar1968_full_en.pdf,1968,full,en,197,197,0,3048,0.496,0.378,62,1,0.222,0.016,usable after letter-spacing repair (textlayer.py)
+ar1969_full_en.pdf,1969,full,en,195,195,0,3043,0.491,0.376,7,1,0.034,0.012,usable as is
+ar1970_full_en.pdf,1970,full,en,204,204,0,3051,0.497,0.375,49,1,0.173,0.015,usable after letter-spacing repair (textlayer.py)
+ar1971_full_en.pdf,1971,full,en,206,206,0,3313,0.492,0.367,51,2,0.184,0.018,usable after letter-spacing repair (textlayer.py)
+ar1972_full_en.pdf,1972,full,en,204,204,0,3286,0.482,0.366,9,3,0.043,0.018,usable as is
+ar1973_full_en.pdf,1973,full,en,212,212,0,3372,0.481,0.388,51,2,0.175,0.017,usable after letter-spacing repair (textlayer.py)
+ar1974_full_en.pdf,1974,full,en,211,211,0,3336,0.48,0.392,3,3,0.021,0.016,usable as is
+ar1975_full_en.pdf,1975,full,en,180,180,0,3303,0.47,0.377,51,1,0.209,0.019,usable after letter-spacing repair (textlayer.py)
+ar1976_full_en.pdf,1976,full,en,149,149,0,3036,0.473,0.357,5,1,0.04,0.016,usable as is
+ar1977_full_en.pdf,1977,full,en,175,175,0,3267,0.468,0.375,47,1,0.2,0.015,usable after letter-spacing repair (textlayer.py)
+ar1978_full_en.pdf,1978,full,en,169,169,0,3256,0.459,0.362,8,1,0.045,0.014,usable as is
+ar1979_full_en.pdf,1979,full,en,193,193,0,3312,0.476,0.364,48,2,0.181,0.019,usable after letter-spacing repair (textlayer.py)
+ar1980_full_en.pdf,1980,full,en,196,196,0,3167,0.476,0.386,13,2,0.052,0.014,usable as is
+ar1981_full_en.pdf,1981,full,en,179,179,0,3242,0.475,0.365,43,0,0.158,0.012,usable after letter-spacing repair (textlayer.py)
+ar1982_full_en.pdf,1982,full,en,200,200,0,3259,0.469,0.393,8,2,0.036,0.015,usable as is
+ar1983_full_en.pdf,1983,full,en,199,199,0,3245,0.478,0.41,43,0,0.155,0.012,usable after letter-spacing repair (textlayer.py)
+ar1984_full_en.pdf,1984,full,en,184,184,0,3147,0.472,0.41,5,1,0.028,0.011,usable as is
+ar1985_full_en.pdf,1985,full,en,193,193,0,3127,0.471,0.398,48,0,0.178,0.012,usable after letter-spacing repair (textlayer.py)
+ar1986_full_en.pdf,1986,full,en,200,200,0,3077,0.465,0.386,9,1,0.04,0.014,usable as is
+ar1987_full_en.pdf,1987,full,en,208,208,0,3290,0.464,0.389,60,0,0.214,0.012,usable after letter-spacing repair (textlayer.py)
+ar1988_full_en.pdf,1988,full,en,229,229,0,3027,0.45,0.372,3,3,0.013,0.012,usable as is
+ar1989_full_en.pdf,1989,full,en,230,230,0,3072,0.452,0.369,1,1,0.009,0.009,usable as is
+ar1990_full_en.pdf,1990,full,en,252,252,1,3034,0.446,0.367,1,1,0.01,0.01,usable as is
+ar1991_full_en.pdf,1991,full,en,237,237,0,2895,0.438,0.364,4,1,0.025,0.012,usable as is
+ar1992_full_en.pdf,1992,full,en,249,249,0,2954,0.44,0.372,4,1,0.024,0.011,usable as is
+ar1993_full_en.pdf,1993,full,en,239,239,0,2787,0.437,0.361,4,1,0.025,0.012,usable as is
+ar1994_full_en.pdf,1994,full,en,227,227,0,2867,0.43,0.372,6,1,0.026,0.01,usable as is
+ar1995_full_en.pdf,1995,full,en,227,227,0,2828,0.433,0.367,4,1,0.025,0.013,usable as is
+ar1996_full_en.pdf,1996,full,en,203,203,1,2731,0.426,0.357,7,1,0.031,0.012,usable as is
+ar1997_full_en.pdf,1997,full,en,209,0,0,3015,0.443,0.379,0,0,0.01,0.01,usable as is
+ar1998_full_en.pdf,1998,full,en,209,0,1,3002,0.438,0.373,1,1,0.011,0.011,usable as is
+ar1999_full_en.pdf,1999,full,en,194,0,2,2840,0.438,0.372,2,2,0.012,0.012,usable as is
+ar2000_full_en.pdf,2000,full,en,199,0,2,2864,0.43,0.374,0,0,0.007,0.007,usable as is
+ar2001_full_en.pdf,2001,full,en,201,0,3,2788,0.425,0.36,2,0,0.014,0.007,usable as is
+ar2002_full_en.pdf,2002,full,en,204,0,4,2742,0.425,0.356,2,0,0.013,0.006,usable as is
+ar2003_full_en.pdf,2003,full,en,222,0,5,2748,0.417,0.353,1,0,0.01,0.007,usable as is
+ar2004_full_en.pdf,2004,full,en,226,0,8,2875,0.424,0.359,1,0,0.01,0.007,usable as is
+ar2005_full_en.pdf,2005,full,en,233,0,7,2854,0.421,0.345,1,0,0.011,0.008,usable as is
+ar2006_full_en.pdf,2006,full,en,238,0,8,2847,0.414,0.334,1,0,0.01,0.007,usable as is
+ar2007_full_en.pdf,2007,full,en,244,0,7,2885,0.417,0.349,1,0,0.01,0.007,usable as is
+ar2008_bank_en.pdf,2008,bank,en,100,0,2,2553,0.453,0.358,0,0,0.01,0.01,usable as is
+ar2008_full_en.pdf,2008,full,en,260,0,4,2908,0.42,0.339,1,0,0.009,0.007,usable as is
+ar2009_bank_en.pdf,2009,bank,en,102,0,1,2571,0.454,0.358,0,0,0.01,0.009,usable as is
+ar2009_full_en.pdf,2009,full,en,250,0,3,3022,0.424,0.348,1,0,0.01,0.007,usable as is
+ar2010_bank_en.pdf,2010,bank,en,103,0,3,2754,0.45,0.361,0,0,0.009,0.009,usable as is
+ar2010_full_en.pdf,2010,full,en,216,0,5,2893,0.431,0.354,1,0,0.011,0.008,usable as is
+ar2011_bank_en.pdf,2011,bank,en,113,0,2,2569,0.441,0.349,0,0,0.01,0.01,usable as is
+ar2011_full_en.pdf,2011,full,en,228,0,6,2903,0.415,0.349,1,0,0.012,0.009,usable as is
+ar2012_bank_en.pdf,2012,bank,en,115,0,2,2617,0.446,0.349,0,0,0.01,0.01,usable as is
+ar2012_full_en.pdf,2012,full,en,214,0,6,2785,0.414,0.33,1,0,0.012,0.009,usable as is
+ar2013_bank_en.pdf,2013,bank,en,115,0,2,2615,0.439,0.336,0,0,0.01,0.01,usable as is
+ar2013_full_en.pdf,2013,full,en,204,0,6,3008,0.416,0.334,0,0,0.008,0.008,usable as is
+ar2014_bank_en.pdf,2014,bank,en,119,0,2,2789,0.433,0.351,0,0,0.01,0.01,usable as is
+ar2014_full_en.pdf,2014,full,en,256,0,13,3113,0.409,0.335,0,0,0.01,0.01,usable as is
+ar2015_bank_en.pdf,2015,bank,en,113,0,1,2591,0.43,0.33,0,0,0.011,0.011,usable as is
+ar2015_full_en.pdf,2015,full,en,243,0,2,3128,0.409,0.324,0,0,0.011,0.011,usable as is
+ar2016_bank_en.pdf,2016,bank,en,115,0,2,2501,0.43,0.325,0,0,0.011,0.011,usable as is
+ar2016_full_en.pdf,2016,full,en,258,0,11,3156,0.407,0.328,0,0,0.01,0.01,usable as is
+ar2017_bank_en.pdf,2017,bank,en,115,0,2,2533,0.43,0.325,0,0,0.011,0.011,usable as is
+ar2017_full_en.pdf,2017,full,en,260,0,9,3038,0.387,0.312,0,0,0.014,0.014,usable as is
+ar2018_aer_en.pdf,2018,aer,en,134,3,7,3397,0.39,0.316,0,0,0.014,0.014,usable as is
+ar2018_bank_en.pdf,2018,bank,en,43,2,0,1884,0.345,0.255,0,0,0.033,0.033,usable as is
+ar2019_aer_en.pdf,2019,aer,en,94,1,1,3466,0.381,0.307,0,0,0.013,0.013,usable as is
+ar2019_bank_en.pdf,2019,bank,en,88,14,0,3853,0.452,0.377,0,0,0.009,0.009,usable as is
+ar2020_aer_en.pdf,2020,aer,en,118,2,5,3387,0.377,0.308,0,0,0.012,0.012,usable as is
+ar2020_bank_en.pdf,2020,bank,en,206,25,18,2032,0.433,0.351,0,0,0.008,0.008,usable as is
+ar2021_aer_en.pdf,2021,aer,en,118,2,3,3466,0.393,0.319,0,0,0.014,0.014,usable as is
+ar2021_bank_en.pdf,2021,bank,en,223,22,14,1963,0.426,0.329,0,0,0.008,0.008,usable as is
+ar2022_aer_en.pdf,2022,aer,en,138,2,5,2936,0.374,0.304,0,0,0.018,0.018,usable as is
+ar2022_bank_en.pdf,2022,bank,en,242,22,16,1828,0.425,0.343,0,0,0.008,0.008,usable as is
+ar2023_aer_en.pdf,2023,aer,en,142,4,6,2949,0.383,0.311,0,0,0.02,0.02,usable as is
+ar2023_bank_en.pdf,2023,bank,en,249,32,16,1815,0.419,0.336,0,0,0.008,0.008,usable as is
+ar2024_aer_en.pdf,2024,aer,en,150,4,5,3053,0.381,0.277,0,0,0.024,0.024,usable as is
+ar2024_bank_en.pdf,2024,bank,en,260,33,22,1713,0.418,0.334,0,0,0.008,0.008,usable as is
+ar2025_aer_en.pdf,2025,aer,en,126,6,5,3104,0.373,0.301,0,0,0.019,0.019,usable as is
+ar2025_bank_en.pdf,2025,bank,en,262,27,18,1816,0.405,0.323,2,2,0.01,0.01,usable as is
+ar2026_aer_en.pdf,2026,aer,en,133,4,5,3095,0.349,0.296,0,0,0.021,0.021,usable as is
+ar2026_bank_en.pdf,2026,bank,en,200,30,15,1817,0.416,0.323,0,0,0.008,0.008,usable as is

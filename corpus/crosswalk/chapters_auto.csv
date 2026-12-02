@@ -1,0 +1,1564 @@
+year,part,lang,file,seq,chapter_no,chapter_title,kind,printed_page,first_page,last_page,pages,method,check
+1931,full,en,ar1931_full_en.pdf,1,,Report (no table of contents),body,,1,2,2,toc,no-toc
+1931,full,en,ar1931_full_en.pdf,2,,Annexes,annex,,3,36,34,toc,search
+1931,full,fr,ar1931_full_fr.pdf,1,,Report (no table of contents),body,,1,2,2,toc,no-toc
+1931,full,fr,ar1931_full_fr.pdf,2,,Annexes,annex,,3,37,35,toc,search
+1932,full,en,ar1932_full_en.pdf,1,I,Introductory,body,5,3,4,2,toc,offset-only
+1932,full,en,ar1932_full_en.pdf,2,II,The Three Phases of the Year's Work,body,7,5,8,4,toc,ok
+1932,full,en,ar1932_full_en.pdf,3,III,The International Short-Term Credit Situation and its Results,body,11,9,12,4,toc,ok
+1932,full,en,ar1932_full_en.pdf,4,IV,The Trend of Gold Movements during the year,body,15,13,14,2,toc,ok
+1932,full,en,ar1932_full_en.pdf,5,V,The Hoover Moratorium and the Bank,body,17,15,18,4,toc,ok
+1932,full,en,ar1932_full_en.pdf,6,VI,Central Bank Collaboration during the period,body,21,19,19,1,toc,ok
+1932,full,en,ar1932_full_en.pdf,7,VII,Trustee and Agency Functions of the Bank,body,22,20,28,9,toc,ok
+1932,full,en,ar1932_full_en.pdf,8,VIII,Share Capital; Deposits and Investments; Net Profits,body,31,29,31,3,toc,ok
+1932,full,en,ar1932_full_en.pdf,9,IX,Conclusion,body,34,32,32,1,toc,offset-only
+1932,full,en,ar1932_full_en.pdf,10,,ANNEXES,annex,,33,68,36,toc,search
+1932,full,fr,ar1932_full_fr.pdf,1,I,Introduction,body,5,4,6,3,toc,offset-only
+1932,full,fr,ar1932_full_fr.pdf,2,II,Les trois phases de l'oeuvre accomplie pendant l'exercice,body,8,7,12,6,toc,offset-only
+1932,full,fr,ar1932_full_fr.pdf,3,III,L'endettement international à court terme et ses conséquences,body,14,13,17,5,toc,ok
+1932,full,fr,ar1932_full_fr.pdf,4,IV,Les mouvements d'or au cours de l'année,body,19,18,19,2,toc,ok
+1932,full,fr,ar1932_full_fr.pdf,5,V,Le moratoire Hoover et la Banque,body,21,20,24,5,toc,ok
+1932,full,fr,ar1932_full_fr.pdf,6,VI,Collaboration des banques centrales pendant l'exercice,body,26,25,25,1,toc,ok
+1932,full,fr,ar1932_full_fr.pdf,7,VII,Fonctions de mandataire (trustee) et d'Agent fiscal remplies par la Banque,body,27,26,36,11,toc,ok
+1932,full,fr,ar1932_full_fr.pdf,8,VIII,Capital actions; Dépôts et placements; Bénéfices nets,body,38,37,39,3,toc,ok
+1932,full,fr,ar1932_full_fr.pdf,9,IX,Conclusions,body,41,40,40,1,toc,offset-only
+1932,full,fr,ar1932_full_fr.pdf,10,,ANNEXES,annex,,41,76,36,toc,search
+1933,full,en,ar1933_full_en.pdf,1,I,Introductory,body,5,3,4,2,toc,offset-only
+1933,full,en,ar1933_full_en.pdf,2,II,Gold and Short-term Credit Movements during the Period,body,7,5,10,6,toc,ok
+1933,full,en,ar1933_full_en.pdf,3,III,The Downward Trend of Interest Rates and some Outstanding Features of Currency Policy,body,13,11,16,6,toc,ok
+1933,full,en,ar1933_full_en.pdf,4,IV,The Lausanne Agreement of July 1932 and the Bank,body,19,17,19,3,toc,ok
+1933,full,en,ar1933_full_en.pdf,5,V,Central Bank Collaboration and the Bank's Connection with other Reconstruction Work,body,22,20,24,5,toc,ok
+1933,full,en,ar1933_full_en.pdf,6,VI,Trustee and Agency Functions of the Bank,body,27,25,35,11,toc,ok
+1933,full,en,ar1933_full_en.pdf,7,VII,Deposits and Investments; Share Capital; Net Profits; Changes in Board of Directors,annex,38,36,80,45,toc,ok
+1933,full,fr,ar1933_full_fr.pdf,1,I,Introduction,body,5,4,6,3,toc,offset-only
+1933,full,fr,ar1933_full_fr.pdf,2,II,Les Mouvements d'Or et de Crédits à Court Terme,body,8,7,14,8,toc,ok
+1933,full,fr,ar1933_full_fr.pdf,3,III,La Tendance à la Baisse des Taux d'Intérêt et certains Traits Caracté- ristiques de la Politique Monétaire,body,16,15,22,8,toc,offset-only
+1933,full,fr,ar1933_full_fr.pdf,4,IV,L'Accord de Lausanne de Juillet 1932 et la Banque,body,24,23,25,3,toc,ok
+1933,full,fr,ar1933_full_fr.pdf,5,V,Collaboration des Banques Centrales et Participation de la Banque à d'autres Travaux de Reconstruction,body,27,26,31,6,toc,ok
+1933,full,fr,ar1933_full_fr.pdf,6,VI,Fonctions de Mandataire (Trustee) et d'Agent Fiscal remplies par la Banque,body,33,32,45,14,toc,ok
+1933,full,fr,ar1933_full_fr.pdf,7,VII,Dépôts et Placements; Capital actions; Bénéfices nets; Changements dans le Conseil d'Administration,annex,47,46,93,48,toc,ok
+1934,full,en,ar1934_full_en.pdf,1,I,Introductory,body,5,3,6,4,toc,offset-only
+1934,full,en,ar1934_full_en.pdf,2,II,The Bank and the Monetary Problems before the London Conference,body,9,7,15,9,toc,ok
+1934,full,en,ar1934_full_en.pdf,3,III,"A Record Year in Gold Production, Gold Movements and Gold Hoarding",body,18,16,24,9,toc,ok
+1934,full,en,ar1934_full_en.pdf,4,IV,The Volume of International Short-term Indebtedness and the Trend of Interest Rates,body,27,25,29,5,toc,ok
+1934,full,en,ar1934_full_en.pdf,5,V,Developments affecting Central Banking during the Year,body,32,30,34,5,toc,ok
+1934,full,en,ar1934_full_en.pdf,6,VI,Trustee and Agency Functions of the Bank,body,37,35,44,10,toc,ok
+1934,full,en,ar1934_full_en.pdf,7,VII,Deposits and Investments ; Central Bank Credits ; Share Capital ; Net Profit; Composition of Board of Directors,annex,47,45,82,38,toc,ok
+1934,full,fr,ar1934_full_fr.pdf,1,I,Introduction,body,5,4,9,6,toc,offset-only
+1934,full,fr,ar1934_full_fr.pdf,2,II,La Banque et les Problèmes Monétaires devant la Conférence de Londres,body,11,10,20,11,toc,ok
+1934,full,fr,ar1934_full_fr.pdf,3,III,"Une Année exceptionnelle en ce qui concerne l'Or, sa Production, ses Mouvements et sa Thésaurisation",body,22,21,32,12,toc,ok
+1934,full,fr,ar1934_full_fr.pdf,4,IV,Le Volume de l'Endettement International à Court Terme et la Ten- dance des Taux d'Intérêt,body,34,33,39,7,toc,ok
+1934,full,fr,ar1934_full_fr.pdf,5,V,Faits nouveaux de l'Année concernant les Banques Centrales,body,41,40,45,6,toc,ok
+1934,full,fr,ar1934_full_fr.pdf,6,VI,Fonctions de Mandataire (Trustee) et d'Agent Fiscal exercées par la Banque : Emprunts Internationaux de Gouvernements,body,48,46,59,14,toc,shifted
+1934,full,fr,ar1934_full_fr.pdf,7,VII,Dépôts et Placements; Crédits à Banques Centrales; Capital actions; Bénéfices nets; Composition du Conseil d'Administration,annex,61,60,100,41,toc,offset-only
+1935,full,en,ar1935_full_en.pdf,1,I,Introductory,body,5,3,4,2,toc,offset-only
+1935,full,en,ar1935_full_en.pdf,2,II,"Exchange rates, Price Movements and Foreign Trade",body,7,5,11,7,toc,ok
+1935,full,en,ar1935_full_en.pdf,3,III,(a) The Supply and Movements of Gold,body,14,12,28,17,toc,ok
+1935,full,en,ar1935_full_en.pdf,4,IV,(a) International Short-term Indebtedness,body,31,29,38,10,toc,ok
+1935,full,en,ar1935_full_en.pdf,5,V,(a) The Cooperation of Central Banks,body,41,39,53,15,toc,ok
+1935,full,en,ar1935_full_en.pdf,6,VI,Trustee and Agency Functions of the Bank,body,56,54,62,9,toc,ok
+1935,full,en,ar1935_full_en.pdf,7,VII,"Deposits and Investments ; Net Profits, Reserves, Dividend, Other Distributions ; Changes in Board of Directors and Executive Officers",annex,65,63,93,31,toc,ok
+1935,full,fr,ar1935_full_fr.pdf,1,,Introduction,body,5,4,6,3,toc,offset-only
+1935,full,fr,ar1935_full_fr.pdf,2,II,"Cours des changes, mouvements des prix et commerce extérieur",body,8,7,15,9,toc,ok
+1935,full,fr,ar1935_full_fr.pdf,3,III,a) Production et mouvements d'or,body,17,16,37,22,toc,ok
+1935,full,fr,ar1935_full_fr.pdf,4,IV,IV. a) ENDETTEMENT INTERNATIONAL A COURT TERME,body,39,38,51,14,toc,offset-only+title-from-page
+1935,full,fr,ar1935_full_fr.pdf,5,V,V. a) COOPÉRATION DES BANQUES CENTRALES,body,53,52,71,20,toc,offset-only+title-from-page
+1935,full,fr,ar1935_full_fr.pdf,6,VI,Fonctions de Mandataire (Trustee) et d'Agent Fiscal exercées par la Banque,body,73,72,83,12,toc,ok
+1935,full,fr,ar1935_full_fr.pdf,7,VII,"Dépôts et Placements; bénéfices nets; réserves, dividendes et autres répartitions de bénéfices ; changements dans le Conseil d'Administration et dans la Direction de la Banque",annex,85,84,117,34,toc,ok
+1936,full,en,ar1936_full_en.pdf,1,I,Introduction,body,5,3,9,7,toc,offset-only
+1936,full,en,ar1936_full_en.pdf,2,II,"Exchange rates, Price Movements and Foreign Trade",body,12,10,21,12,toc,ok
+1936,full,en,ar1936_full_en.pdf,3,III,The Supply and Movements of Gold,body,24,22,32,11,toc,ok
+1936,full,en,ar1936_full_en.pdf,4,IV,International Short-term Indebtedness,body,35,33,42,10,toc,ok
+1936,full,en,ar1936_full_en.pdf,5,V,The Trend of Short and Long-term Interest Rates,body,45,43,53,11,toc,ok
+1936,full,en,ar1936_full_en.pdf,6,VI,Recent Developments in Central and Commercial Banking,body,56,54,65,12,toc,ok
+1936,full,en,ar1936_full_en.pdf,7,VII,Trustee and Agency Functions of the Bank,body,68,66,71,6,toc,ok
+1936,full,en,ar1936_full_en.pdf,8,VIII,"Deposits and Investments ; Net Profits, Reserves, Dividend, Other Distributions ; Changes in Board of Directors and Executive Officers",annex,74,72,96,25,toc,ok
+1936,full,fr,ar1936_full_fr.pdf,1,I,Introduction,body,5,4,13,10,toc,offset-only
+1936,full,fr,ar1936_full_fr.pdf,2,II,"Cours des changes, mouvements des prix et commerce extérieur",body,15,14,28,15,toc,ok
+1936,full,fr,ar1936_full_fr.pdf,3,III,Production et mouvements d'or,body,30,29,42,14,toc,ok
+1936,full,fr,ar1936_full_fr.pdf,4,IV,Endettement international à court terme,body,44,43,56,14,toc,ok
+1936,full,fr,ar1936_full_fr.pdf,5,V,Tend ance de st au xd'in térêt à court terme et à long terme,body,58,57,71,15,toc,offset-only
+1936,full,fr,ar1936_full_fr.pdf,6,VI,Faits récents affectant les banques centrales et les banques privées,body,73,72,87,16,toc,ok
+1936,full,fr,ar1936_full_fr.pdf,7,VII,Fonctions de mandataire (trustee) et d'agent fiscal exercées par la Banque,body,89,88,95,8,toc,ok
+1936,full,fr,ar1936_full_fr.pdf,8,VIII,"Dépôts et Placements ; bénéfices nets ; réserves, dividendes et autres répartitions de bénéfices; changements dans le Conseil d'Administra- tion et dans la Direction de la Banque",body,97,96,122,27,toc,ok
+1937,full,en,ar1937_full_en.pdf,1,I,Introduction,body,5,3,15,13,toc,offset-only
+1937,full,en,ar1937_full_en.pdf,2,II,"Exchange rates, Price Movements and Foreign Trade",body,18,16,34,19,toc,ok
+1937,full,en,ar1937_full_en.pdf,3,III,A Year of Mounting Gold Supplies,body,37,35,54,20,toc,ok
+1937,full,en,ar1937_full_en.pdf,4,IV,Capital Movements and International Short-Term Indebtedness,body,57,55,66,12,toc,ok
+1937,full,en,ar1937_full_en.pdf,5,V,Trend of Interest rates,body,69,67,89,23,toc,ok
+1937,full,en,ar1937_full_en.pdf,6,VI,Developments in Central and Commercial Banking during the year 9 2,body,,90,96,7,toc,search
+1937,full,en,ar1937_full_en.pdf,7,VII,Current Activities of the Bank,body,99,97,109,13,toc,ok
+1937,full,en,ar1937_full_en.pdf,8,,ANNEXES,annex,,110,126,17,toc,search
+1937,full,fr,ar1937_full_fr.pdf,1,I,Introduction,body,5,4,42,39,toc,offset-only
+1937,full,fr,ar1937_full_fr.pdf,2,III,Une année de grande abondance d'or,body,44,43,65,23,toc,ok
+1937,full,fr,ar1937_full_fr.pdf,3,IV,Mouvement des capitaux et endettement international à court terme,body,67,66,80,15,toc,ok
+1937,full,fr,ar1937_full_fr.pdf,4,V,Tendance des taux d'intérêt,body,82,81,108,28,toc,ok
+1937,full,fr,ar1937_full_fr.pdf,5,VI,Faits de l'année affectant les banques centrales et les banques privées,body,110,109,117,9,toc,ok
+1937,full,fr,ar1937_full_fr.pdf,6,VII,Opérations courantes de la Banque,body,119,118,130,13,toc,ok
+1937,full,fr,ar1937_full_fr.pdf,7,VIII,Conclusion,body,132,131,132,2,toc,ok
+1937,full,fr,ar1937_full_fr.pdf,8,,ANNEXES,annex,,133,150,18,toc,search
+1938,full,en,ar1938_full_en.pdf,1,I,Introduction,body,5,3,16,14,toc,offset-only
+1938,full,en,ar1938_full_en.pdf,2,II,"Exchange Rates, Price Movements and Foreign Trade",body,19,17,34,18,toc,ok
+1938,full,en,ar1938_full_en.pdf,3,III,From Dehoarding to renewed Hoarding of Gold,body,37,35,58,24,toc,ok
+1938,full,en,ar1938_full_en.pdf,4,IV,Capital Movements and International Indebtedness,body,61,59,71,13,toc,ok
+1938,full,en,ar1938_full_en.pdf,5,V,Trend of Interest Rates,body,74,72,97,26,toc,ok
+1938,full,en,ar1938_full_en.pdf,6,VI,Developments in Central and Commercial Banking,body,100,98,103,6,toc,ok
+1938,full,en,ar1938_full_en.pdf,7,VII,Current Activities of the Bank,body,106,104,111,8,toc,ok
+1938,full,en,ar1938_full_en.pdf,8,VIII,Conclusion,body,114,112,113,2,toc,ok
+1938,full,en,ar1938_full_en.pdf,9,,ANNEXES,annex,,114,127,14,toc,search
+1938,full,fr,ar1938_full_fr.pdf,1,I,Introduction,body,5,4,19,16,toc,offset-only
+1938,full,fr,ar1938_full_fr.pdf,2,II,"Cours des chang-es, mouvements des prix et commerce extérieur",body,21,20,41,22,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,3,III,Une année de transition de la déthésaurisation à une nouvelle thésaurisation,body,43,42,70,29,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,4,IV,Mouvements des capitaux et endettement international,body,72,71,87,17,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,5,V,Tendance des taux d'intérêt,body,89,88,120,33,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,6,VI,Fa its affect an tl es ba nqu es central es et le sb an qu es pr iv é es,body,122,121,127,7,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,7,VII,Opérations courantes de la Banque,body,129,128,137,10,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,8,VIII,Conclusion,body,139,138,140,3,toc,ok
+1938,full,fr,ar1938_full_fr.pdf,9,,ANNEXES,annex,,141,154,14,toc,search
+1939,full,en,ar1939_full_en.pdf,1,I,Introduction,body,5,3,16,14,toc,offset-only
+1939,full,en,ar1939_full_en.pdf,2,II,"Exchange Rates, Foreign Trade and Price Movements",body,19,17,52,36,toc,ok
+1939,full,en,ar1939_full_en.pdf,3,III,Production and Movements of Gold,body,55,53,73,21,toc,ok
+1939,full,en,ar1939_full_en.pdf,4,IV,Capital Movements and International Indebtedness,body,76,74,89,16,toc,ok
+1939,full,en,ar1939_full_en.pdf,5,V,Trend of Interest Rates,body,92,90,114,25,toc,ok
+1939,full,en,ar1939_full_en.pdf,6,VI,Developments in Central and Commercial Banking,body,117,115,121,7,toc,ok
+1939,full,en,ar1939_full_en.pdf,7,VII,Current Activities of the Bank,body,124,122,133,12,toc,ok
+1939,full,en,ar1939_full_en.pdf,8,VIII,Conclusion,body,136,134,135,2,toc,ok
+1939,full,en,ar1939_full_en.pdf,9,,ANNEXES,annex,,136,147,12,toc,search
+1939,full,fr,ar1939_full_fr.pdf,1,I,Introduction,body,5,3,20,18,toc,offset-only
+1939,full,fr,ar1939_full_fr.pdf,2,II,"Cours des changes, commerce extérieur et mouvements des prix",body,23,21,63,43,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,3,III,Or: production et mouvements,body,66,64,88,25,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,4,IV,Mouvements des capitaux et endettement international,body,91,89,108,20,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,5,V,Tendance des taux d'intérêt,body,111,109,140,32,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,6,VI,Faits affectant les banques centrales et les banques privées,body,143,141,148,8,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,7,VII,Opérations courantes de la Banque,body,151,149,162,14,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,8,VIII,Conclusion,body,165,163,164,2,toc,ok
+1939,full,fr,ar1939_full_fr.pdf,9,,ANNEXES,annex,,165,176,12,toc,search
+1940,full,en,ar1940_full_en.pdf,1,I,Introduction,body,5,3,15,13,toc,offset-only
+1940,full,en,ar1940_full_en.pdf,2,II,"Exchange Rates, Foreign Trade and Price Movements",body,18,16,62,47,toc,ok
+1940,full,en,ar1940_full_en.pdf,3,III,Production and Movements of Gold,body,65,63,80,18,toc,ok
+1940,full,en,ar1940_full_en.pdf,4,IV,International Capital Movements,body,83,81,96,16,toc,ok
+1940,full,en,ar1940_full_en.pdf,5,V,The Trend of Interest Rates,body,99,97,133,37,toc,ok
+1940,full,en,ar1940_full_en.pdf,6,VI,Central Banking Developments,body,136,134,144,11,toc,ok
+1940,full,en,ar1940_full_en.pdf,7,VII,Current Activities of the Bank,body,147,145,156,12,toc,ok
+1940,full,en,ar1940_full_en.pdf,8,VIII,Conclusion „,body,159,157,157,1,toc,ok
+1940,full,en,ar1940_full_en.pdf,9,,ANNEXES,annex,,158,163,6,toc,search
+1940,full,fr,ar1940_full_fr.pdf,1,I,Introduction,body,5,3,17,15,toc,offset-only
+1940,full,fr,ar1940_full_fr.pdf,2,II,"Cours des chang-es, commerce extérieur et mouvements des prix",body,20,18,74,57,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,3,III,Or: production et mouvements,body,77,75,96,22,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,4,IV,Mouvements internationaux des capitaux,body,99,97,116,20,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,5,V,Tendance des taux d'intérêt,body,119,117,162,46,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,6,VI,Faits affectant les banques centrales,body,165,163,176,14,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,7,VII,Opérations courantes de la Banque,body,179,177,190,14,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,8,VIII,Conclusion,body,193,191,192,2,toc,ok
+1940,full,fr,ar1940_full_fr.pdf,9,,ANNEXES,annex,,193,198,6,toc,search
+1941,full,en,ar1941_full_en.pdf,1,I,Introduction,body,5,3,23,21,toc,offset-only
+1941,full,en,ar1941_full_en.pdf,2,II,"Exchange Rates, Foreign Trade and Price Movements",body,26,24,86,63,toc,ok
+1941,full,en,ar1941_full_en.pdf,3,III,Production and Movements of Gold,body,89,87,95,9,toc,ok
+1941,full,en,ar1941_full_en.pdf,4,IV,International Capital Movements,body,98,96,108,13,toc,ok
+1941,full,en,ar1941_full_en.pdf,5,V,"Government Finance, Money and Capital Markets and the Stock Exchanges",body,111,109,173,65,toc,ok
+1941,full,en,ar1941_full_en.pdf,6,VI,Central Banking Developments,body,176,174,181,8,toc,ok
+1941,full,en,ar1941_full_en.pdf,7,VII,Current Activities of the Bank,body,184,182,188,7,toc,ok
+1941,full,en,ar1941_full_en.pdf,8,VIII,Conclusion,body,191,189,190,2,toc,ok
+1941,full,en,ar1941_full_en.pdf,9,,ANNEXES,annex,,191,195,5,toc,search
+1941,full,fr,ar1941_full_fr.pdf,1,I,Introduction,body,5,3,28,26,toc,offset-only
+1941,full,fr,ar1941_full_fr.pdf,2,II,"Cours des changes, commerce extérieur et mouvement des prix",body,31,29,118,90,toc,ok
+1941,full,fr,ar1941_full_fr.pdf,3,IV,Mouvements internationaux des capitaux,body,121,119,134,16,toc,ok
+1941,full,fr,ar1941_full_fr.pdf,4,V,"Finances publiques, marchés de l'argent, des capitaux et des valeurs",body,137,135,215,81,toc,ok
+1941,full,fr,ar1941_full_fr.pdf,5,VI,Faits affectant les banques centrales,body,218,216,225,10,toc,ok
+1941,full,fr,ar1941_full_fr.pdf,6,VII,Opérations courantes de la Banque,body,228,226,233,8,toc,ok
+1941,full,fr,ar1941_full_fr.pdf,7,VIII,Conclusion,body,236,234,236,3,toc,ok
+1941,full,fr,ar1941_full_fr.pdf,8,,ANNEXES,annex,,237,241,5,toc,search
+1942,full,en,ar1942_full_en.pdf,1,I,Introduction,body,5,3,21,19,toc,offset-only
+1942,full,en,ar1942_full_en.pdf,2,II,"Exchange Rates, Foreign Trade and Commodity Prices",body,24,22,83,62,toc,ok
+1942,full,en,ar1942_full_en.pdf,3,III,Production and Movements of Gold,body,86,84,99,16,toc,ok
+1942,full,en,ar1942_full_en.pdf,4,IV,International Debtor-Creditor Relationships,body,102,100,116,17,toc,ok
+1942,full,en,ar1942_full_en.pdf,5,V,"Government Finance, Money and Capital Markets and the Stock Exchanges",body,119,117,197,81,toc,ok
+1942,full,en,ar1942_full_en.pdf,6,VI,Central Banking Developments,body,200,198,213,16,toc,ok
+1942,full,en,ar1942_full_en.pdf,7,VII,Current Activities of the Bank,body,216,214,218,5,toc,ok
+1942,full,en,ar1942_full_en.pdf,8,VIII,Conclusion,body,221,219,220,2,toc,ok
+1942,full,en,ar1942_full_en.pdf,9,,ANNEXES,annex,,221,225,5,toc,search
+1942,full,fr,ar1942_full_fr.pdf,1,I,Introduction,body,5,3,103,101,toc,offset-only
+1942,full,fr,ar1942_full_fr.pdf,2,III,Or: Production et mouvements,body,106,104,122,19,toc,ok
+1942,full,fr,ar1942_full_fr.pdf,3,IV,Dettes et créances internationales,body,125,123,143,21,toc,ok
+1942,full,fr,ar1942_full_fr.pdf,4,V,"Finances publiques, marchés de l'argent, des capitaux et des valeurs",body,146,144,242,99,toc,ok
+1942,full,fr,ar1942_full_fr.pdf,5,VI,Faits affectant les banques centrales,body,245,243,262,20,toc,ok
+1942,full,fr,ar1942_full_fr.pdf,6,VII,Opérations courantes de la Banque,body,265,263,268,6,toc,ok
+1942,full,fr,ar1942_full_fr.pdf,7,VIII,Conclusion,body,271,269,270,2,toc,ok
+1942,full,fr,ar1942_full_fr.pdf,8,,ANNEXES,annex,,271,275,5,toc,search
+1943,full,en,ar1943_full_en.pdf,1,I,Introduction,body,5,3,36,34,toc,offset-only
+1943,full,en,ar1943_full_en.pdf,2,II,"Exchange Rates, Foreign Trade and Commodity Prices",body,39,37,109,73,toc,ok
+1943,full,en,ar1943_full_en.pdf,3,III,Production and Movements of Gold,body,113,110,129,20,toc,shifted
+1943,full,en,ar1943_full_en.pdf,4,IV,"Lend-Lease, British Disinvestment and European Clearings",body,132,130,167,38,toc,ok
+1943,full,en,ar1943_full_en.pdf,5,V,"Government Finance, Money and Capital Markets and the Stock Exchanges",body,170,168,288,121,toc,ok
+1943,full,en,ar1943_full_en.pdf,6,VI,Central Banking and Currency Developments,body,291,289,318,30,toc,ok
+1943,full,en,ar1943_full_en.pdf,7,VII,Current Activities of the Bank,body,321,319,325,7,toc,ok
+1943,full,en,ar1943_full_en.pdf,8,VIII,Conclusion,body,328,326,327,2,toc,ok
+1943,full,en,ar1943_full_en.pdf,9,,ANNEXES,annex,,328,332,5,toc,search
+1943,full,fr,ar1943_full_fr.pdf,1,I,Introduction,body,5,3,44,42,toc,offset-only
+1943,full,fr,ar1943_full_fr.pdf,2,II,"Cours des changes, commerce extérieur et mouvement des prix",body,47,45,133,89,toc,ok
+1943,full,fr,ar1943_full_fr.pdf,3,III,Or : Production et mouvements,body,136,134,158,25,toc,offset-only
+1943,full,fr,ar1943_full_fr.pdf,4,IV,"«Prêt-bail», désinvestissement britannique et clearings européens",body,161,159,205,47,toc,offset-only
+1943,full,fr,ar1943_full_fr.pdf,5,V,"Finances publiques, marchés de l'argent, des capitaux et des valeurs",body,208,206,347,142,toc,ok
+1943,full,fr,ar1943_full_fr.pdf,6,VI,Banques centrales et politiques monétaires,body,350,348,383,36,toc,ok
+1943,full,fr,ar1943_full_fr.pdf,7,VII,Opérations courantes de la Banque,body,386,384,391,8,toc,ok
+1943,full,fr,ar1943_full_fr.pdf,8,VIII,Conclusion,body,394,392,394,3,toc,ok
+1943,full,fr,ar1943_full_fr.pdf,9,,ANNEXES,annex,,395,399,5,toc,search
+1944,full,en,ar1944_full_en.pdf,1,I,"Introduction , General Business Position of the Bank",body,5,4,29,26,toc,offset-only
+1944,full,en,ar1944_full_en.pdf,2,II,"Exchange Rates, Foreign Trade and Commodity Prices",body,31,30,91,62,toc,ok
+1944,full,en,ar1944_full_en.pdf,3,,Concluding remarks — the trend of prices,body,93,92,98,7,toc,offset-only
+1944,full,en,ar1944_full_en.pdf,4,III,Production and Movements of Gold,body,100,99,120,22,toc,ok
+1944,full,en,ar1944_full_en.pdf,5,IV,"Mutual Aid and Lend-Lease, Foreign Balances in the United States, British Disinvestment and European Clearings",body,122,121,166,46,toc,ok
+1944,full,en,ar1944_full_en.pdf,6,V,"Government Finance, Money and Capital Markets and the Stock Exchanges",body,168,167,263,97,toc,ok
+1944,full,en,ar1944_full_en.pdf,7,VI,Central Banking and Currency Developments,body,265,264,298,35,toc,ok
+1944,full,en,ar1944_full_en.pdf,8,,Concluding remarks — barter trade and Sachwerte loans,body,300,299,301,3,toc,offset-only
+1944,full,en,ar1944_full_en.pdf,9,VII,Current Activities of the Bank,body,303,302,309,8,toc,ok
+1944,full,en,ar1944_full_en.pdf,10,VIII,Conclusion,body,311,310,312,3,toc,ok
+1944,full,en,ar1944_full_en.pdf,11,,ANNEXES,annex,,313,317,5,toc,search
+1944,full,fr,ar1944_full_fr.pdf,1,I,Introduction: Situation générale des affaires de la Banque,body,7,5,37,33,toc,offset-only
+1944,full,fr,ar1944_full_fr.pdf,2,II,"Cours des changes, commerce extérieur et mouvements des prix",body,40,38,121,84,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,3,III,Or: Production et mouvements,body,124,122,147,26,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,4,IV,"Aide mutuelle et «prêt-bail», soldes étrangers aux Etats-Unis, désinvestissement britannique et clearings européens",body,150,148,202,55,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,5,V,"Finances publiques, marchés de l'argent, des capitaux et des valeurs",body,205,203,316,114,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,6,VI,Banques centrales et politiques monétaires,body,319,317,362,46,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,7,VII,Opérations courantes de la Banque,body,365,363,372,10,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,8,VIII,Conclusion,body,375,373,376,4,toc,ok
+1944,full,fr,ar1944_full_fr.pdf,9,,ANNEXES,annex,,377,381,5,toc,search
+1945,full,en,ar1945_full_en.pdf,1,,Introductory Remarks,body,5,5,6,2,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,2,,Legacies of the War in Individual Countries,body,7,7,26,20,toc,ok
+1945,full,en,ar1945_full_en.pdf,3,,Some International Comparisons,body,27,27,33,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,4,,General Problems arising out of the War,body,34,34,37,4,toc,ok
+1945,full,en,ar1945_full_en.pdf,5,,Europe's position in the World,body,38,38,48,11,toc,ok
+1945,full,en,ar1945_full_en.pdf,6,,UNRRA (United Nations Relief and Rehabilitation Administration),body,49,49,58,10,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,7,,Exchange of Notes in Circulation and Supply of Money,body,59,59,70,12,toc,ok
+1945,full,en,ar1945_full_en.pdf,8,,Public Finances,body,71,71,77,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,9,,Supplies and Wages,body,78,78,83,6,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,10,,Foreign Exchange Rates,body,84,84,95,12,toc,ok
+1945,full,en,ar1945_full_en.pdf,11,,Payment Agreements,body,96,96,106,11,toc,ok
+1945,full,en,ar1945_full_en.pdf,12,,Bretton Woods Agreements,body,107,107,113,7,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,13,,International Monetary Fund,body,107,107,113,7,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,14,,International Bank for Reconstruction and Development,body,114,114,117,4,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,15,,International Trade,body,118,118,125,8,toc,ok
+1945,full,en,ar1945_full_en.pdf,16,,Supply and Movement of Gold,body,126,126,132,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,17,,Gold reserves of the U.S. A,body,126,126,132,7,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,18,,Trends of Prices and Employment,body,133,133,139,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,19,,Interest Rates and Stock Exchanges,body,140,140,146,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,20,,Current Activities of the Bank,body,147,147,153,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,21,,Operations of the Banking Department,body,147,147,153,7,toc,ok
+1945,full,en,ar1945_full_en.pdf,22,,Trustee and Agency functions of the Bank,body,154,154,154,1,toc,offset-only
+1945,full,en,ar1945_full_en.pdf,23,,Changes in the Board of Directors,annex,155,155,163,9,toc,ok
+1945,full,fr,ar1945_full_fr.pdf,1,,Premier accord (Pays-Bas-Belgique-Luxembourg),body,115,114,127,14,toc,offset-only
+1945,full,fr,ar1945_full_fr.pdf,2,,Accords de Bretton Woods,body,129,128,135,8,toc,ok
+1945,full,fr,ar1945_full_fr.pdf,3,,Fonds Monétaire International,body,129,128,135,8,toc,ok
+1945,full,fr,ar1945_full_fr.pdf,4,,Banque Internationale de Reconstruction et de Développement Économique,body,137,136,184,49,toc,offset-only
+1945,full,fr,ar1945_full_fr.pdf,5,,Modifications dans la composition du Conseil d'Administration,annex,186,185,193,9,toc,ok
+1946,full,en,ar1946_full_en.pdf,1,,Introductory Remarks,body,5,3,4,2,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,2,,International and other Influences on Prices,body,7,5,8,4,toc,ok
+1946,full,en,ar1946_full_en.pdf,3,,Efficacy of Price Control,body,11,9,14,6,toc,ok
+1946,full,en,ar1946_full_en.pdf,4,,Volume of Industrial Production,body,17,15,18,4,toc,ok
+1946,full,en,ar1946_full_en.pdf,5,,International Food Situation,body,21,19,21,3,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,6,,Coal Situation,body,26,25,26,2,toc,shifted
+1946,full,en,ar1946_full_en.pdf,7,,Reconversion in the Anglo-Saxon Countries,body,18,,,,toc,missing
+1946,full,en,ar1946_full_en.pdf,8,,Recovery in Western Europe,body,24,22,24,3,toc,ok-backwards
+1946,full,en,ar1946_full_en.pdf,9,,Repercussions in Italy and in Countries Neutral in the War,body,29,27,28,2,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,10,,General Changes in Central and Eastern Europe,body,31,29,30,2,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,11,,Germany,body,33,31,32,2,toc,ok
+1946,full,en,ar1946_full_en.pdf,12,,Austria,body,35,33,33,1,toc,ok
+1946,full,en,ar1946_full_en.pdf,13,,Trade of Countries in Eastern Europe,body,36,34,34,1,toc,ok
+1946,full,en,ar1946_full_en.pdf,14,,Note Circulations in Eastern Europe,body,37,35,36,2,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,15,,U.S.S.R,body,39,37,38,2,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,16,,Danger of Post-War Inflation,body,41,39,40,2,toc,ok
+1946,full,en,ar1946_full_en.pdf,17,,Fear of Coming Depression,body,43,41,42,2,toc,offset-only
+1946,full,en,ar1946_full_en.pdf,18,,Regarding a Counterpart to the 1920-22 Depression,body,45,43,50,8,toc,ok
+1946,full,en,ar1946_full_en.pdf,19,,Regarding a Counterpart to the 1930-33 Depression,body,47,43,50,8,toc,shifted
+1946,full,en,ar1946_full_en.pdf,20,,Present Economic and Financial Situation,body,53,51,55,5,toc,ok
+1946,full,en,ar1946_full_en.pdf,21,,Current Activities of the Bank,body,58,56,62,7,toc,ok
+1946,full,en,ar1946_full_en.pdf,22,,Conclusion,body,65,63,69,7,toc,ok
+1946,full,fr,ar1946_full_fr.pdf,1,,Reprise en Europe occidentale,body,28,27,36,10,toc,ok
+1946,full,fr,ar1946_full_fr.pdf,2,,Allemagne,body,38,37,39,3,toc,ok
+1946,full,fr,ar1946_full_fr.pdf,3,,Autriche,body,41,40,45,6,toc,ok
+1946,full,fr,ar1946_full_fr.pdf,4,,U.R. S. S,body,47,46,74,29,toc,offset-only
+1946,full,fr,ar1946_full_fr.pdf,5,,Conclusion,body,76,75,82,8,toc,ok
+1947,full,en,ar1947_full_en.pdf,1,I,Introductory Remarks,body,5,4,7,4,toc,offset-only
+1947,full,en,ar1947_full_en.pdf,2,II,Transition from War to Peace Economy,body,9,8,26,19,toc,ok
+1947,full,en,ar1947_full_en.pdf,3,III,Price Movements,body,28,27,39,13,toc,ok
+1947,full,en,ar1947_full_en.pdf,4,IV,Recovery of Foreign Trade,body,41,40,67,28,toc,offset-only
+1947,full,en,ar1947_full_en.pdf,5,V,Foreign Exchange Rates,body,69,68,83,16,toc,ok
+1947,full,en,ar1947_full_en.pdf,6,VI,Production and Movements of Gold,body,85,84,95,12,toc,offset-only
+1947,full,en,ar1947_full_en.pdf,7,VII,Post-War Settlements and New Foreign Lending,body,97,96,141,46,toc,ok
+1947,full,en,ar1947_full_en.pdf,8,VIII,Internal Credit Conditions,body,143,142,151,10,toc,ok
+1947,full,en,ar1947_full_en.pdf,9,IX,National Economic Plans in Europe,body,153,152,155,4,toc,offset-only
+1947,full,en,ar1947_full_en.pdf,10,X,Current Activities of the Bank,body,157,156,163,8,toc,ok
+1947,full,en,ar1947_full_en.pdf,11,XI,Conclusion,body,165,164,172,9,toc,ok
+1947,full,en,ar1947_full_en.pdf,12,,ANNEXES,annex,,173,177,5,toc,search
+1947,full,fr,ar1947_full_fr.pdf,1,I,Introduction,body,5,4,7,4,toc,offset-only
+1947,full,fr,ar1947_full_fr.pdf,2,II,Passage de l'économie de guerre à l'économie de paix,body,9,8,30,23,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,3,III,Mouvement des prix,body,32,31,46,16,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,4,IV,Commerce extérieur d'après-guerre,body,48,47,80,34,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,5,V,Cours des changes,body,82,81,99,19,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,6,VI,Or: production et mouvements,body,101,100,113,14,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,7,VII,Règlements d'après-guerre et nouveaux prêts à l'étranger,body,115,114,170,57,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,8,VIII,Conditions de crédit dans les divers pays,body,172,171,183,13,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,9,IX,Les plans économiques nationaux en Europe,body,185,184,188,5,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,10,X,Opérations courantes de la Banque,body,190,189,197,9,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,11,XI,Conclusion,body,199,198,207,10,toc,ok
+1947,full,fr,ar1947_full_fr.pdf,12,,AN N EXES,body,,208,212,5,toc,search
+1948,full,en,ar1948_full_en.pdf,1,I,Introductory Remarks,body,5,5,13,9,toc,offset-only
+1948,full,en,ar1948_full_en.pdf,2,II,Recovery and Setbacks in 1947,body,14,14,30,17,toc,ok
+1948,full,en,ar1948_full_en.pdf,3,III,Restoration of Monetary Order,body,31,31,60,30,toc,ok
+1948,full,en,ar1948_full_en.pdf,4,IV,Price Movements,body,61,61,71,11,toc,ok
+1948,full,en,ar1948_full_en.pdf,5,V,The Tense Position of International Trade,body,72,72,87,16,toc,ok
+1948,full,en,ar1948_full_en.pdf,6,VI,Foreign Exchange Rates,body,88,88,103,16,toc,ok
+1948,full,en,ar1948_full_en.pdf,7,VII,Production and Movements of Gold,body,104,104,122,19,toc,ok
+1948,full,en,ar1948_full_en.pdf,8,VIII,International Credit Conditions and Trend of Interest Rates,body,123,123,141,19,toc,offset-only
+1948,full,en,ar1948_full_en.pdf,9,IX,"European Payments Agreements, Multilateral Monetary Compensation and the European Recovery Program",body,142,142,153,12,toc,ok
+1948,full,en,ar1948_full_en.pdf,10,X,Current Activities of the Bank,body,154,154,161,8,toc,ok
+1948,full,en,ar1948_full_en.pdf,11,XI,Conclusion,body,162,162,173,12,toc,ok
+1948,full,en,ar1948_full_en.pdf,12,,ANNEXES,annex,,174,178,5,toc,search
+1948,full,fr,ar1948_full_fr.pdf,1,I,Introduction,body,5,5,14,10,toc,offset-only
+1948,full,fr,ar1948_full_fr.pdf,2,II,Progrès et régressions en 1947,body,15,15,35,21,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,3,III,Rétablissement de l'ordre monétaire,body,36,36,72,37,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,4,IV,Mouvement des prix,body,73,73,85,13,toc,offset-only
+1948,full,fr,ar1948_full_fr.pdf,5,V,Situation tendue du commerce international,body,86,86,104,19,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,6,VI,Cours des changes,body,105,105,123,19,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,7,VII,Or: production et mouvements,body,124,124,146,23,toc,offset-only
+1948,full,fr,ar1948_full_fr.pdf,8,VIII,Conditions de crédit dans divers pays et tendances des taux d'intérêt,body,147,147,169,23,toc,offset-only
+1948,full,fr,ar1948_full_fr.pdf,9,IX,"Accords de payement européens, compensation monétaire multi- latérale et Programme de redressement européen",body,170,170,183,14,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,10,X,Opérations courantes de la Banque,body,184,184,192,9,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,11,XI,Conclusion,body,193,193,206,14,toc,ok
+1948,full,fr,ar1948_full_fr.pdf,12,,AN N EXES,body,,207,211,5,toc,search
+1949,full,en,ar1949_full_en.pdf,1,,Introductory Remarks,body,5,6,6,1,toc,offset-only
+1949,full,en,ar1949_full_en.pdf,2,I,International Capital Movements and Grants in Aid,body,6,7,33,27,toc,ok
+1949,full,en,ar1949_full_en.pdf,3,II,The End of the Post-war Inflation,body,33,34,71,38,toc,ok
+1949,full,en,ar1949_full_en.pdf,4,III,Towards a more balanced position in Foreign Trade,body,71,72,103,32,toc,ok
+1949,full,en,ar1949_full_en.pdf,5,IV,Period of Price Adjustments,body,103,104,118,15,toc,ok
+1949,full,en,ar1949_full_en.pdf,6,V,Foreign Exchange Rates,body,118,119,141,23,toc,ok
+1949,full,en,ar1949_full_en.pdf,7,VI,Production and Movements of Gold,body,141,142,161,20,toc,ok
+1949,full,en,ar1949_full_en.pdf,8,VII,"Internal Credit conditions, the trend of Interest Rates and the use of Counterpart Funds",body,161,162,214,53,toc,ok
+1949,full,en,ar1949_full_en.pdf,9,IX,Current activities of the Bank,body,214,215,225,11,toc,ok
+1949,full,en,ar1949_full_en.pdf,10,X,Conclusion,body,225,226,258,33,toc,ok
+1949,full,en,ar1949_full_en.pdf,11,,ANNEXES,annex,,259,263,5,toc,search
+1949,full,fr,ar1949_full_fr.pdf,1,,Introduction,body,5,5,6,2,toc,offset-only
+1949,full,fr,ar1949_full_fr.pdf,2,I,Mouvements internationaux de capitaux et transferts sous forme de « do ns »,body,7,7,37,31,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,3,II,La fin de l'inflation d'après guerre,body,38,38,81,44,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,4,III,Vers un meilleur équilibre du commerce extérieur,body,82,82,118,37,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,5,IV,Période d'ajustement des prix,body,119,119,135,17,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,6,V,Cours des changes,body,136,136,161,26,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,7,VI,Production et mouvements d'or,body,162,162,184,23,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,8,VII,"Conditions de crédit intérieures, tendance des taux d'intérêt et utili- sation de la contre-valeur de l'aide américaine",body,185,185,228,44,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,9,VIII,Paiements et compensations entre les pays européens,body,229,229,245,17,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,10,IX,Opérations courantes de la Banque,body,246,246,257,12,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,11,X,Conclusion,body,258,258,291,34,toc,ok
+1949,full,fr,ar1949_full_fr.pdf,12,,ANNEXES,annex,,292,296,5,toc,search
+1950,full,en,ar1950_full_en.pdf,1,I,Introduction,body,5,4,20,17,toc,offset-only
+1950,full,en,ar1950_full_en.pdf,2,II,The Significance of Mounting Production,body,22,21,48,28,toc,ok
+1950,full,en,ar1950_full_en.pdf,3,III,Return to a Balanced System,body,50,49,93,45,toc,ok
+1950,full,en,ar1950_full_en.pdf,4,IV,An Approach to more normal Price Relations,body,95,94,113,20,toc,ok
+1950,full,en,ar1950_full_en.pdf,5,V,A Year of Contrasts in the World's Foreign Trade,body,115,114,146,33,toc,ok
+1950,full,en,ar1950_full_en.pdf,6,VI,A Year of sweeping Changes in Foreign Exchange Rates,body,148,147,168,22,toc,ok
+1950,full,en,ar1950_full_en.pdf,7,VII,Production and Movements of Gold,body,170,169,184,16,toc,ok
+1950,full,en,ar1950_full_en.pdf,8,VIII,"Money, Credit and Interest Rates",body,186,185,222,38,toc,ok
+1950,full,en,ar1950_full_en.pdf,9,IX,Intra-European Payments and Compensations,body,224,223,242,20,toc,ok
+1950,full,en,ar1950_full_en.pdf,10,X,Current Activities of the Bank,body,244,243,254,12,toc,ok
+1950,full,en,ar1950_full_en.pdf,11,XI,Conclusion,body,256,255,271,17,toc,ok
+1950,full,en,ar1950_full_en.pdf,12,,ANNEXES,annex,1,272,314,43,toc,search
+1950,full,fr,ar1950_full_fr.pdf,1,I,Introduction,body,5,4,21,18,toc,offset-only
+1950,full,fr,ar1950_full_fr.pdf,2,II,Importance du développement de la production,body,23,22,54,33,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,3,III,Retour à un meilleur équilibre,body,56,55,103,49,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,4,IV,Rapport plus normal entre les prix,body,105,104,126,23,toc,offset-only
+1950,full,fr,ar1950_full_fr.pdf,5,V,Année de contrastes dans le commerce mondial,body,128,127,162,36,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,6,VI,Année d'ajustements monétaires d'une ampleur exceptionnelle,body,164,163,187,25,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,7,VII,Production et mouvements d'or,body,189,188,205,18,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,8,VIII,"Monnaie, crédit et taux d'intérêt",body,207,206,247,42,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,9,IX,Paiements et compensations entre les pays européens,body,249,248,270,23,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,10,X,Opérations courantes de la Banque,body,272,271,283,13,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,11,,Conclusion,body,285,284,302,19,toc,ok
+1950,full,fr,ar1950_full_fr.pdf,12,,ANNEXES,annex,,303,345,43,toc,search
+1951,full,en,ar1951_full_en.pdf,1,I,Introduction,body,5,4,34,31,toc,offset-only
+1951,full,en,ar1951_full_en.pdf,2,II,Anew Set of Problems from the middle of 1950,body,36,35,64,30,toc,ok
+1951,full,en,ar1951_full_en.pdf,3,III,The Boom in World Prices,body,66,65,89,25,toc,offset-only
+1951,full,en,ar1951_full_en.pdf,4,IV,A better Balance in World Trade,body,91,90,124,35,toc,ok
+1951,full,en,ar1951_full_en.pdf,5,V,Consolidation of Foreign Exchange Rates,body,126,125,147,23,toc,ok
+1951,full,en,ar1951_full_en.pdf,6,VI,Gold and Movements of Monetary Reserves,body,149,148,171,24,toc,ok
+1951,full,en,ar1951_full_en.pdf,7,VII,"Money, Interest Rates and Credit",body,173,172,212,41,toc,ok
+1951,full,en,ar1951_full_en.pdf,8,VIII,From the Intra-European Payments Schemes to the European Payments Union,body,214,213,237,25,toc,ok
+1951,full,en,ar1951_full_en.pdf,9,IX,Current Activities of the Bank,body,239,238,248,11,toc,ok
+1951,full,en,ar1951_full_en.pdf,10,X,Conclusion,body,250,249,253,5,toc,ok
+1951,full,en,ar1951_full_en.pdf,11,,ANNEXES,annex,,254,258,5,toc,search
+1951,full,fr,ar1951_full_fr.pdf,1,I,Introduction,body,5,4,38,35,toc,offset-only
+1951,full,fr,ar1951_full_fr.pdf,2,II,Une nouvelle série de problèmes à partir du milieu de 1950,body,40,39,72,34,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,3,III,Hausse rapide des prix mondiaux,body,74,73,101,29,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,4,IV,Un meilleur équilibre dans le commerce mondial,body,103,102,139,38,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,5,V,Consolidation des cours des changes,body,141,140,164,25,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,6,VI,L'or et l'évolution des réserves monétaires,body,166,165,235,71,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,7,VIII,Des systèmes de paiements entre pays européens à l'Union Européenne de Paiements,body,237,236,263,28,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,8,IX,Opérations courantes de la Banque,body,265,264,275,12,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,9,X,Conclusion,body,277,276,280,5,toc,ok
+1951,full,fr,ar1951_full_fr.pdf,10,,ANNEXES,annex,,281,285,5,toc,search
+1952,full,en,ar1952_full_en.pdf,1,I,Introduction,body,1,6,40,35,toc,offset-only
+1952,full,en,ar1952_full_en.pdf,2,II,The Volume of Production and Monetary Stability,body,36,41,72,32,toc,ok
+1952,full,en,ar1952_full_en.pdf,3,III,Price Movements,body,68,73,94,22,toc,ok
+1952,full,en,ar1952_full_en.pdf,4,IV,Expansion in World Trade,body,90,95,130,36,toc,ok
+1952,full,en,ar1952_full_en.pdf,5,V,Foreign Exchange Rates,body,126,131,157,27,toc,ok
+1952,full,en,ar1952_full_en.pdf,6,VI,Gold and Movements of Monetary Reserves,body,153,158,182,25,toc,ok
+1952,full,en,ar1952_full_en.pdf,7,VII,"Money, Interest Rates and Credit",body,178,183,216,34,toc,ok
+1952,full,en,ar1952_full_en.pdf,8,VIII,The State of the Public Finances,body,212,217,231,15,toc,ok
+1952,full,en,ar1952_full_en.pdf,9,IX,European Payments Union,body,227,232,254,23,toc,ok
+1952,full,en,ar1952_full_en.pdf,10,X,Current Activities of the Bank,body,250,255,270,16,toc,ok
+1952,full,en,ar1952_full_en.pdf,11,,ANNEXES,annex,,271,275,5,toc,search
+1952,full,fr,ar1952_full_fr.pdf,1,I,Introduction,body,1,6,44,39,toc,offset-only
+1952,full,fr,ar1952_full_fr.pdf,2,II,Volume de production et stabilité monétaire,body,40,45,79,35,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,3,III,Évolution des prix,body,75,80,103,24,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,4,IV,Expansion du commerce mondial,body,99,104,143,40,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,5,V,Cours des changes,body,139,144,173,30,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,6,VI,L'or et l'évolution des réserves monétaires,body,169,174,201,28,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,7,VII,"Monnaie, taux d'intérêt et crédit",body,197,202,238,37,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,8,VIII,Situation des finances publiques,body,234,239,254,16,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,9,IX,Union Européenne de Paiements,body,250,255,280,26,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,10,X,Opérations courantes de la Banque,body,276,281,291,11,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,11,XI,Conclusion,body,287,292,297,6,toc,ok
+1952,full,fr,ar1952_full_fr.pdf,12,,ANNEXES,annex,,298,302,5,toc,search
+1953,full,en,ar1953_full_en.pdf,1,I,Introduction,body,1,7,42,36,toc,offset-only
+1953,full,en,ar1953_full_en.pdf,2,II,The Financing of Investment,body,37,43,81,39,toc,ok
+1953,full,en,ar1953_full_en.pdf,3,III,Price Movements,body,76,82,101,20,toc,ok
+1953,full,en,ar1953_full_en.pdf,4,IV,A Pause in the Expansion of World Trade,body,96,102,130,29,toc,ok
+1953,full,en,ar1953_full_en.pdf,5,V,Foreign Exchange Rates,body,125,131,147,17,toc,ok
+1953,full,en,ar1953_full_en.pdf,6,VI,"Gold, Foreign Exchange Reserves and International Capital Movements",body,142,148,168,21,toc,ok
+1953,full,en,ar1953_full_en.pdf,7,VII,"Money, Interest Rates and Credit",body,163,169,194,26,toc,ok
+1953,full,en,ar1953_full_en.pdf,8,VIII,European Payments Union,body,189,195,222,28,toc,ok
+1953,full,en,ar1953_full_en.pdf,9,IX,Current Activities of the Bank,body,217,223,235,13,toc,ok
+1953,full,en,ar1953_full_en.pdf,10,X,Conclusion,body,230,236,241,6,toc,ok
+1953,full,en,ar1953_full_en.pdf,11,,ANNEXES,annex,,242,246,5,toc,search
+1953,full,fr,ar1953_full_fr.pdf,1,I,Introduction,body,1,8,45,38,toc,offset-only
+1953,full,fr,ar1953_full_fr.pdf,2,II,Financement des investissements,body,39,46,89,44,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,3,III,Evolution des prix,body,83,90,111,22,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,4,IV,Un temps d'arrêt dans l'expansion du commerce mondial,body,105,112,143,32,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,5,V,Cours des changes,body,137,144,161,18,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,6,VI,"Or, réserves de devises et mouvements internationaux de capitaux",body,155,162,184,23,toc,offset-only
+1953,full,fr,ar1953_full_fr.pdf,7,VII,"Monnaies, taux d'intérêt et crédit",body,178,185,212,28,toc,offset-only
+1953,full,fr,ar1953_full_fr.pdf,8,VIII,Union Européenne de Paiements,body,206,213,243,31,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,9,IX,Opérations courantes de la Banque,body,237,244,256,13,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,10,X,Conclusion,body,250,257,262,6,toc,ok
+1953,full,fr,ar1953_full_fr.pdf,11,,ANNEXES,annex,,263,267,5,toc,search
+1954,full,en,ar1954_full_en.pdf,1,I,Introduction,body,1,7,38,32,toc,offset-only
+1954,full,en,ar1954_full_en.pdf,2,II,The Basis of Economic Growth,body,33,39,69,31,toc,ok
+1954,full,en,ar1954_full_en.pdf,3,III,Prices: Individual Variations and Overall Stability,body,64,70,88,19,toc,offset-only
+1954,full,en,ar1954_full_en.pdf,4,IV,Foreign Trade and the Balance of Payments,body,83,89,126,38,toc,ok
+1954,full,en,ar1954_full_en.pdf,5,V,Foreign Exchange Rates and Markets,body,121,127,149,23,toc,ok
+1954,full,en,ar1954_full_en.pdf,6,VI,Gold Production and Monetary Reserves,body,144,150,168,19,toc,ok
+1954,full,en,ar1954_full_en.pdf,7,VII,Another Year of Flexible Credit Policies,body,163,169,202,34,toc,ok
+1954,full,en,ar1954_full_en.pdf,8,VIII,European Payments Union,body,197,203,219,17,toc,ok
+1954,full,en,ar1954_full_en.pdf,9,IX,Current Activities of the Bank,body,214,220,232,13,toc,ok
+1954,full,en,ar1954_full_en.pdf,10,X,Conclusion,body,227,233,236,4,toc,ok
+1954,full,en,ar1954_full_en.pdf,11,,ANNEXES,annex,,237,241,5,toc,search
+1954,full,fr,ar1954_full_fr.pdf,1,I,Introduction,body,1,7,42,36,toc,offset-only
+1954,full,fr,ar1954_full_fr.pdf,2,II,Les bases du développement économique,body,37,43,77,35,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,3,III,Pr ix : Fluctuation sin di vi du el le set st a bi lit é g é n é ra le 7 2,body,,78,97,20,toc,search
+1954,full,fr,ar1954_full_fr.pdf,4,IV,Commerce extérieur et balance des paiements,body,92,98,140,43,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,5,V,Cours et marchés des changes,body,135,141,166,26,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,6,VI,Production d'or et réserves monétaires,body,161,167,225,59,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,7,VIII,Union Européenne de Paiements,body,220,226,244,19,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,8,IX,Opérations courantes de la Banque,body,239,245,257,13,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,9,X,Conclusion,body,252,258,261,4,toc,ok
+1954,full,fr,ar1954_full_fr.pdf,10,,ANNEXES,annex,,262,266,5,toc,search
+1955,full,en,ar1955_full_en.pdf,1,I,Introduction,body,1,7,36,30,toc,offset-only
+1955,full,en,ar1955_full_en.pdf,2,II,Financial Policy and the Growth of Trade,body,31,37,70,34,toc,ok
+1955,full,en,ar1955_full_en.pdf,3,III,Flexible Prices and Overall Stability,body,65,71,86,16,toc,ok
+1955,full,en,ar1955_full_en.pdf,4,IV,Foreign Trade,body,81,87,114,28,toc,ok
+1955,full,en,ar1955_full_en.pdf,5,V,Foreign Exchange Markets,body,109,115,131,17,toc,ok
+1955,full,en,ar1955_full_en.pdf,6,VI,Gold Production and Monetary Reserves,body,126,132,150,19,toc,ok
+1955,full,en,ar1955_full_en.pdf,7,VII,Credit and Money in 1954-55,body,145,151,178,28,toc,ok
+1955,full,en,ar1955_full_en.pdf,8,VIII,European Payments Union,body,173,179,196,18,toc,ok
+1955,full,en,ar1955_full_en.pdf,9,IX,Current Activities of the Bank,body,191,197,210,14,toc,ok
+1955,full,en,ar1955_full_en.pdf,10,X,Conclusion,body,205,211,254,44,toc,ok
+1955,full,fr,ar1955_full_fr.pdf,1,I,Introduction,body,1,7,39,33,toc,offset-only
+1955,full,fr,ar1955_full_fr.pdf,2,II,Politique financière et développement du commerce,body,34,40,76,37,toc,ok
+1955,full,fr,ar1955_full_fr.pdf,3,III,Prix flexibles mais dans l'ensemble stables,body,71,77,94,18,toc,ok
+1955,full,fr,ar1955_full_fr.pdf,4,IV,Commerce extérieur,body,89,95,126,32,toc,ok
+1955,full,fr,ar1955_full_fr.pdf,5,V,Marchés des changes,body,121,127,145,19,toc,ok
+1955,full,fr,ar1955_full_fr.pdf,6,VI,Production d'or et réserves monétaires,body,140,146,196,51,toc,ok
+1955,full,fr,ar1955_full_fr.pdf,7,VIII,Union Européenne de Paiements,body,191,197,275,79,toc,ok
+1956,full,en,ar1956_full_en.pdf,1,I,Introduction,body,1,8,39,32,toc,offset-only
+1956,full,en,ar1956_full_en.pdf,2,II,The Scope of Monetary Policy,body,33,40,84,45,toc,ok
+1956,full,en,ar1956_full_en.pdf,3,III,Prices and Production,body,78,85,99,15,toc,ok
+1956,full,en,ar1956_full_en.pdf,4,IV,Foreign Trade,body,93,100,132,33,toc,ok
+1956,full,en,ar1956_full_en.pdf,5,V,Foreign Exchanges,body,126,133,152,20,toc,ok
+1956,full,en,ar1956_full_en.pdf,6,VI,Gold Production and Monetary Reserves,body,146,153,172,20,toc,ok
+1956,full,en,ar1956_full_en.pdf,7,VII,Money and Credit,body,166,173,205,33,toc,ok
+1956,full,en,ar1956_full_en.pdf,8,VIII,European Payments Union,body,199,206,221,16,toc,ok
+1956,full,en,ar1956_full_en.pdf,9,IX,Current Activities of the Bank,body,215,222,234,13,toc,ok
+1956,full,en,ar1956_full_en.pdf,10,X,Conclusion,body,228,235,237,3,toc,ok
+1956,full,en,ar1956_full_en.pdf,11,,Balance sheet as at 31st March 1956 and Profit and Loss Account for the financial year ended 31st March 1956,annex,,238,242,5,toc,search
+1956,full,fr,ar1956_full_fr.pdf,1,I,Introduction,body,1,8,43,36,toc,offset-only
+1956,full,fr,ar1956_full_fr.pdf,2,II,Portée de la politique monétaire,body,37,44,93,50,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,3,III,Prix et production,body,87,94,109,16,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,4,IV,Commerce extérieur,body,103,110,146,37,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,5,V,Changes,body,140,147,168,22,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,6,VI,Production d'or et réserves monétaires,body,162,169,190,22,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,7,VII,Monnaie et crédit,body,184,191,225,35,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,8,VIII,Union européenne de paiements,body,219,226,243,18,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,9,IX,Opérations courantes de la Banque,body,237,244,257,14,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,10,X,Conclusion,body,251,258,265,8,toc,ok
+1956,full,fr,ar1956_full_fr.pdf,11,,Bilan au 31 mars 1956 et compte de profits et pertes de l'exercice clos le 31 mars 1956. * * * LISTE DES TABLEAUX ET DES GRAPHIQUES,annex,,,,,toc,missing
+1957,full,en,ar1957_full_en.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1957,full,en,ar1957_full_en.pdf,2,I,Monetary and Economic Developments,body,3,10,29,20,toc,ok
+1957,full,en,ar1957_full_en.pdf,3,II,Economic Expansion and the Formation of Savings,body,23,30,67,38,toc,offset-only
+1957,full,en,ar1957_full_en.pdf,4,III,Money and Credit,body,61,68,110,43,toc,ok
+1957,full,en,ar1957_full_en.pdf,5,IV,World Markets and Domestic Prices,body,104,111,133,23,toc,ok
+1957,full,en,ar1957_full_en.pdf,6,V,Foreign Trade and Payments,body,127,134,171,38,toc,ok
+1957,full,en,ar1957_full_en.pdf,7,VI,Gold Production and Monetary Reserves,body,165,172,191,20,toc,ok
+1957,full,en,ar1957_full_en.pdf,8,VII,Foreign Exchange,body,185,192,215,24,toc,ok
+1957,full,en,ar1957_full_en.pdf,9,VIII,European Payments Union,body,209,216,229,14,toc,ok
+1957,full,en,ar1957_full_en.pdf,10,IX,Banking Operations during the Period 1947-57,body,223,230,238,9,toc,ok
+1957,full,en,ar1957_full_en.pdf,11,X,Current Activities of the Bank,body,232,239,250,12,toc,ok
+1957,full,en,ar1957_full_en.pdf,12,,Conclusion,body,244,251,253,3,toc,ok
+1957,full,en,ar1957_full_en.pdf,13,,Balance sheet as at 31st March 1957 and Profit and Loss Account for the financial year ended 31st March 1957,annex,,254,258,5,toc,search
+1957,full,fr,ar1957_full_fr.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1957,full,fr,ar1957_full_fr.pdf,2,I,Evolution monétaire et économique,body,3,10,32,23,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,3,II,Expansion économique et formation des épargnes,body,26,33,76,44,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,4,III,Monnaie et crédit,body,70,77,124,48,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,5,IV,Marchés mondiaux et prix nationaux,body,118,125,150,26,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,6,V,Commerce extérieur et paiements,body,144,151,194,44,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,7,VI,Production d'or et réserves monétaires,body,188,195,216,22,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,8,VII,Changes,body,210,217,243,27,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,9,VIII,Union européenne de paiements,body,237,244,258,15,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,10,IX,Activité bancaire au cours de la période 1947-57,body,252,259,267,9,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,11,X,Opérations courantes de la Banque,body,261,268,280,13,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,12,,Conclusion,body,274,281,289,9,toc,ok
+1957,full,fr,ar1957_full_fr.pdf,13,,Bilan au 31 mars 1957 et compte de profits et pertes de l'exercice clos le 31 mars 1957,annex,,,,,toc,missing
+1958,full,en,ar1958_full_en.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1958,full,en,ar1958_full_en.pdf,2,I,Survey of Monetary and Economic Developments,body,3,10,32,23,toc,ok
+1958,full,en,ar1958_full_en.pdf,3,II,Savings Flows and Capital Markets,body,26,33,65,33,toc,ok
+1958,full,en,ar1958_full_en.pdf,4,III,Money and Credit,body,59,66,106,41,toc,ok
+1958,full,en,ar1958_full_en.pdf,5,IV,Prices and Production,body,100,107,125,19,toc,ok
+1958,full,en,ar1958_full_en.pdf,6,V,World Trade and Payments,body,119,126,158,33,toc,ok
+1958,full,en,ar1958_full_en.pdf,7,VI,Gold Production and Monetary Reserves,body,152,159,177,19,toc,ok
+1958,full,en,ar1958_full_en.pdf,8,VII,Foreign Exchange,body,171,178,202,25,toc,ok
+1958,full,en,ar1958_full_en.pdf,9,VIII,European Payments Union,body,196,203,217,15,toc,ok
+1958,full,en,ar1958_full_en.pdf,10,IX,Current Activities of the Bank,body,211,218,231,14,toc,ok
+1958,full,en,ar1958_full_en.pdf,11,,Conclusion,body,225,232,235,4,toc,ok
+1958,full,en,ar1958_full_en.pdf,12,,Balance sheet as at 31st March 1958 and Profit and Loss Account for the financial year ended 31st March 1958,annex,,236,240,5,toc,search
+1958,full,fr,ar1958_full_fr.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1958,full,fr,ar1958_full_fr.pdf,2,I,Aperçu de l'évolution monétaire et économique,body,3,10,36,27,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,3,II,Courants d'épargne et marchés des capitaux,body,30,37,75,39,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,4,III,Monnaie et crédit,body,69,76,122,47,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,5,IV,Prix et production,body,116,123,144,22,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,6,V,Commerce mondial et paiements,body,138,145,183,39,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,7,VI,Production d'or et réserves monétaires,body,177,184,234,51,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,8,VIII,Union européenne de paiements,body,228,235,251,17,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,9,IX,Opérations courantes de la Banque,body,245,252,266,15,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,10,,Conclusion,body,260,267,276,10,toc,ok
+1958,full,fr,ar1958_full_fr.pdf,11,,Bilan au 31 mars 1958 et compte de profits et pertes pour l'exercice clos le 31 mars 1958. LISTE DES TABLEAUX ET DES GRAPHIQUES,annex,,,,,toc,missing
+1959,full,en,ar1959_full_en.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1959,full,en,ar1959_full_en.pdf,2,I,Survey of Monetary and Economic Developments,body,3,10,35,26,toc,ok
+1959,full,en,ar1959_full_en.pdf,3,II,"The National Product , Saving and Investment",body,29,36,66,31,toc,ok
+1959,full,en,ar1959_full_en.pdf,4,III,"Money , Credit and Capital Markets",body,60,67,110,44,toc,ok
+1959,full,en,ar1959_full_en.pdf,5,IV,Domestic and World - Market Prices,body,104,111,134,24,toc,ok
+1959,full,en,ar1959_full_en.pdf,6,V,World Trade and Payments,body,128,135,169,35,toc,ok
+1959,full,en,ar1959_full_en.pdf,7,VI,Gold Production and Monetary Reserves,body,163,170,190,21,toc,ok
+1959,full,en,ar1959_full_en.pdf,8,VII,Foreign Exchange,body,184,191,208,18,toc,ok
+1959,full,en,ar1959_full_en.pdf,9,VIII,From the European Payments Union to the European Monetary Agreement,body,202,209,231,23,toc,ok
+1959,full,en,ar1959_full_en.pdf,10,IX,Current Activities of the Bank,body,225,232,247,16,toc,ok
+1959,full,en,ar1959_full_en.pdf,11,,Conclusion,body,241,248,251,4,toc,ok
+1959,full,en,ar1959_full_en.pdf,12,,Balance sheet as at 31st March 1959 and Profit and Loss Account for the financial year ended 31st March 1959,annex,,252,256,5,toc,search
+1959,full,fr,ar1959_full_fr.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1959,full,fr,ar1959_full_fr.pdf,2,I,Aperçu de l'évolution monétaire et économique,body,3,10,39,30,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,3,II,"Produit national, épargne et investissement",body,33,40,76,37,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,4,III,"Monnaie, crédit et marchés des capitaux",body,70,77,128,52,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,5,IV,Prix nationaux et prix mondiaux,body,122,129,157,29,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,6,V,Commerce mondial et paiements,body,151,158,200,43,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,7,VI,Production d'or et réserves monétaires,body,194,201,225,25,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,8,VII,Changes,body,219,226,247,22,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,9,VIII,De l'Union européenne de paiements à l'Accord monétaire européen,body,241,248,273,26,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,10,IX,Opérations courantes de la Banque,body,267,274,291,18,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,11,,Conclusion,body,285,292,300,9,toc,ok
+1959,full,fr,ar1959_full_fr.pdf,12,,Bilan au 31 mars 1959 et compte de profits et pertes de l'exercice clos le 31 mars 1959. LISTE DES TABLEAUX ET DES GRAPHIQUES,annex,,,,,toc,missing
+1960,full,en,ar1960_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1960,full,en,ar1960_full_en.pdf,2,I,Survey of Monetary and Economic Developments,body,3,9,31,23,toc,ok
+1960,full,en,ar1960_full_en.pdf,3,II,The Formation and Use of the National Product,body,26,32,63,32,toc,ok
+1960,full,en,ar1960_full_en.pdf,4,III,"Money, Credit and Capital Markets",body,58,64,99,36,toc,ok
+1960,full,en,ar1960_full_en.pdf,5,IV,Domestic and World-Market Prices,body,94,100,113,14,toc,ok
+1960,full,en,ar1960_full_en.pdf,6,V,World Trade and Payments,body,108,114,138,25,toc,ok
+1960,full,en,ar1960_full_en.pdf,7,VI,"Gold, Reserves and Foreign Exchange",body,133,139,171,33,toc,ok
+1960,full,en,ar1960_full_en.pdf,8,VII,The European Monetary Agreement,body,166,172,180,9,toc,ok
+1960,full,en,ar1960_full_en.pdf,9,VIII,Current Activities of the Bank,body,175,181,194,14,toc,ok
+1960,full,en,ar1960_full_en.pdf,10,,Conclusion,body,189,195,198,4,toc,ok
+1960,full,en,ar1960_full_en.pdf,11,,Balance sheet as at 31st March i960 and Profit and Loss Account for the financial year ended 31st March i960,annex,,199,203,5,toc,search
+1960,full,fr,ar1960_full_fr.pdf,1,,Introduction,body,1,8,9,2,toc,offset-only
+1960,full,fr,ar1960_full_fr.pdf,2,I,Aperçu de l'évolution monétaire et économique,body,3,10,37,28,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,3,II,Formation et utilisation du produit national,body,31,38,76,39,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,4,III,"Monnaie, crédit et marchés des capitaux",body,70,77,119,43,toc,offset-only
+1960,full,fr,ar1960_full_fr.pdf,5,IV,Prix nationaux et prix mondiaux,body,113,120,136,17,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,6,V,Echanges et paiements internationaux,body,130,137,168,32,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,7,VI,"Or, réserves monétaires et changes",body,162,169,217,49,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,8,VIII,Opérations courantes de la Banque,body,211,218,233,16,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,9,,Conclusion,body,227,234,243,10,toc,ok
+1960,full,fr,ar1960_full_fr.pdf,10,,Bilan au 31 mars 1960 et compte de profits et pertes de l'exercice clos le 31 mars 1960 LISTED ES TABLE A UX ET DES GRAPH IQU ES,annex,,,,,toc,missing
+1961,full,en,ar1961_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1961,full,en,ar1961_full_en.pdf,2,Part I,Problems of Economic and Financial Policy in 1960-61,body,3,9,38,30,toc,ok
+1961,full,en,ar1961_full_en.pdf,3,I,The Formation and Use of the National Product,body,33,39,58,20,toc,ok
+1961,full,en,ar1961_full_en.pdf,4,II,"Money , Credit and Capital Markets",body,53,59,92,34,toc,ok
+1961,full,en,ar1961_full_en.pdf,5,III,Domestic and World - Market Prices,body,87,93,108,16,toc,ok
+1961,full,en,ar1961_full_en.pdf,6,IV,World Trade and Payments,body,103,109,133,25,toc,ok
+1961,full,en,ar1961_full_en.pdf,7,V,"Gold, Reserves and Foreign Exchange",body,128,134,164,31,toc,ok
+1961,full,en,ar1961_full_en.pdf,8,VI,The European Monetary Agreement,body,159,165,170,6,toc,ok
+1961,full,en,ar1961_full_en.pdf,9,Part III,Activities of the Bank,body,165,171,186,16,toc,ok
+1961,full,en,ar1961_full_en.pdf,10,,Conclusion,body,181,187,190,4,toc,ok
+1961,full,en,ar1961_full_en.pdf,11,,Balance sheet as at 31st March 1961 and Profit and Loss Account for the financial year ended 31st March 1961,annex,,191,195,5,toc,search
+1962,full,en,ar1962_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1962,full,en,ar1962_full_en.pdf,2,Part I,Policy Problems and Tendencies in 1961-62,body,,9,42,34,toc,search
+1962,full,en,ar1962_full_en.pdf,3,I,The Output and Demand Situation,body,37,43,58,16,toc,ok
+1962,full,en,ar1962_full_en.pdf,4,II,"Money, Credit and Capital Markets",body,53,59,92,34,toc,ok
+1962,full,en,ar1962_full_en.pdf,5,III,Domestic and International Prices,body,87,93,108,16,toc,ok
+1962,full,en,ar1962_full_en.pdf,6,IV,World Trade and Payments,body,103,109,128,20,toc,ok
+1962,full,en,ar1962_full_en.pdf,7,V,"Gold , Reserves and Foreign Exchange",body,123,129,160,32,toc,ok
+1962,full,en,ar1962_full_en.pdf,8,VI,The European Monetary Agreement,body,155,161,167,7,toc,ok
+1962,full,en,ar1962_full_en.pdf,9,Part III,Activities of the Bank,body,162,168,182,15,toc,ok
+1962,full,en,ar1962_full_en.pdf,10,,Conclusion,body,177,183,185,3,toc,ok
+1962,full,en,ar1962_full_en.pdf,11,,Balance sheet as at 31st March 1962 and Profit and Loss Account for the financial year ended 31st March 1962,annex,,186,190,5,toc,search
+1963,full,en,ar1963_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1963,full,en,ar1963_full_en.pdf,2,Part I,Current Economic Trends and Policies 1962-63,body,,9,39,31,toc,search
+1963,full,en,ar1963_full_en.pdf,3,I,Financial Flows and Policies,body,34,40,77,38,toc,ok
+1963,full,en,ar1963_full_en.pdf,4,II,Domestic and International Prices,body,72,78,94,17,toc,ok
+1963,full,en,ar1963_full_en.pdf,5,III,World Trade and Payments,body,89,95,119,25,toc,ok
+1963,full,en,ar1963_full_en.pdf,6,IV,"Gold, Reserves and Foreign Exchange",body,114,120,153,34,toc,ok
+1963,full,en,ar1963_full_en.pdf,7,V,The European Monetary Agreement,body,148,154,161,8,toc,ok
+1963,full,en,ar1963_full_en.pdf,8,Part III,Activities of the Bank,body,156,162,175,14,toc,ok
+1963,full,en,ar1963_full_en.pdf,9,,Conclusion,body,170,176,178,3,toc,ok
+1963,full,en,ar1963_full_en.pdf,10,,Balance sheet as at 31st March 1963 and Profit and Loss Account for the financial year ended 31st March 1963,annex,,179,183,5,toc,search
+1964,full,en,ar1964_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1964,full,en,ar1964_full_en.pdf,2,Part I,Current Economic Trends and Policies 1963-64,body,,9,36,28,toc,search
+1964,full,en,ar1964_full_en.pdf,3,I,Credit Developments and Policies,body,31,37,70,34,toc,ok
+1964,full,en,ar1964_full_en.pdf,4,II,Domestic and International Prices,body,65,71,84,14,toc,ok
+1964,full,en,ar1964_full_en.pdf,5,III,World Trade and Payments,body,79,85,106,22,toc,ok
+1964,full,en,ar1964_full_en.pdf,6,IV,"Gold, Reserves and Foreign Exchange",body,101,107,132,26,toc,ok
+1964,full,en,ar1964_full_en.pdf,7,V,The Euro - Currency Market,body,127,133,147,15,toc,ok
+1964,full,en,ar1964_full_en.pdf,8,VI,The European Monetary Agreement,body,142,148,154,7,toc,ok
+1964,full,en,ar1964_full_en.pdf,9,Part III,Activities of the Bank,body,149,155,168,14,toc,ok
+1964,full,en,ar1964_full_en.pdf,10,,Conclusion,body,163,169,171,3,toc,ok
+1964,full,en,ar1964_full_en.pdf,11,,Balance sheet as at 31st March 1964 and Profit and Loss Account for the financial year ended 31st March 1964,annex,,172,176,5,toc,search
+1965,full,en,ar1965_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1965,full,en,ar1965_full_en.pdf,2,Part I,Current Economic Trends and Policies 1964-65,body,3,9,42,34,toc,ok
+1965,full,en,ar1965_full_en.pdf,3,I,Credit Developments and Policies,body,37,43,81,39,toc,ok
+1965,full,en,ar1965_full_en.pdf,4,II,World Trade and Payments,body,76,82,111,30,toc,ok
+1965,full,en,ar1965_full_en.pdf,5,III,"Gold , Reserves and Foreign Exchange",body,106,112,137,26,toc,ok
+1965,full,en,ar1965_full_en.pdf,6,IV,The Euro - Currency Market,body,132,138,149,12,toc,ok
+1965,full,en,ar1965_full_en.pdf,7,V,The European Monetary Agreement,body,144,150,169,20,toc,ok
+1965,full,en,ar1965_full_en.pdf,8,,Conclusion,body,164,170,172,3,toc,ok
+1965,full,en,ar1965_full_en.pdf,9,,Balance sheet as at 31st March 1965 and Profit and Loss Account for the financial year ended 31st March 1965,annex,,173,177,5,toc,search
+1966,full,en,ar1966_full_en.pdf,1,,Introduction,body,1,7,44,38,toc,offset-only
+1966,full,en,ar1966_full_en.pdf,2,Part I,Current Economic Trends and Policies 1965-66,body,,,,,toc,missing
+1966,full,en,ar1966_full_en.pdf,3,I,Credit Developments and Policies,body,39,45,90,46,toc,ok
+1966,full,en,ar1966_full_en.pdf,4,II,World Trade and Payments,body,85,91,119,29,toc,ok
+1966,full,en,ar1966_full_en.pdf,5,III,"Gold, Reserves and Foreign Exchange",body,114,120,143,24,toc,ok
+1966,full,en,ar1966_full_en.pdf,6,IV,The Euro - Currency Market,body,138,144,157,14,toc,ok
+1966,full,en,ar1966_full_en.pdf,7,V,The European Monetary Agreement,body,152,158,162,5,toc,ok
+1966,full,en,ar1966_full_en.pdf,8,Part III,Activities of the Bank,body,157,163,178,16,toc,ok
+1966,full,en,ar1966_full_en.pdf,9,,Conclusion,body,173,179,181,3,toc,ok
+1966,full,en,ar1966_full_en.pdf,10,,Balance sheet as at 31st March 1966 and Profit and Loss Account for the financial year ended 31st March 1966,annex,,182,186,5,toc,search
+1967,full,en,ar1967_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1967,full,en,ar1967_full_en.pdf,2,Part I,Current Economic Trends and Policies 1966-67,body,,9,43,35,toc,search
+1967,full,en,ar1967_full_en.pdf,3,I,Credit Developments and Policies,body,38,44,84,41,toc,ok
+1967,full,en,ar1967_full_en.pdf,4,II,World Trade and Payments,body,79,85,115,31,toc,ok
+1967,full,en,ar1967_full_en.pdf,5,III,"Gold, Reserves and Foreign Exchange n o",body,,116,143,28,toc,search
+1967,full,en,ar1967_full_en.pdf,6,IV,The Euro - Currency Market,body,138,144,158,15,toc,ok
+1967,full,en,ar1967_full_en.pdf,7,V,The European Monetary Agreement,body,153,159,163,5,toc,ok
+1967,full,en,ar1967_full_en.pdf,8,Part III,Activities of the Bank,body,158,164,179,16,toc,ok
+1967,full,en,ar1967_full_en.pdf,9,,Conclusion,body,174,180,182,3,toc,ok
+1967,full,en,ar1967_full_en.pdf,10,,Balance sheet as at 31st March 1967 and Profit and Loss Account for the financial year ended 31st March 1967,annex,,183,187,5,toc,search
+1968,full,en,ar1968_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1968,full,en,ar1968_full_en.pdf,2,I,"Sterling, the Dollar and Gold",body,3,9,49,41,toc,ok
+1968,full,en,ar1968_full_en.pdf,3,II,"Developments in Continental Europe, Canada and Japan",body,44,50,89,40,toc,ok
+1968,full,en,ar1968_full_en.pdf,4,III,World Trade and Payments,body,84,90,115,26,toc,ok
+1968,full,en,ar1968_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange n o",body,,116,150,35,toc,search
+1968,full,en,ar1968_full_en.pdf,6,V,The Euro-Currency Market,body,145,151,167,17,toc,ok
+1968,full,en,ar1968_full_en.pdf,7,VI,The European Monetary Agreement,body,162,168,173,6,toc,ok
+1968,full,en,ar1968_full_en.pdf,8,VII,Activities of the Bank,body,168,174,188,15,toc,ok
+1968,full,en,ar1968_full_en.pdf,9,,Conclusion,body,183,189,192,4,toc,ok
+1968,full,en,ar1968_full_en.pdf,10,,Balance sheet as at 31st March 1968 and Profit and Loss Account for the financial year ended 31st March 1968,annex,,193,197,5,toc,search
+1969,full,en,ar1969_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1969,full,en,ar1969_full_en.pdf,2,I,Key Sources of Imbalance,body,,9,42,34,toc,search
+1969,full,en,ar1969_full_en.pdf,3,II,"Money , Credit and Capital Markets",body,37,43,81,39,toc,ok
+1969,full,en,ar1969_full_en.pdf,4,III,World Trade and Payments,body,76,82,109,28,toc,ok
+1969,full,en,ar1969_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,104,110,145,36,toc,ok
+1969,full,en,ar1969_full_en.pdf,6,V,The Euro - Currency Market,body,140,146,162,17,toc,ok
+1969,full,en,ar1969_full_en.pdf,7,VI,The European Monetary Agreement,body,157,163,169,7,toc,ok
+1969,full,en,ar1969_full_en.pdf,8,VII,Activities of the Bank,body,164,170,185,16,toc,ok
+1969,full,en,ar1969_full_en.pdf,9,,Conclusion,body,180,186,190,5,toc,ok
+1969,full,en,ar1969_full_en.pdf,10,,Balance sheet and Profit and Loss Account as at 31st March,annex,,191,195,5,toc,search
+1970,full,en,ar1970_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1970,full,en,ar1970_full_en.pdf,2,I,"Survey of Economic Developments and Policies, 1969-70",body,3,9,43,35,toc,ok
+1970,full,en,ar1970_full_en.pdf,3,II,"Money, Credit and Capital Markets",body,38,44,84,41,toc,ok
+1970,full,en,ar1970_full_en.pdf,4,III,World Trade and Payments,body,79,85,114,30,toc,ok
+1970,full,en,ar1970_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,109,115,150,36,toc,ok
+1970,full,en,ar1970_full_en.pdf,6,V,The Euro - Currency Market,body,145,151,169,19,toc,ok
+1970,full,en,ar1970_full_en.pdf,7,VI,The European Monetary Agreement,body,164,170,176,7,toc,ok
+1970,full,en,ar1970_full_en.pdf,8,VII,Activities of the Bank,body,171,177,193,17,toc,ok
+1970,full,en,ar1970_full_en.pdf,9,,Conclusion,body,188,194,198,5,toc,ok
+1970,full,en,ar1970_full_en.pdf,10,,Balance Sheet and Profit and Loss Account as at 31st March 1970,annex,,199,204,6,toc,search
+1971,full,en,ar1971_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1971,full,en,ar1971_full_en.pdf,2,I,"Survey of Economic Developments and Policies, 1970-71",body,3,9,51,43,toc,ok
+1971,full,en,ar1971_full_en.pdf,3,II,"Money, Credit and Capital Markets",body,46,52,93,42,toc,ok
+1971,full,en,ar1971_full_en.pdf,4,III,World Trade and Payments,body,88,94,128,35,toc,ok
+1971,full,en,ar1971_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,123,129,162,34,toc,ok
+1971,full,en,ar1971_full_en.pdf,6,V,The Euro-Currency Market,body,157,163,175,13,toc,ok
+1971,full,en,ar1971_full_en.pdf,7,VI,The European Monetary Agreement,body,170,176,181,6,toc,ok
+1971,full,en,ar1971_full_en.pdf,8,VII,Activities of the Bank,body,176,182,196,15,toc,ok
+1971,full,en,ar1971_full_en.pdf,9,,Conclusion,body,191,197,200,4,toc,ok
+1971,full,en,ar1971_full_en.pdf,10,,Balance Sheet and Profit and Loss Account as at 31st March 1971,annex,,201,206,6,toc,search
+1972,full,en,ar1972_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1972,full,en,ar1972_full_en.pdf,2,I,The Crisis of the Dollar and the Monetary System,body,3,9,39,31,toc,ok
+1972,full,en,ar1972_full_en.pdf,3,II,Survey of Economic and Monetary Developments and Policies,body,34,40,88,49,toc,ok
+1972,full,en,ar1972_full_en.pdf,4,III,World Trade and Payments,body,83,89,114,26,toc,ok
+1972,full,en,ar1972_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,109,115,153,39,toc,ok
+1972,full,en,ar1972_full_en.pdf,6,V,The Euro-Currency Market,body,148,154,170,17,toc,ok
+1972,full,en,ar1972_full_en.pdf,7,VI,The European Monetary Agreement,body,165,171,177,7,toc,ok
+1972,full,en,ar1972_full_en.pdf,8,VII,Activities of the Bank,body,172,178,193,16,toc,ok
+1972,full,en,ar1972_full_en.pdf,9,,Conclusion,body,188,194,198,5,toc,ok
+1972,full,en,ar1972_full_en.pdf,10,,Balance Sheet and Profit arid Loss Account as at 31st March 1972,annex,,199,204,6,toc,search
+1973,full,en,ar1973_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1973,full,en,ar1973_full_en.pdf,2,I,"Survey of Economic Developments and Policies, 1972-73",body,3,9,43,35,toc,ok
+1973,full,en,ar1973_full_en.pdf,3,II,Economic and Monetary Developments and Policies in Individual Countries,body,38,44,91,48,toc,ok
+1973,full,en,ar1973_full_en.pdf,4,III,World Trade and Payments,body,86,92,121,30,toc,ok
+1973,full,en,ar1973_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,116,122,159,38,toc,ok
+1973,full,en,ar1973_full_en.pdf,6,V,The Euro-Currency and Euro - Bond Markets,body,154,160,180,21,toc,ok
+1973,full,en,ar1973_full_en.pdf,7,VI,The European Monetary Agreement,body,175,181,188,8,toc,ok
+1973,full,en,ar1973_full_en.pdf,8,VII,Activities of the Bank,body,183,189,203,15,toc,ok
+1973,full,en,ar1973_full_en.pdf,9,,Conclusion,body,198,204,207,4,toc,ok
+1973,full,en,ar1973_full_en.pdf,10,,Balance Sheet and Profit and Loss Account at 31st March 1973,annex,,208,212,5,toc,search
+1974,full,en,ar1974_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1974,full,en,ar1974_full_en.pdf,2,I,"Survey of Economic Developments and Policies , 1 9 7 3 - 7 4",body,3,9,43,35,toc,ok
+1974,full,en,ar1974_full_en.pdf,3,II,Developments and Policies in Individual Countries 3 8,body,,44,93,50,toc,search
+1974,full,en,ar1974_full_en.pdf,4,III,International Trade and Payments,body,88,94,128,35,toc,ok
+1974,full,en,ar1974_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,123,129,163,35,toc,ok
+1974,full,en,ar1974_full_en.pdf,6,V,The Euro-Currency and Euro-Bond Markets,body,158,164,186,23,toc,ok
+1974,full,en,ar1974_full_en.pdf,7,VI,Activities of the Bank,body,181,187,201,15,toc,ok
+1974,full,en,ar1974_full_en.pdf,8,,Conclusion,body,196,202,206,5,toc,ok
+1974,full,en,ar1974_full_en.pdf,9,,Balance Sheet and Profit and Loss Account at 31st March 1974,annex,,207,211,5,toc,search
+1975,full,en,ar1975_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-only
+1975,full,en,ar1975_full_en.pdf,2,I,"Survey of Economic Developments and Policies, 1974-75",body,,8,37,30,toc,search
+1975,full,en,ar1975_full_en.pdf,3,II,Developments and Policies in Individual Countries,body,32,38,79,42,toc,ok
+1975,full,en,ar1975_full_en.pdf,4,III,International Trade and Payments,body,74,80,108,29,toc,ok
+1975,full,en,ar1975_full_en.pdf,5,IV,"Gold, Reserves and Foreign Exchange",body,103,109,134,26,toc,ok
+1975,full,en,ar1975_full_en.pdf,6,V,The Euro-Currency and Euro - Bond Markets,body,129,135,153,19,toc,ok
+1975,full,en,ar1975_full_en.pdf,7,VI,Activities of the Bank,body,148,154,170,17,toc,ok
+1975,full,en,ar1975_full_en.pdf,8,,Conclusion,body,165,171,175,5,toc,ok
+1975,full,en,ar1975_full_en.pdf,9,,Balance Sheet and Profit and Loss Account at 31st March 1975,annex,,176,180,5,toc,search
+1976,full,en,ar1976_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1976,full,en,ar1976_full_en.pdf,2,I,A Survey of Economic Developments : 1975-76,body,,9,14,6,toc,search
+1976,full,en,ar1976_full_en.pdf,3,II,Recession and Recovery in the Western Industrial World,body,,15,29,15,toc,search
+1976,full,en,ar1976_full_en.pdf,4,III,Inflation and Monetary Policy,body,24,30,45,16,toc,ok
+1976,full,en,ar1976_full_en.pdf,5,IV,Domestic Credit and Capital Markets 4P,body,,46,61,16,toc,search
+1976,full,en,ar1976_full_en.pdf,6,V,International Trade and Payments,body,56,62,80,19,toc,ok
+1976,full,en,ar1976_full_en.pdf,7,VI,The International Credit and Capital Markets,body,75,81,101,21,toc,ok
+1976,full,en,ar1976_full_en.pdf,8,VII,The International Monetary Scene,body,96,102,124,23,toc,ok
+1976,full,en,ar1976_full_en.pdf,9,VIII,Activities of the Bank,body,119,125,138,14,toc,ok
+1976,full,en,ar1976_full_en.pdf,10,,Conclusion,body,133,139,144,6,toc,ok
+1976,full,en,ar1976_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1976,annex,,145,149,5,toc,search
+1977,full,en,ar1977_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1977,full,en,ar1977_full_en.pdf,2,I,Economic Developments and Policy Issues,body,,9,15,7,toc,search
+1977,full,en,ar1977_full_en.pdf,3,II,The Course of Economic Recovery,body,10,16,36,21,toc,ok
+1977,full,en,ar1977_full_en.pdf,4,III,Inflation and Unemployment,body,31,37,56,20,toc,ok
+1977,full,en,ar1977_full_en.pdf,5,IV,Domestic Credit Markets and Monetary Policy,body,51,57,79,23,toc,ok
+1977,full,en,ar1977_full_en.pdf,6,V,International Trade and Payments,body,74,80,102,23,toc,ok
+1977,full,en,ar1977_full_en.pdf,7,VI,The International Credit and Capital Markets,body,97,103,126,24,toc,ok
+1977,full,en,ar1977_full_en.pdf,8,VII,The International Monetary Scene,body,121,127,149,23,toc,ok
+1977,full,en,ar1977_full_en.pdf,9,VIII,Activities of the Bank,body,144,150,164,15,toc,ok
+1977,full,en,ar1977_full_en.pdf,10,,Conclusion,body,159,165,170,6,toc,ok
+1977,full,en,ar1977_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1977,annex,,171,175,5,toc,search
+1978,full,en,ar1978_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-only
+1978,full,en,ar1978_full_en.pdf,2,I,Th eState of the World Economy,body,,8,17,10,toc,search
+1978,full,en,ar1978_full_en.pdf,3,II,Recent Economic and Financial Development sin the Western Industrial World,body,12,18,44,27,toc,ok
+1978,full,en,ar1978_full_en.pdf,4,III,"Domestic Policies for Growth , Price Stability and External Adjustment",body,39,45,66,22,toc,ok
+1978,full,en,ar1978_full_en.pdf,5,IV,International Trade and Payments,body,61,67,91,25,toc,ok
+1978,full,en,ar1978_full_en.pdf,6,V,The International Credit and Capital Markets,body,86,92,116,25,toc,ok
+1978,full,en,ar1978_full_en.pdf,7,VI,The International Monetary Scene . m,body,,117,142,26,toc,search
+1978,full,en,ar1978_full_en.pdf,8,VII,Activities of the Bank,body,137,143,157,15,toc,ok
+1978,full,en,ar1978_full_en.pdf,9,,Conclusion,body,152,158,164,7,toc,ok
+1978,full,en,ar1978_full_en.pdf,10,,Balance Sheet and Profit and Loss Account at 31st March 1978,annex,,165,169,5,toc,search
+1979,full,en,ar1979_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1979,full,en,ar1979_full_en.pdf,2,I,Currency Unrest and Inflation in the Western Industrial Countries,body,,8,14,7,toc,search
+1979,full,en,ar1979_full_en.pdf,3,II,Output and Demand in the Western Industrial Countries,body,10,15,37,23,toc,ok
+1979,full,en,ar1979_full_en.pdf,4,III,Inflation and Unemployment,body,33,38,58,21,toc,ok
+1979,full,en,ar1979_full_en.pdf,5,IV,Domestic Monetary and Credit Developments and Policies,body,54,59,81,23,toc,ok
+1979,full,en,ar1979_full_en.pdf,6,V,International Trade and Payments,body,77,82,107,26,toc,ok
+1979,full,en,ar1979_full_en.pdf,7,VI,The International Credit and Capital Markets,body,103,108,138,31,toc,ok
+1979,full,en,ar1979_full_en.pdf,8,VII,The International Monetary Scene,body,134,139,165,27,toc,ok
+1979,full,en,ar1979_full_en.pdf,9,VIII,Activities of the Bank,body,161,166,182,17,toc,ok
+1979,full,en,ar1979_full_en.pdf,10,,Conclusion,body,178,183,188,6,toc,ok
+1979,full,en,ar1979_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1979,annex,,189,193,5,toc,search
+1980,full,en,ar1980_full_en.pdf,1,,Introduction,body,1,7,8,2,toc,offset-only
+1980,full,en,ar1980_full_en.pdf,2,I,The New Oil Shock and the Resurgence of Inflation: A Repetition of 1974?,body,,9,14,6,toc,search
+1980,full,en,ar1980_full_en.pdf,3,II,Inflation and Unemployment,body,,15,38,24,toc,search
+1980,full,en,ar1980_full_en.pdf,4,III,"Demand , Output and Fiscal Policy",body,33,39,62,24,toc,ok
+1980,full,en,ar1980_full_en.pdf,5,IV,Monetary Policy in a Changing Environment,body,57,63,87,25,toc,ok
+1980,full,en,ar1980_full_en.pdf,6,V,International Balances of Payments,body,82,88,111,24,toc,ok
+1980,full,en,ar1980_full_en.pdf,7,VI,The International Credit and Capital Markets,body,106,112,138,27,toc,ok
+1980,full,en,ar1980_full_en.pdf,8,VII,The International Monetary Scene,body,133,139,162,24,toc,ok
+1980,full,en,ar1980_full_en.pdf,9,VIII,Activities of the Bank,body,157,163,180,18,toc,ok
+1980,full,en,ar1980_full_en.pdf,10,,Conclusion,body,175,181,186,6,toc,ok
+1980,full,en,ar1980_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1980,annex,,187,196,10,toc,search
+1981,full,en,ar1981_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1981,full,en,ar1981_full_en.pdf,2,I,The Aftermath of the Second Oil Shock,body,,8,12,5,toc,search
+1981,full,en,ar1981_full_en.pdf,3,II,Inflation and Domestic Adjustment,body,8,13,31,19,toc,ok
+1981,full,en,ar1981_full_en.pdf,4,III,"Output, Employment and the Energy Constraint",body,27,32,55,24,toc,ok
+1981,full,en,ar1981_full_en.pdf,5,IV,Monetary Policy and the Financial Markets,body,51,56,80,25,toc,ok
+1981,full,en,ar1981_full_en.pdf,6,V,International Trade and Payments,body,76,81,103,23,toc,ok
+1981,full,en,ar1981_full_en.pdf,7,VI,The International Credit and Capital Markets,body,99,104,127,24,toc,ok
+1981,full,en,ar1981_full_en.pdf,8,VII,The International Monetary Scene,body,123,128,153,26,toc,ok
+1981,full,en,ar1981_full_en.pdf,9,VIII,Activities of the Bank,body,149,154,168,15,toc,ok
+1981,full,en,ar1981_full_en.pdf,10,,Conclusion,body,164,169,173,5,toc,ok
+1981,full,en,ar1981_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1981,annex,,174,179,6,toc,search
+1982,full,en,ar1982_full_en.pdf,1,,Introduction,body,1,8,13,6,toc,shifted
+1982,full,en,ar1982_full_en.pdf,2,I,The Narrow Path of Policy,body,3,8,13,6,toc,ok
+1982,full,en,ar1982_full_en.pdf,3,II,"Recession, Recovery and Growth : Problems and Policies",body,9,14,39,26,toc,ok
+1982,full,en,ar1982_full_en.pdf,4,III,Inflation and Unemployment,body,35,40,63,24,toc,ok
+1982,full,en,ar1982_full_en.pdf,5,IV,Monetary Policy and the Financial Markets,body,59,64,95,32,toc,ok
+1982,full,en,ar1982_full_en.pdf,6,V,International Balances of Payments,body,91,96,118,23,toc,ok
+1982,full,en,ar1982_full_en.pdf,7,VI,The International Credit and Capital Markets,body,114,119,145,27,toc,ok
+1982,full,en,ar1982_full_en.pdf,8,VII,The International Monetary Scene,body,141,146,173,28,toc,ok
+1982,full,en,ar1982_full_en.pdf,9,VIII,Activities of the Bank,body,169,174,188,15,toc,ok
+1982,full,en,ar1982_full_en.pdf,10,,Conclusion,body,184,189,194,6,toc,ok
+1982,full,en,ar1982_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1982,annex,,195,200,6,toc,search
+1983,full,en,ar1983_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1983,full,en,ar1983_full_en.pdf,2,I,From Disinflation to Balanced Growth,body,3,8,12,5,toc,ok
+1983,full,en,ar1983_full_en.pdf,3,II,"The Process of Disinflation, 1979-83",body,8,13,36,24,toc,ok
+1983,full,en,ar1983_full_en.pdf,4,III,Financial Markets and Financial Innovations,body,32,37,66,30,toc,ok
+1983,full,en,ar1983_full_en.pdf,5,IV,Monetary Policy and the Disinflationary Process,body,62,67,88,22,toc,ok
+1983,full,en,ar1983_full_en.pdf,6,V,International Trade and Payments,body,84,89,112,24,toc,ok
+1983,full,en,ar1983_full_en.pdf,7,VI,The International Credit and Capital Markets,body,108,113,141,29,toc,ok
+1983,full,en,ar1983_full_en.pdf,8,VII,The International Monetary Scene,body,137,142,168,27,toc,ok
+1983,full,en,ar1983_full_en.pdf,9,VIII,Activities of the Bank,body,164,169,183,15,toc,ok
+1983,full,en,ar1983_full_en.pdf,10,,Conclusion,body,179,184,193,10,toc,ok
+1983,full,en,ar1983_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1983,annex,,194,199,6,toc,search
+1984,full,en,ar1984_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1984,full,en,ar1984_full_en.pdf,2,I,Towards Sustainable Growth ?,body,3,8,12,5,toc,ok
+1984,full,en,ar1984_full_en.pdf,3,II,"Recovery : Origins , Balance and Sustainability",body,,13,37,25,toc,search
+1984,full,en,ar1984_full_en.pdf,4,III,Sectoral Flows and Financial Markets,body,33,38,62,25,toc,ok
+1984,full,en,ar1984_full_en.pdf,5,IV,Monetary Policy and Interest Rates,body,58,63,83,21,toc,ok
+1984,full,en,ar1984_full_en.pdf,6,V,International Trade and Payments,body,79,84,107,24,toc,ok
+1984,full,en,ar1984_full_en.pdf,7,VI,The International Credit and Capital Markets,body,103,108,134,27,toc,ok
+1984,full,en,ar1984_full_en.pdf,8,VII,The International Monetary Scene,body,130,135,155,21,toc,ok
+1984,full,en,ar1984_full_en.pdf,9,VIII,Activities of the Bank,body,151,156,170,15,toc,ok
+1984,full,en,ar1984_full_en.pdf,10,,Conclusion,body,166,171,178,8,toc,ok
+1984,full,en,ar1984_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1984,annex,,179,184,6,toc,search
+1985,full,en,ar1985_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1985,full,en,ar1985_full_en.pdf,2,I,New Challenges to Sustained Growth,body,3,8,16,9,toc,ok
+1985,full,en,ar1985_full_en.pdf,3,II,The Progress of Recovery and Structural Adjustment,body,12,17,42,26,toc,ok
+1985,full,en,ar1985_full_en.pdf,4,III,The Changing Structure of Financial Markets,body,38,43,66,24,toc,ok
+1985,full,en,ar1985_full_en.pdf,5,IV,Monetary Policy and Interest Rates,body,62,67,90,24,toc,ok
+1985,full,en,ar1985_full_en.pdf,6,V,International Trade and Payments,body,86,91,113,23,toc,ok
+1985,full,en,ar1985_full_en.pdf,7,VI,The International Credit and Capital Markets,body,109,114,144,31,toc,ok
+1985,full,en,ar1985_full_en.pdf,8,VII,The International Monetary Scene,body,140,145,167,23,toc,ok
+1985,full,en,ar1985_full_en.pdf,9,VIII,Activities of the Bank,body,163,168,180,13,toc,ok
+1985,full,en,ar1985_full_en.pdf,10,,Conclusion,body,176,181,187,7,toc,ok
+1985,full,en,ar1985_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1985,annex,,188,193,6,toc,search
+1986,full,en,ar1986_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1986,full,en,ar1986_full_en.pdf,2,I,A Favourable Balance,body,3,8,12,5,toc,ok
+1986,full,en,ar1986_full_en.pdf,3,II,Economic Recovery and the Changing Policy Mix,body,8,13,39,27,toc,ok
+1986,full,en,ar1986_full_en.pdf,4,III,International Trade and Payments,body,35,40,65,26,toc,ok
+1986,full,en,ar1986_full_en.pdf,5,IV,Financial Market Trends,body,61,66,89,24,toc,ok
+1986,full,en,ar1986_full_en.pdf,6,V,International Financial Markets,body,85,90,120,31,toc,ok
+1986,full,en,ar1986_full_en.pdf,7,VI,Monetary Policy : Intermediate Targets and Operating Procedures,body,116,121,145,25,toc,ok
+1986,full,en,ar1986_full_en.pdf,8,VII,The International Monetary System,body,141,146,172,27,toc,ok
+1986,full,en,ar1986_full_en.pdf,9,VIII,Activities of the Bank,body,168,173,186,14,toc,ok
+1986,full,en,ar1986_full_en.pdf,10,,Conclusion ^ ^,body,182,187,194,8,toc,ok
+1986,full,en,ar1986_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1986,annex,,195,200,6,toc,search
+1987,full,en,ar1987_full_en.pdf,1,,Introduction,body,1,7,7,1,toc,offset-past-lists
+1987,full,en,ar1987_full_en.pdf,2,I,A Less Auspicious Outlook than Last Year,body,3,8,13,6,toc,ok
+1987,full,en,ar1987_full_en.pdf,3,II,The Real Economy and External Adjustment,body,9,14,41,28,toc,ok
+1987,full,en,ar1987_full_en.pdf,4,III,International Trade and Payments,body,37,42,67,26,toc,ok
+1987,full,en,ar1987_full_en.pdf,5,IV,Developments in Domestic Financial Markets,body,63,68,94,27,toc,ok
+1987,full,en,ar1987_full_en.pdf,6,V,International Financial Markets,body,90,95,125,31,toc,ok
+1987,full,en,ar1987_full_en.pdf,7,VI,Monetary Policy and External Constraints,body,121,126,155,30,toc,ok
+1987,full,en,ar1987_full_en.pdf,8,VII,The International Monetary System,body,151,156,183,28,toc,ok
+1987,full,en,ar1987_full_en.pdf,9,VIII,Activities of the Bank,body,179,184,197,14,toc,ok
+1987,full,en,ar1987_full_en.pdf,10,,Conclusion,body,193,198,202,5,toc,ok
+1987,full,en,ar1987_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1987,annex,,203,208,6,toc,search
+1988,full,en,ar1988_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1988,full,en,ar1988_full_en.pdf,2,I,Looking back with consternation and some relief,body,3,10,15,6,toc,ok
+1988,full,en,ar1988_full_en.pdf,3,II,General economic developments and policies in 1987,body,9,16,53,38,toc,offset-only
+1988,full,en,ar1988_full_en.pdf,4,III,International trade and payments,body,47,54,82,29,toc,ok
+1988,full,en,ar1988_full_en.pdf,5,IV,Developments in domestic financial markets,body,76,83,113,31,toc,ok
+1988,full,en,ar1988_full_en.pdf,6,V,International financial markets,body,107,114,145,32,toc,ok
+1988,full,en,ar1988_full_en.pdf,7,VI,Monetary developments and policy,body,139,146,171,26,toc,ok
+1988,full,en,ar1988_full_en.pdf,8,VII,The international monetary system,body,165,172,200,29,toc,ok
+1988,full,en,ar1988_full_en.pdf,9,VIII,Activities of the Bank,body,194,201,215,15,toc,ok
+1988,full,en,ar1988_full_en.pdf,10,,Conclusion,body,209,216,222,7,toc,ok
+1988,full,en,ar1988_full_en.pdf,11,,Balance Sheet and Profit and Loss Account at 31st March 1988,annex,217,223,229,7,toc,shifted
+1989,full,en,ar1989_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1989,full,en,ar1989_full_en.pdf,2,I,A qualified change for the better,body,,10,15,6,toc,search
+1989,full,en,ar1989_full_en.pdf,3,II,General economic developments in 1988 Highlights,body,9,16,50,35,toc,offset-only
+1989,full,en,ar1989_full_en.pdf,4,III,International trade and payments,body,44,51,81,31,toc,ok
+1989,full,en,ar1989_full_en.pdf,5,IV,Developments in domestic financial markets,body,75,82,109,28,toc,ok
+1989,full,en,ar1989_full_en.pdf,6,V,International financial markets,body,103,110,143,34,toc,ok
+1989,full,en,ar1989_full_en.pdf,7,VI,Monetary developments and policy,body,137,144,169,26,toc,ok
+1989,full,en,ar1989_full_en.pdf,8,VII,The international monetary system,body,163,170,214,45,toc,ok
+1989,full,en,ar1989_full_en.pdf,9,,Conclusion,body,208,215,223,9,toc,ok
+1989,full,en,ar1989_full_en.pdf,10,,Balance Sheet and Profit and Loss Account at 31st March 1989,annex,217,224,230,7,toc,ok
+1990,full,en,ar1990_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1990,full,en,ar1990_full_en.pdf,2,I,A year of dramatic changes,body,3,10,15,6,toc,ok
+1990,full,en,ar1990_full_en.pdf,3,II,General economic developments in 1989,body,9,16,65,50,toc,offset-only
+1990,full,en,ar1990_full_en.pdf,4,III,International trade and payments,body,59,66,99,34,toc,ok
+1990,full,en,ar1990_full_en.pdf,5,IV,Domestic financial markets,body,93,100,165,66,toc,ok
+1990,full,en,ar1990_full_en.pdf,6,VI,Monetary developments and policy,body,159,166,188,23,toc,ok
+1990,full,en,ar1990_full_en.pdf,7,VII,The international monetary system,body,182,189,218,30,toc,ok
+1990,full,en,ar1990_full_en.pdf,8,VIII,Activities of the Bank,body,212,219,231,13,toc,ok
+1990,full,en,ar1990_full_en.pdf,9,,Conclusion,body,225,232,245,14,toc,ok
+1990,full,en,ar1990_full_en.pdf,10,,Balance Sheet and Profit and Loss Account at 31st March 1990,annex,239,246,252,7,toc,ok
+1991,full,en,ar1991_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1991,full,en,ar1991_full_en.pdf,2,I,A not so peaceful world after all,body,3,10,16,7,toc,ok
+1991,full,en,ar1991_full_en.pdf,3,II,Developments in industrial countries,body,10,17,46,30,toc,ok
+1991,full,en,ar1991_full_en.pdf,4,III,Developments in other countries,body,40,47,71,25,toc,ok
+1991,full,en,ar1991_full_en.pdf,5,IV,International trade and payments,body,65,72,100,29,toc,ok
+1991,full,en,ar1991_full_en.pdf,6,V,Domestic financial markets,body,94,101,125,25,toc,ok
+1991,full,en,ar1991_full_en.pdf,7,VI,International financial markets,body,119,126,160,35,toc,ok
+1991,full,en,ar1991_full_en.pdf,8,VII,Monetary developments and policy,body,154,161,181,21,toc,ok
+1991,full,en,ar1991_full_en.pdf,9,VIII,The international monetary system,body,175,182,207,26,toc,ok
+1991,full,en,ar1991_full_en.pdf,10,IX,Activities of the Bank,body,201,208,222,15,toc,ok
+1991,full,en,ar1991_full_en.pdf,11,,Conclusion,body,216,223,230,8,toc,ok
+1991,full,en,ar1991_full_en.pdf,12,,Balance Sheet and Profit and Loss Account at 31st March 1991,annex,225,231,237,7,toc,shifted
+1992,full,en,ar1992_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1992,full,en,ar1992_full_en.pdf,2,I,Weaker growth than widely expected,body,3,10,15,6,toc,ok
+1992,full,en,ar1992_full_en.pdf,3,II,Developments in the industrial countries,body,9,16,43,28,toc,ok
+1992,full,en,ar1992_full_en.pdf,4,III,Developments in other countries,body,37,44,73,30,toc,ok
+1992,full,en,ar1992_full_en.pdf,5,IV,International trade and payments,body,67,74,108,35,toc,ok
+1992,full,en,ar1992_full_en.pdf,6,V,Monetary policy: domestic and international aspects,body,102,109,136,28,toc,ok
+1992,full,en,ar1992_full_en.pdf,7,VI,"Domestic asset markets, exchange rates and gold",body,130,137,164,28,toc,ok
+1992,full,en,ar1992_full_en.pdf,8,VII,International financial markets,body,158,165,197,33,toc,ok
+1992,full,en,ar1992_full_en.pdf,9,VIII,Structural aspects of financial markets and prudential supervision,body,191,198,219,22,toc,ok
+1992,full,en,ar1992_full_en.pdf,10,IX,Activities of the Bank,body,213,220,232,13,toc,ok
+1992,full,en,ar1992_full_en.pdf,11,,Conclusion,body,226,233,242,10,toc,ok
+1992,full,en,ar1992_full_en.pdf,12,,Balance Sheet and Profit and Loss Account at 31st March 1992,annex,237,243,249,7,toc,shifted
+1993,full,en,ar1993_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1993,full,en,ar1993_full_en.pdf,2,I,Exchange market turmoil and more widespread recession in Europe,body,3,10,14,5,toc,ok
+1993,full,en,ar1993_full_en.pdf,3,II,Developments in the industrial countries,body,8,15,44,30,toc,ok
+1993,full,en,ar1993_full_en.pdf,4,III,Developments in other countries,body,38,45,72,28,toc,ok
+1993,full,en,ar1993_full_en.pdf,5,IV,International trade and payments,body,66,73,104,32,toc,ok
+1993,full,en,ar1993_full_en.pdf,6,V,International financial markets,body,98,105,137,33,toc,ok
+1993,full,en,ar1993_full_en.pdf,7,VI,Monetary policy: domestic and external aspects,body,131,138,161,24,toc,ok
+1993,full,en,ar1993_full_en.pdf,8,VII,Asset prices and the management of financial distress,body,155,162,188,27,toc,ok
+1993,full,en,ar1993_full_en.pdf,9,VIII,Foreign exchange markets: developments and their possible causes,body,182,189,207,19,toc,ok
+1993,full,en,ar1993_full_en.pdf,10,IX,Activities of the Bank,body,201,208,222,15,toc,ok
+1993,full,en,ar1993_full_en.pdf,11,,Conclusion,body,216,223,232,10,toc,ok
+1993,full,en,ar1993_full_en.pdf,12,,Balance Sheet and Profit and Loss Account at 31st March 1993,annex,227,233,239,7,toc,shifted
+1994,full,en,ar1994_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1994,full,en,ar1994_full_en.pdf,2,I,Wide divergences in the world economy,body,3,10,15,6,toc,ok
+1994,full,en,ar1994_full_en.pdf,3,II,Developments in the industrial countries,body,9,16,44,29,toc,ok
+1994,full,en,ar1994_full_en.pdf,4,III,The developing countries and eastern Europe,body,38,45,76,32,toc,ok
+1994,full,en,ar1994_full_en.pdf,5,IV,International trade,body,70,77,101,25,toc,ok
+1994,full,en,ar1994_full_en.pdf,6,V,International financial markets,body,95,102,126,25,toc,ok
+1994,full,en,ar1994_full_en.pdf,7,VI,Monetary policy,body,120,127,151,25,toc,ok
+1994,full,en,ar1994_full_en.pdf,8,VII,Capital flows and exchange rates,body,145,152,178,27,toc,ok
+1994,full,en,ar1994_full_en.pdf,9,VIII,Payment and settlement systems: trends and risk management,body,172,179,199,21,toc,ok
+1994,full,en,ar1994_full_en.pdf,10,IX,Activities of the Bank,body,193,200,214,15,toc,ok
+1994,full,en,ar1994_full_en.pdf,11,,Conclusion,body,208,215,220,6,toc,ok
+1994,full,en,ar1994_full_en.pdf,12,,Balance Sheet and Profit and Loss Account at 31 st March 1994,annex,215,221,227,7,toc,shifted
+1995,full,en,ar1995_full_en.pdf,1,,Introduction,body,1,9,9,1,toc,offset-past-lists
+1995,full,en,ar1995_full_en.pdf,2,I,Fundamentals and financial markets: changing perceptions of risk,body,3,10,15,6,toc,ok
+1995,full,en,ar1995_full_en.pdf,3,II,Developments in the world economy,body,9,16,51,36,toc,ok
+1995,full,en,ar1995_full_en.pdf,4,III,International trade,body,45,52,75,24,toc,ok
+1995,full,en,ar1995_full_en.pdf,5,IV,Monetary policy in industrial countries,body,69,76,100,25,toc,ok
+1995,full,en,ar1995_full_en.pdf,6,V,Turbulence in bond markets,body,94,101,124,24,toc,ok
+1995,full,en,ar1995_full_en.pdf,7,VI,Exchange rates and capital flows in the industrial world,body,118,125,147,23,toc,ok
+1995,full,en,ar1995_full_en.pdf,8,VII,Capital flows and policy in the emerging markets,body,141,148,172,25,toc,ok
+1995,full,en,ar1995_full_en.pdf,9,VIII,International financial markets,body,166,173,199,27,toc,ok
+1995,full,en,ar1995_full_en.pdf,10,IX,Activities of the Bank,body,193,200,213,14,toc,ok
+1995,full,en,ar1995_full_en.pdf,11,,Conclusion,body,207,214,220,7,toc,ok
+1995,full,en,ar1995_full_en.pdf,12,,Balance Sheet and Profit and Loss Account at 31st March 1995,annex,215,221,227,7,toc,shifted
+1996,full,en,ar1996_full_en.pdf,1,,Letter of transmittal,body,1,9,9,1,toc,offset-past-lists
+1996,full,en,ar1996_full_en.pdf,2,I,Medium-term policies and structural change: waiting for the benefits,body,3,10,15,6,toc,ok
+1996,full,en,ar1996_full_en.pdf,3,II,Developments in the industrial countries,body,9,16,30,15,toc,ok
+1996,full,en,ar1996_full_en.pdf,4,,Concluding remarks,body,24,31,40,10,toc,ok
+1996,full,en,ar1996_full_en.pdf,5,III,Developments in the rest of the world,body,34,41,59,19,toc,ok
+1996,full,en,ar1996_full_en.pdf,6,IV,Monetary policy in the industrial countries,body,53,60,78,19,toc,ok
+1996,full,en,ar1996_full_en.pdf,7,V,Domestic asset markets and financial institutions in industrial countries,body,72,79,99,21,toc,ok
+1996,full,en,ar1996_full_en.pdf,8,VI,Exchange rates and capital flows in the industrial world,body,93,100,121,22,toc,ok
+1996,full,en,ar1996_full_en.pdf,9,VII,Capital flows and financial systems in emerging markets,body,115,122,145,24,toc,ok
+1996,full,en,ar1996_full_en.pdf,10,VIII,International financial markets,body,139,146,169,24,toc,ok
+1996,full,en,ar1996_full_en.pdf,11,IX,Conclusion: fostering stability in the midst of change,body,163,170,178,9,toc,ok
+1996,full,en,ar1996_full_en.pdf,12,,Activities of the Bank,body,171,179,187,9,toc,shifted
+1996,full,en,ar1996_full_en.pdf,13,,Balance Sheet and Profit and Loss Account at 31st March 1996,annex,181,188,203,16,toc,ok
+1997,full,en,ar1997_full_en.pdf,1,,Table of Contents,front,,3,5,3,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,2,,List of Graphs (* ) and Tables,front,,6,8,3,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,3,,Letter of transmittal,body,,9,10,2,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,4,I,Introduction: clear objectives but unclear indicators,body,,11,16,6,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,5,II,Developments in the industrial countries,body,,17,42,26,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,6,III,Economic policies and developments in the rest,body,,43,63,21,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,7,IV,Monetary policy and asset prices in the,body,,64,83,20,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,8,V,Exchange rates and capital flows in industrial countries,body,,84,104,21,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,9,VI,Financial trends in the emerging markets,body,,105,125,21,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,10,VII,International financial markets,body,,126,147,22,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,11,VIII,The evolution of central banking,body,,148,168,21,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,12,IX,Conclusion: stable prices but changing financial structures,body,,169,178,10,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,13,,Activities of the Bank,body,,179,192,14,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,14,,Balance Sheet and Profit and Loss Account,annex,,193,207,15,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,15,,Board of Directors,annex,,208,208,1,bookmark,ok
+1997,full,en,ar1997_full_en.pdf,16,,Management,annex,,209,209,1,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,1,,Table of Contents,front,,3,5,3,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,2,,List of Graphs (* ) and Tables,front,,6,8,3,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,3,,Letter of Transmittal,body,,9,10,2,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,4,I,Introduction: distinguishing symptoms from causes,body,,11,17,7,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,5,II,Developments in the advanced industrial,body,,18,40,23,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,6,III,Economic policies and developments in the rest,body,,41,62,22,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,7,IV,Monetary policy in the advanced industrial,body,,63,83,21,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,8,V,Asset prices and the asset management industry,body,,84,105,22,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,9,VI,Exchange rates and capital flows,body,,106,124,19,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,10,VII,Financial intermediation and the Asian crisis,body,,125,149,25,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,11,VIII,International financial markets,body,,150,169,20,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,12,IX,Conclusion: identifying risks and preventive,body,,170,178,9,bookmark,ok
+1998,full,en,ar1998_full_en.pdf,13,,Activities of the Bank,body,,179,209,31,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,1,,69th Annual Report,front,,1,2,2,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,2,,Table of Contents,front,,3,10,8,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,3,I,Introduction: the darker side of market processes,body,,11,17,7,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,4,II,Developments in the advanced industrial,body,,18,38,21,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,5,III,The spreading crisis in emerging markets,body,,39,68,30,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,6,IV,Monetary policy in the advanced industrial,body,,69,89,21,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,7,V,Turmoil in asset markets,body,,90,110,21,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,8,VI,Developments in foreign exchange markets,body,,111,127,17,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,9,VII,International financial markets,body,,128,147,20,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,10,VIII,Conclusion: finding light among the shadows,body,,148,158,11,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,11,,Activities of the Bank,body,,159,176,18,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,12,,Balance Sheet and Profit and Loss Account,annex,,177,191,15,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,13,,Board of Directors,annex,,192,192,1,bookmark,ok
+1999,full,en,ar1999_full_en.pdf,14,,Senior Officials of the Bank,annex,,193,194,2,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,1,,70th Annual Report,front,,1,2,2,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,2,,Table of Contents,front,,3,5,3,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,3,,List of Graphs and Tables,front,,6,8,3,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,4,,Letter of Transmittal,body,,9,10,2,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,5,I,Introduction: old problems in a new era?,body,,11,17,7,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,6,II,Developments in industrial countries,body,,18,41,24,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,7,III,Recovery from the crisis in the emerging markets,body,,42,70,29,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,8,IV,Monetary policy in the advanced industrial countries,body,,71,90,20,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,9,V,Foreign exchange market developments,body,,91,110,20,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,10,VI,Financial markets,body,,111,130,20,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,11,VII,The euro and the European financial architecture,body,,131,149,19,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,12,VIII,Conclusion,body,,150,162,13,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,13,,Activities of the Bank,body,,163,182,20,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,14,,Balance Sheet and Profit and Loss Account,annex,,183,197,15,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,15,,Board of Directors,annex,,198,198,1,bookmark,ok
+2000,full,en,ar2000_full_en.pdf,16,,Senior Officials of the Bank,annex,,199,199,1,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,1,,Table of Contents,front,,4,9,6,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,2,,71st Annual Report: Letter of Transmittal,front,,10,10,1,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,3,I,Introduction: a sudden change of fortunes?,body,,11,18,8,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,4,II,Developments in industrial countries,body,,19,41,23,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,5,III,Developments in the emerging market economies,body,,42,68,27,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,6,IV,Monetary policy in the advanced industrial countries,body,,69,88,20,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,7,V,Foreign exchange markets,body,,89,108,20,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,8,VI,Financial markets,body,,109,130,22,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,9,VII,Cycles and the financial system,body,,131,149,19,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,10,VIII,Conclusion: the recent past as prologue?,body,,150,164,15,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,11,,Activities of the Bank,body,,165,182,18,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,12,,Balance Sheet and Profit and Loss Account,annex,,183,197,15,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,13,,Board of Directors,annex,,198,198,1,bookmark,ok
+2001,full,en,ar2001_full_en.pdf,14,,Senior Officials of the Bank,annex,,199,201,3,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,1,,BIS 72nd Annual Report - July 2002,body,,1,10,10,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,2,,Letter of Transmittal,body,,11,12,2,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,3,I,Introduction: unexpected resilience to unexpected events,body,,13,21,9,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,4,II,Developments in the advanced industrial economies,body,,22,42,21,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,5,III,Developments in the emerging market economies,body,,43,68,26,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,6,IV,Monetary policy in the advanced industrial economies,body,,69,88,20,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,7,V,Foreign exchange markets,body,,89,109,21,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,8,VI,Financial markets,body,,110,131,22,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,9,VII,The interaction between the financial sector and the real economy,body,,132,150,19,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,10,VIII,Conclusion: dealing with possible headwinds,body,,151,164,14,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,11,,Activities of the Bank,body,,165,184,20,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,12,,Balance Sheet and Profit and Loss Account,annex,,185,199,15,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,13,,Board of Directors,annex,,200,200,1,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,14,,Senior Officials of the Bank,annex,,201,202,2,bookmark,ok
+2002,full,en,ar2002_full_en.pdf,15,,BIS member central banks,annex,,203,204,2,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,1,,73rd Annual Report,front,,1,2,2,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,2,,Table of Contents,front,,3,5,3,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,3,,Graphs and tables,body,,6,10,5,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,4,,Letter of transmittal,body,,11,12,2,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,5,I,Introduction: an uncomfortable soft spot,body,,13,20,8,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,6,II,Developments in the advanced industrial economies,body,,21,43,23,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,7,III,Developments in the emerging market economies,body,,44,69,26,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,8,IV,Monetary policy in the advanced industrial economies,body,,70,89,20,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,9,V,Foreign exchange markets,body,,90,107,18,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,10,VI,Financial markets,body,,108,129,22,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,11,VII,The financial sector,body,,130,151,22,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,12,VIII,Conclusion: towards more balanced global growth,body,,152,164,13,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,13,,Activities of the Bank,body,,165,190,26,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,14,,Balance sheet and profit and loss account,annex,,191,217,27,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,15,,Board of Directors,annex,,218,218,1,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,16,,Senior Officials of the Bank,annex,,219,220,2,bookmark,ok
+2003,full,en,ar2003_full_en.pdf,17,,BIS member central banks,annex,,221,222,2,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,1,,74th Annual Report,front,,1,2,2,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,2,,Contents,front,,3,5,3,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,3,,Graphs,front,,6,6,1,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,4,,Tables,front,,7,10,4,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,5,,Letter of transmittal,body,,11,12,2,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,6,I,Introduction: time to rebalance?,body,,13,20,8,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,7,II,Developments in the advanced industrial economies,body,,21,45,25,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,8,III,Developments in the emerging market economies,body,,46,70,25,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,9,IV,Monetary policy in the advanced industrial economies,body,,71,90,20,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,10,V,Foreign exchange markets,body,,91,108,18,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,11,VI,Financial markets,body,,109,131,23,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,12,VII,The financial sector,body,,132,151,20,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,13,VIII,"Conclusion: change, uncertainty and policymaking",body,,152,164,13,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,14,,Organisation and governance of the Bank,body,,165,195,31,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,15,,Board of Directors,annex,,196,196,1,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,16,,Senior officials,annex,,197,198,2,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,17,,BIS member central banks,annex,,199,200,2,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,18,,Financial statements,annex,,201,201,1,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,19,,Balance sheet,annex,,202,223,22,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,20,,Report of the auditors,annex,,224,224,1,bookmark,ok
+2004,full,en,ar2004_full_en.pdf,21,,Five-year graphical summary,annex,,225,226,2,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,1,,75th Annual Report,front,,1,2,2,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,2,,Contents,front,,3,10,8,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,3,,Letter of Transmittal,body,,11,12,2,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,4,I,"Introduction: so far, so good",body,,13,20,8,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,5,II,The global economy,body,,21,42,22,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,6,III,Issues in emerging market economies,body,,43,66,24,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,7,IV,Monetary policy in the advanced industrial economies,body,,67,86,20,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,8,V,Foreign exchange markets,body,,87,106,20,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,9,VI,Financial markets,body,,107,129,23,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,10,VII,The financial sector,body,,130,149,20,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,11,VIII,Conclusion: how might imbalances be fixed?,body,,150,164,15,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,12,,"Organisation, governance and activities",body,,165,196,32,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,13,,Board of Directors,annex,,197,197,1,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,14,,Senior officials,annex,,198,199,2,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,15,,BIS member central banks,annex,,200,201,2,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,16,,Financial statements,annex,,202,202,1,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,17,,Balance sheet,annex,,203,203,1,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,18,,Profit and loss account,annex,,204,207,4,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,19,,Notes to the financial statements,annex,,208,230,23,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,20,,Report of the auditors,annex,,231,231,1,bookmark,ok
+2005,full,en,ar2005_full_en.pdf,21,,Five-year graphical summary,annex,,232,233,2,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,1,,76th Annual Report,front,,1,10,10,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,2,,Letter of Transmittal,body,,11,12,2,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,3,I,Introduction: resilience to mounting strains,body,,13,20,8,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,4,II,The global economy,body,,21,43,23,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,5,III,Issues in emerging market economies,body,,44,68,25,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,6,IV,Monetary policy in the advanced industrial economies,body,,69,88,20,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,7,V,Foreign exchange markets,body,,89,107,19,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,8,VI,Financial markets,body,,108,129,22,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,9,VII,The financial sector,body,,130,149,20,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,10,VIII,"Conclusion: coping with risks, today and tomorrow",body,,150,164,15,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,11,,"Organisation, governance and activities",body,,165,193,29,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,12,,Board of Directors and Senior Officials,annex,,194,198,5,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,13,,Financial statements,annex,,199,234,36,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,14,,Report of the auditors,annex,,235,235,1,bookmark,ok
+2006,full,en,ar2006_full_en.pdf,15,,Five-year graphical summary,annex,,236,238,3,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,1,,Contents,front,,3,10,8,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,2,,Letter of Transmittal,body,,11,12,2,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,3,I,Introduction: piecing the puzzle together,body,,13,20,8,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,4,II,The global economy,body,,21,43,23,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,5,III,Emerging market economies,body,,44,68,25,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,6,IV,Monetary policy in the advanced industrial countries,body,,69,88,20,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,7,V,Foreign exchange markets,body,,89,107,19,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,8,VI,Financial markets,body,,108,128,21,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,9,VII,The financial sector in the advancedindustrial countries,body,,129,148,20,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,10,VIII,Conclusion: prevention rather than cure?,body,,149,164,16,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,11,,"Organisation, governance and activities",body,,165,195,31,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,12,,Board of Directors and Senior officials,annex,,196,198,3,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,13,,BIS member central banks,annex,,199,200,2,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,14,,Financial statements,annex,,201,241,41,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,15,,Report of the auditors,annex,,242,242,1,bookmark,ok
+2007,full,en,ar2007_full_en.pdf,16,,Five-year graphical summary,annex,,243,244,2,bookmark,ok
+2008,bank,en,ar2008_bank_en.pdf,1,,"Organisation, governance and activities",body,,1,33,33,bookmark,ok
+2008,bank,en,ar2008_bank_en.pdf,2,,Board of Directors,annex,,34,36,3,bookmark,ok
+2008,bank,en,ar2008_bank_en.pdf,3,,BIS member central banks,annex,,37,38,2,bookmark,ok
+2008,bank,en,ar2008_bank_en.pdf,4,,Financial statements,annex,,39,97,59,bookmark,ok
+2008,bank,en,ar2008_bank_en.pdf,5,,Report of the auditors,annex,,98,98,1,bookmark,ok
+2008,bank,en,ar2008_bank_en.pdf,6,,Five-year graphical summary,annex,,99,100,2,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,1,,78th Annual Report,front,,1,2,2,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,2,,Contents,front,,3,8,6,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,3,,Letter of Transmittal,body,,9,10,2,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,4,I,Introduction: the unsustainable has run its course,body,,11,18,8,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,5,II,The global economy,body,,19,40,22,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,6,III,Emerging market economies,body,,41,63,23,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,7,IV,Monetary policy in the advanced industrial economies,body,,64,82,19,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,8,V,Foreign exchange markets,body,,83,99,17,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,9,VI,Financial markets,body,,100,124,25,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,10,VII,The financial sector in the advanced industrial economies,body,,125,144,20,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,11,VIII,Conclusion: the difficult task of damage control,body,,145,160,16,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,12,,"Organisation, governance and activities",body,,161,193,33,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,13,,Board of Directors,annex,,194,196,3,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,14,,BIS member central banks,annex,,197,198,2,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,15,,Financial statements,annex,,199,257,59,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,16,,Report of the auditors,annex,,258,258,1,bookmark,ok
+2008,full,en,ar2008_full_en.pdf,17,,Five-year graphical summary,annex,,259,260,2,bookmark,ok
+2009,bank,en,ar2009_bank_en.pdf,1,,"Organisation, activities and financial results",body,,1,40,40,bookmark,ok
+2009,bank,en,ar2009_bank_en.pdf,2,,Financial statements,annex,,41,99,59,bookmark,ok
+2009,bank,en,ar2009_bank_en.pdf,3,,Report of the auditors,annex,,100,100,1,bookmark,ok
+2009,bank,en,ar2009_bank_en.pdf,4,,Five-year graphical summary,annex,,101,102,2,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,1,,79th Annual Report,front,,1,2,2,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,2,,Contents,front,,3,8,6,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,3,,79th Annual Report,front,,9,10,2,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,4,I,"Rescue, recovery, reform",body,,11,23,13,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,5,II,The global financial crisis,body,,24,44,21,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,6,III,The financial sector under stress,body,,45,63,19,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,7,IV,Fallout for the industrial economies,body,,64,80,17,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,8,V,Fallout for the emerging market economies,body,,81,98,18,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,9,VI,Policy responses to the crisis,body,,99,123,25,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,10,VII,Risks and opportunities: towards a fail-safe financial system,body,,124,146,23,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,11,,"Contents of Organisation, Activities and Financial statements",annex,,147,148,2,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,12,,"Organisation, activities and financial results",body,,149,188,40,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,13,,Financial statements,annex,,189,247,59,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,14,,Report of the auditors,annex,,248,248,1,bookmark,ok
+2009,full,en,ar2009_full_en.pdf,15,,Five-year graphical summary,annex,,249,250,2,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2010,annex,,1,1,1,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,2,,"The BIS: mission, activities, governance andfinancial results",body,,2,32,31,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,3,,BIS member central banks,annex,,33,33,1,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,4,,BIS Board of Directors,annex,,34,35,2,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,5,,BIS Management,annex,,36,38,3,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,6,,Net profit and its distribution,body,,39,43,5,bookmark,ok
+2010,bank,en,ar2010_bank_en.pdf,7,,Financial statements,annex,,44,103,60,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,1,,Contents,front,,3,8,6,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,2,,Letter of transmittal,body,,9,10,2,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,3,,Overview of the economic chapters,body,,11,14,4,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,4,I,Beyond the rescue: exiting intensive care and finishing the reforms,body,,15,29,15,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,5,II,From the emergency room to intensive care: theyear in retrospect,body,,30,43,14,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,6,III,Low interest rates: do the risks outweigh the rewards?,body,,44,54,11,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,7,IV,Post-crisis policy challenges in emerging marketeconomies,body,,55,66,12,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,8,V,Fiscal sustainability in the industrial countries: risks and challenges,body,,67,81,15,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,9,VI,The future of the financial sector,body,,82,96,15,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,10,VII,Macroprudential policy and addressing procyclicality,body,,97,110,14,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,11,,"Contents of Organisation, Activities and Financial statements",annex,,111,113,3,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,12,,Organisation of the BIS as at 31 March 2010,annex,,114,114,1,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,13,,The meetings programmes and the Basel Process,body,,115,117,3,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,14,,Activities of BIS-hosted groups in 2009/10,body,,118,133,16,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,15,,Research and statistics,body,,134,135,2,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,16,,Other central bank initiatives to which the BIS lends support,body,,136,137,2,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,17,,Financial services of the Bank,body,,138,140,3,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,18,,Representative Offices,body,,141,143,3,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,19,,Governance and management of the BIS,body,,144,144,1,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,20,,The General Meeting of BIS member central banks,annex,,145,145,1,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,21,,The BIS Board of Directors,annex,,145,145,1,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,22,,BIS member central banks,annex,,146,146,1,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,23,,BIS Board of Directors,annex,,147,148,2,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,24,,BIS Management,annex,,149,151,3,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,25,,Net profit and its distribution,body,,152,156,5,bookmark,ok
+2010,full,en,ar2010_full_en.pdf,26,,Financial statements,annex,,157,216,60,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,1,,The meetings programmes and the Basel Process,body,,2,5,4,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,2,,Activities of BIS-hosted groups in 2010/11,body,,6,23,18,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,3,,Research and statistics,body,,24,25,2,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,4,,Other central bank initiatives to which the BIS lends support,body,,26,26,1,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,5,,Financial services of the Bank,body,,27,29,3,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,6,,Representative Offices,body,,30,32,3,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,7,,The General Meeting of BIS member central banks,annex,,33,33,1,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,8,,The BIS Board of Directors,annex,,34,34,1,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,9,,BIS member central banks,annex,,35,35,1,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,10,,Board of Directors,annex,,36,36,1,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,11,,BIS Management,annex,,37,39,3,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,12,,Net profit and its distribution,body,,40,43,4,bookmark,ok
+2011,bank,en,ar2011_bank_en.pdf,13,,Financial statements,annex,,44,113,70,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,1,,Contents,front,,3,8,6,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,2,,Letter of transmittal,body,,9,10,2,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,3,,Overview of the economic chapters,body,,11,14,4,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,4,I,Building a stable future,body,,15,31,17,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,5,II,Building new foundations for sustainable growth,body,,32,46,15,bookmark,ok-child-page
+2011,full,en,ar2011_full_en.pdf,6,III,The risks of international imbalances: beyond current accounts,body,,47,65,19,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,7,IV,Monetary policy challenges ahead,body,,66,77,12,bookmark,ok-child-page
+2011,full,en,ar2011_full_en.pdf,8,V,"Financial regulatory reform: accomplishments, pitfalls, prospects",body,,78,96,19,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,9,VI,Closing data gaps to enhance systemic risk measurement,body,,97,112,16,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,10,,"Contents of Organisation, Activities and Financial statements",annex,,113,116,4,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,11,,The meetings programmes and the Basel Process,body,,117,120,4,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,12,,Activities of BIS-hosted groups in 2010/11,body,,121,138,18,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,13,,Research and statistics,body,,139,140,2,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,14,,Other central bank initiatives to which the BIS lends support,body,,141,141,1,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,15,,Financial services of the Bank,body,,142,144,3,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,16,,Representative Offices,body,,145,147,3,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,17,,The General Meeting of BIS member central banks,annex,,148,148,1,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,18,,The BIS Board of Directors,annex,,149,149,1,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,19,,BIS member central banks,annex,,150,150,1,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,20,,Board of Directors,annex,,151,151,1,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,21,,BIS Management,annex,,152,154,3,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,22,,Net profit and its distribution,body,,155,158,4,bookmark,ok
+2011,full,en,ar2011_full_en.pdf,23,,Financial statements,annex,,159,228,70,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2012,annex,,1,1,1,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,2,,"The BIS: mission, activities, governance and financial results",body,,2,36,35,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,3,,BIS member central banks,annex,,37,37,1,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,4,,Board of Directors,annex,,38,45,8,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,5,,Financial statements,annex,,46,111,66,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,6,,Independent auditor’s report,annex,,112,112,1,bookmark,ok
+2012,bank,en,ar2012_bank_en.pdf,7,,Five-year graphical summary,annex,,113,115,3,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,1,,82nd Annual Report,front,,1,2,2,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,2,,Contents,front,,3,6,4,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,3,,Letter of transmittal,body,,7,8,2,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,4,,Overview of the economic chapters,body,,9,10,2,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,5,I,Breaking the vicious cycles,body,,11,19,9,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,6,II,The year in retrospect,body,,20,30,11,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,7,III,Rebalancing growth,body,,31,43,13,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,8,IV,The limits of monetary policy,body,,44,59,16,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,9,V,Restoring fiscal sustainability,body,,60,73,14,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,10,VI,Post-crisis evolution of the banking sector,body,,74,99,26,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,11,,Organisation of the BIS as at 31 March 2012,annex,,100,100,1,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,12,,"The BIS: mission, activities, governance and financial results",body,,101,135,35,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,13,,BIS member central banks,annex,,136,136,1,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,14,,Board of Directors,annex,,137,144,8,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,15,,Financial statements,annex,,145,210,66,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,16,,Independent auditor’s report,annex,,211,211,1,bookmark,ok
+2012,full,en,ar2012_full_en.pdf,17,,Five-year graphical summary,annex,,212,214,3,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2013,annex,,1,1,1,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,2,,"The BIS: mission, activities, governance and financial results",body,,2,34,33,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,3,,BIS member central banks,annex,,35,35,1,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,4,,Board of Directors,annex,,36,43,8,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,5,,Financial statements,annex,,44,111,68,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,6,,Independent auditor’s report,annex,,112,112,1,bookmark,ok
+2013,bank,en,ar2013_bank_en.pdf,7,,Five-year graphical summary,annex,,113,115,3,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,1,,83rd Annual Report,front,,1,2,2,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,2,,Content,front,,3,6,4,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,3,,Letter of transmittal,body,,7,8,2,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,4,,Overview of the economic chapters,body,,9,10,2,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,5,I,Making the most of borrowed time,body,,11,18,8,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,6,II,The year in retrospect,body,,19,32,14,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,7,III,Removing the roadblocks to growth,body,,33,43,11,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,8,IV,Fiscal sustainability: where do we stand?,body,,44,57,14,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,9,V,The road to a more resilient banking sector,body,,58,71,14,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,10,VI,Monetary policy at the crossroads,body,,72,89,18,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,11,,Organisation of the BIS as at 31 March 2013,annex,,90,90,1,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,12,,"The BIS: mission, activities, governance and financial results",body,,91,123,33,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,13,,BIS member central banks,annex,,124,124,1,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,14,,Board of Directors,annex,,125,132,8,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,15,,Financial statements,annex,,133,200,68,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,16,,Independent auditor’s report,annex,,201,201,1,bookmark,ok
+2013,full,en,ar2013_full_en.pdf,17,,Five-year graphical summary,annex,,202,204,3,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2014,annex,,1,1,1,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,2,,The meetings programmes and the Basel Process,body,,2,4,3,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,3,,Activities of BIS-hosted committees and the FSI in 2013/14,body,,5,18,14,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,4,,Activities of BIS-hosted associations in 2013/14,body,,19,27,9,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,5,,"Economic analysis, research and statistics",body,,28,29,2,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,6,,Cooperation with other central bank initiatives,body,,30,32,3,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,7,,Representative Offices,body,,30,32,3,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,8,,Financial services of the Bank,body,,33,34,2,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,9,,Governance and management of the BIS,body,,35,35,1,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,10,,BIS member central banks,annex,,36,36,1,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,11,,Board of Directors,annex,,37,39,3,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,12,,Net profit and its distribution,body,,40,43,4,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,13,,Financial statements,annex,,44,117,74,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,14,,Independent auditor’s report,annex,,118,118,1,bookmark,ok
+2014,bank,en,ar2014_bank_en.pdf,15,,Five-year graphical summary,annex,,119,119,1,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,1,,Contents,front,,3,6,4,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,2,,Letter of transmittal,body,,7,8,2,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,3,,Overview of the economic chapters,body,,9,12,4,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,4,I,In search of a new compass,body,,13,28,16,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,5,II,Global financial markets under the spell of monetary policy,body,,29,46,18,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,6,III,Growth and inflation: drivers and prospects,body,,47,70,24,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,7,IV,Debt and the financial cycle: domestic and global,body,,71,90,20,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,8,V,Monetary policy struggles to normalise,body,,91,108,18,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,9,VI,The financial system at a crossroads,body,,109,135,27,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,10,,Organisation of the BIS as at 31 March 2014,annex,,136,136,1,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,11,,The meetings programmes and the Basel Process,body,,137,139,3,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,12,,Activities of BIS-hosted committees and the FSI in 2013/14,body,,140,153,14,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,13,,Activities of BIS-hosted associations in 2013/14,body,,154,162,9,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,14,,"Economic analysis, research and statistics",body,,163,164,2,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,15,,Cooperation with other central bank initiatives,body,,165,167,3,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,16,,Representative Offices,body,,165,167,3,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,17,,Financial services of the Bank,body,,168,169,2,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,18,,Governance and management of the BIS,body,,170,170,1,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,19,,BIS member central banks,annex,,171,171,1,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,20,,Board of Directors,annex,,172,174,3,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,21,,Net profit and its distribution,body,,175,178,4,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,22,,Financial statements,annex,,179,252,74,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,23,,Independent auditor’s report,annex,,253,253,1,bookmark,ok
+2014,full,en,ar2014_full_en.pdf,24,,Five-year graphical summary,annex,,254,256,3,bookmark,ok
+2015,bank,en,ar2015_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2015,body,,1,39,39,bookmark,ok
+2015,bank,en,ar2015_bank_en.pdf,2,,Financial statements,annex,,40,112,73,bookmark,ok
+2015,bank,en,ar2015_bank_en.pdf,3,,Independent auditor’s report,annex,,113,113,1,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,1,,85th Annual Report - 1 April 2014 - 31 March 2015,front,,1,2,2,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,2,,Contents,front,,3,6,4,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,3,,Letter of transmittal,body,,7,7,1,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,4,,Overview of the economic chapters,body,,8,10,3,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,5,I,Is the unthinkable becoming routine?,body,,11,27,17,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,6,II,Global financial markets remain dependent on central banks,body,,28,46,19,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,7,III,When the financial becomes real,body,,47,65,19,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,8,IV,Another year of monetary policy accommodation,body,,66,83,18,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,9,V,The international monetary and financial system,body,,84,101,18,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,10,VI,Old and new risks in the financial landscape,body,,102,120,19,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,11,,Statistical Annex,annex,,121,131,11,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,12,,Organisation of the BIS as at 31 March 2015,annex,,132,132,1,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,13,,"The BIS: mission, activities, governance and financial results",body,,133,161,29,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,14,,BIS member central banks,annex,,162,162,1,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,15,,Board of Directors,annex,,163,168,6,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,16,,Five-year graphical summary,annex,,169,170,2,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,17,,Financial statements,annex,,171,242,72,bookmark,ok
+2015,full,en,ar2015_full_en.pdf,18,,Independent auditor’s report,annex,,243,243,1,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2016,annex,,1,1,1,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,2,,"The BIS: mission, activities, governance and financial results",body,,2,32,31,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,3,,BIS member central banks,annex,,33,33,1,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,4,,Board of Directors,annex,,34,39,6,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,5,,Five-year graphical summary,annex,,40,40,1,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,6,,Independent auditor,annex,,41,41,1,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,7,,Financial statements,annex,,42,112,71,bookmark,ok
+2016,bank,en,ar2016_bank_en.pdf,8,,Independent auditor’s report,annex,,113,115,3,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,1,,Contents,front,,3,5,3,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,2,,Graphs,front,,6,6,1,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,3,,Tables,front,,7,8,2,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,4,,Letter of transmittal,body,,9,10,2,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,5,,Overview of the economic chapters,body,,11,14,4,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,6,I,When the future becomes today,body,,15,32,18,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,7,II,Global financial markets: between uneasy calm and turbulence,body,,33,50,18,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,8,III,The global economy: realignment under way?,body,,51,70,20,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,9,IV,"Monetary policy: more accommodation, less room",body,,71,90,20,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,10,V,Towards a financial stability-oriented fiscal policy,body,,91,110,20,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,11,VI,The financial sector: time to move on,body,,111,130,20,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,12,,Statistical Annex,annex,,131,143,13,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,13,,Organisation of the BIS as at 31 March 2016,annex,,144,144,1,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,14,,"The BIS: mission, activities, governance and financial results",body,,145,175,31,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,15,,BIS member central banks,annex,,176,176,1,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,16,,Board of Directors,annex,,177,182,6,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,17,,Five-year graphical summary,annex,,183,184,2,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,18,,Financial statements,annex,,185,255,71,bookmark,ok
+2016,full,en,ar2016_full_en.pdf,19,,Independent auditor’s report,annex,,256,258,3,bookmark,ok
+2017,bank,en,ar2017_bank_en.pdf,1,,Organisation of the BIS as at 31 March 2017,annex,,1,1,1,bookmark,ok
+2017,bank,en,ar2017_bank_en.pdf,2,,"The BIS: mission, activities, governance and financial results",body,,2,39,38,bookmark,ok
+2017,bank,en,ar2017_bank_en.pdf,3,,Independent auditor,annex,,40,41,2,bookmark,ok
+2017,bank,en,ar2017_bank_en.pdf,4,,Financial statements,annex,,42,112,71,bookmark,ok
+2017,bank,en,ar2017_bank_en.pdf,5,,Independent auditor’s report,annex,,113,115,3,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,1,,Contents,front,,3,5,3,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,2,,Graphs,front,,6,6,1,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,3,,Tables,front,,7,8,2,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,4,,Letter of transmittal,body,,9,10,2,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,5,,Overview of the economic chapters,body,,11,14,4,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,6,I,Towards resilient growth,body,,15,30,16,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,7,II,Political shocks reorient markets,body,,31,48,18,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,8,III,"The global economy: maturing recoveries, turning financial cycles?",body,,49,66,18,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,9,IV,Monetary policy: inching towards normalisation,body,,67,86,20,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,10,V,The financial sector – preparing for the future,body,,87,104,18,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,11,VI,Understanding globalisation,body,,105,132,28,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,12,,Statistical Annex,annex,,133,145,13,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,13,,Organisation of the BIS as at 31 March 2017,annex,,146,146,1,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,14,,"The BIS: mission, activities, governance and financial results",body,,147,175,29,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,15,,BIS member central banks,annex,,176,177,2,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,16,,Board of Directors,annex,,178,183,6,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,17,,Five-year graphical summary,annex,,184,186,3,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,18,,Financial statements,annex,,187,257,71,bookmark,ok
+2017,full,en,ar2017_full_en.pdf,19,,Independent auditor’s report,annex,,258,260,3,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,1,,Annual Economic Report,front,,1,6,6,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,2,,Graph,front,,7,7,1,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,3,,Tables,front,,8,10,3,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,4,,Annual Economic Report 2018: Editorial,body,,11,18,8,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,5,I,A stronger expansion: how to make it last,body,,19,42,24,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,6,II,Monetary policy: a narrow normalisation path,body,,43,60,18,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,7,III,The financial sector: post-crisis adjustment and pressure points,body,,61,80,20,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,8,IV,Moving forward with macroprudential frameworks,body,,81,108,28,bookmark,ok
+2018,aer,en,ar2018_aer_en.pdf,9,V,Cryptocurrencies: looking beyond the hype,body,,109,134,26,bookmark,ok
+2019,aer,en,ar2019_aer_en.pdf,1,,Graphs,front,,5,8,4,bookmark,ok
+2019,aer,en,ar2019_aer_en.pdf,2,,Tables,front,,5,8,4,bookmark,ok
+2019,aer,en,ar2019_aer_en.pdf,3,,Annual Economic Report 2019: Editorial,body,,9,14,6,bookmark,ok
+2019,aer,en,ar2019_aer_en.pdf,4,I,No clear skies yet,body,,15,44,30,bookmark,ok
+2019,aer,en,ar2019_aer_en.pdf,5,II,"Monetary policy frameworks in EMEs: inflation targeting, the exchange rate and financial stability",body,,45,68,24,bookmark,ok
+2019,aer,en,ar2019_aer_en.pdf,6,III,Big tech in finance: opportunities and risks,body,,69,94,26,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,1,,Foreword by the BIS General Manager,body,,2,3,2,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,2,,Innovation BIS2025,body,,4,5,2,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,3,,The global bank for central banks,body,,6,7,2,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,4,,Promoting global monetary and financial stability,body,,8,23,16,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,5,,Promoting international cooperation,body,,24,34,11,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,6,,Financial results and profit allocation,body,,35,38,4,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,7,,Governance and organisation,body,,39,47,9,bookmark,ok
+2019,bank,en,ar2019_bank_en.pdf,8,,Financial statements,annex,,48,88,41,bookmark,ok
+2020,aer,en,ar2020_aer_en.pdf,1,,Graphs,front,,7,10,4,bookmark,ok
+2020,aer,en,ar2020_aer_en.pdf,2,,Tables,front,,7,10,4,bookmark,ok
+2020,aer,en,ar2020_aer_en.pdf,3,,Annual Economic Report 2020: Editorial,body,,11,20,10,bookmark,ok
+2020,aer,en,ar2020_aer_en.pdf,4,I,A global sudden stop,body,,21,56,36,bookmark,ok
+2020,aer,en,ar2020_aer_en.pdf,5,II,A monetary lifeline: central banks’ crisis response,body,,57,86,30,bookmark,ok
+2020,aer,en,ar2020_aer_en.pdf,6,III,Central banks and payments in the digital era,body,,87,118,32,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,1,,Foreword by the BIS General Manager,body,,5,10,6,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,2,1,Looking forward and back,body,,11,16,6,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,3,2,Promoting global monetary and financial stability,body,,17,60,44,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,4,3,Promoting international cooperation,body,,61,86,26,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,5,4,Financial results and profit allocation,body,,87,94,8,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,6,5,Governance and organisation,body,,95,124,30,bookmark,ok
+2020,bank,en,ar2020_bank_en.pdf,7,6,Financial statements,annex,,125,206,82,bookmark,ok
+2021,aer,en,ar2021_aer_en.pdf,1,,Graphs,front,,7,10,4,bookmark,ok
+2021,aer,en,ar2021_aer_en.pdf,2,,Tables,front,,7,10,4,bookmark,ok
+2021,aer,en,ar2021_aer_en.pdf,3,,A bumpy pandexit,body,,11,20,10,bookmark,ok
+2021,aer,en,ar2021_aer_en.pdf,4,I,Covid and beyond,body,,21,58,38,bookmark,ok
+2021,aer,en,ar2021_aer_en.pdf,5,II,The distributional footprint of monetary policy,body,,59,84,26,bookmark,ok
+2021,aer,en,ar2021_aer_en.pdf,6,III,CBDCs: an opportunity for the monetary system,body,,85,118,34,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,1,,Foreword by the General Manager,body,,5,12,8,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,2,1,Promoting global monetary and financial stability,body,,13,20,8,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,3,2,In-depth analysis and insights,body,,21,36,16,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,4,3,Promoting international cooperation,body,,37,68,32,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,5,4,The bank for central banks,body,,69,80,12,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,6,5,Fostering innovation,body,,81,94,14,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,7,6,Commitment to our values,body,,95,112,18,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,8,7,Governance and organisation,body,,113,130,18,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,9,8,Financial results and profit allocation,body,,131,140,10,bookmark,ok
+2021,bank,en,ar2021_bank_en.pdf,10,,Financial statements,annex,,141,223,83,bookmark,ok
+2022,aer,en,ar2022_aer_en.pdf,1,,Graphs,front,,7,7,1,bookmark,ok
+2022,aer,en,ar2022_aer_en.pdf,2,,Tables,front,,8,10,3,bookmark,ok
+2022,aer,en,ar2022_aer_en.pdf,3,,No respite,body,,11,20,10,bookmark,ok
+2022,aer,en,ar2022_aer_en.pdf,4,I,"Old challenges, new shocks",body,,21,60,40,bookmark,ok
+2022,aer,en,ar2022_aer_en.pdf,5,II,Inflation: a look under the hood,body,,61,94,34,bookmark,ok
+2022,aer,en,ar2022_aer_en.pdf,6,III,The future monetary system,body,,95,138,44,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,1,,Foreword by the General Manager,body,,6,13,8,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,2,1,Promoting global monetary and financial stability,body,,14,25,12,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,3,2,In-depth analysis and insights,body,,26,45,20,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,4,3,Promoting international cooperation,body,,46,85,40,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,5,4,The bank for central banks,body,,86,97,12,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,6,5,Fostering innovation,body,,98,111,14,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,7,6,The way we work,body,,112,129,18,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,8,7,Governance and organisation,body,,130,147,18,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,9,8,Financial results and profit allocation,body,,148,155,8,bookmark,ok
+2022,bank,en,ar2022_bank_en.pdf,10,,Annex – Financial statements,annex,,156,242,87,bookmark,ok
+2023,aer,en,ar2023_aer_en.pdf,1,,Graphs,front,,7,7,1,bookmark,ok
+2023,aer,en,ar2023_aer_en.pdf,2,,Tables,front,,8,10,3,bookmark,ok
+2023,aer,en,ar2023_aer_en.pdf,3,,A tale of three journeys,body,,11,20,10,bookmark,ok
+2023,aer,en,ar2023_aer_en.pdf,4,I,Navigating the disinflation journey,body,,21,60,40,bookmark,ok
+2023,aer,en,ar2023_aer_en.pdf,5,II,Monetary and fiscal policy: safeguarding stability and trust,body,,61,104,44,bookmark,ok
+2023,aer,en,ar2023_aer_en.pdf,6,III,"Blueprint for the future monetary system: improving the old, enabling the new",body,,105,142,38,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,1,,Foreword by the General Manager,body,,5,12,8,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,2,1,Promoting global monetary and financial stability,body,,13,22,10,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,3,2,In-depth analysis and insights,body,,23,44,22,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,4,3,Promoting international cooperation,body,,45,86,42,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,5,4,The bank for central banks,body,,87,100,14,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,6,5,Fostering innovation,body,,101,116,16,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,7,6,The way we work,body,,117,134,18,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,8,7,Governance and organisation,body,,135,152,18,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,9,8,Financial results and profit allocation,body,,153,160,8,bookmark,ok
+2023,bank,en,ar2023_bank_en.pdf,10,,Annex | Financial statements,annex,,161,249,89,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,1,,BIS Annual Economic Report 2024,body,,1,10,10,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,2,I,Laying a robust macro-financial foundation for the future,body,,1,10,10,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,3,,Introduction,body,,11,17,7,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,4,,The year under review,body,,11,17,7,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,5,,The AI wave,body,,18,60,43,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,6,II,Monetary policy in the 21st century: lessons learned and challenges ahead,body,,61,110,50,bookmark,ok
+2024,aer,en,ar2024_aer_en.pdf,7,III,Artificial intelligence and the economy: implications for central banks,body,,111,150,40,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,1,,Foreword by the General Manager,body,,5,12,8,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,2,1,— Promoting global monetary and financial stability,body,,13,22,10,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,3,2,— In-depth analysis and insights,body,,23,44,22,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,4,3,— Promoting international cooperation,body,,45,88,44,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,5,4,— The bank for central banks,body,,89,102,14,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,6,5,— Fostering innovation,body,,103,120,18,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,7,6,— The way we work,body,,121,142,22,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,8,7,— Governance and organisation,body,,143,162,20,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,9,8,— Financial results and profit allocation,body,,163,170,8,bookmark,ok
+2024,bank,en,ar2024_bank_en.pdf,10,,Annex — Financial statements,annex,,171,260,90,bookmark,ok
+2025,aer,en,ar2025_aer_en.pdf,1,,Graphs,front,,7,10,4,bookmark,ok
+2025,aer,en,ar2025_aer_en.pdf,2,,At a crossroads: policy challenges in a shifting world,body,,11,16,6,bookmark,ok
+2025,aer,en,ar2025_aer_en.pdf,3,I,Sustaining stability amid uncertainty and fragmentation,body,,17,56,40,bookmark,ok
+2025,aer,en,ar2025_aer_en.pdf,4,II,Financial conditions in a changing global financial system,body,,57,86,30,bookmark,ok
+2025,aer,en,ar2025_aer_en.pdf,5,III,The next-generation monetary and financial system,body,,87,126,40,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,1,,Annual Report 2024/25,front,,3,4,2,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,2,,Foreword by the General Manager,body,,5,7,3,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,3,,The year in numbers 2024/25*,body,,8,12,5,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,4,1,Promoting global monetary and financial stability,body,,13,18,6,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,5,,Report: Delivering Innovation BIS 2025,body,,19,46,28,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,6,2,In-depth analysis and insights,body,,47,66,20,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,7,3,Promoting international cooperation,body,,67,102,36,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,8,4,The bank for central banks,body,,103,116,14,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,9,5,Exploring public goods for central banks through digital innovation,body,,117,128,12,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,10,6,The way we work,body,,129,146,18,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,11,7,Governance and organisation,body,,147,164,18,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,12,8,Financial results and profit allocation,body,,165,170,6,bookmark,ok
+2025,bank,en,ar2025_bank_en.pdf,13,,Annex – Financial statements,annex,,171,262,92,bookmark,ok
+2026,aer,en,ar2026_aer_en.pdf,1,,Contents,front,,5,7,3,bookmark,ok
+2026,aer,en,ar2026_aer_en.pdf,2,,Conventions,front,,8,10,3,bookmark,ok
+2026,aer,en,ar2026_aer_en.pdf,3,,From resilience to robustness?,body,,11,16,6,bookmark,ok
+2026,aer,en,ar2026_aer_en.pdf,4,I,Progress and peril,body,,17,50,34,bookmark,ok
+2026,aer,en,ar2026_aer_en.pdf,5,II,High public debt and shifting financial markets: challenges for central banks,body,,51,86,36,bookmark,ok
+2026,aer,en,ar2026_aer_en.pdf,6,III,Anchoring trust in money: innovation beyond stablecoins,body,,87,133,47,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,1,,Annual Report 2025/26,front,,3,4,2,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,2,,Foreword by the General Manager,body,,5,7,3,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,3,,The BIS in numbers,body,,8,14,7,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,4,1,Promoting global monetary and financial stability,body,,15,20,6,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,5,2,In-depth analysis and insights,body,,21,34,14,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,6,3,Promoting international cooperation,body,,35,58,24,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,7,4,Banking services,body,,59,68,10,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,8,5,Exploring public goods for central banks through digital innovation,body,,69,78,10,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,9,6,"Governance, oversight and institutional developments",body,,79,102,24,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,10,7,Financial results and profit allocation,body,,103,108,6,bookmark,ok
+2026,bank,en,ar2026_bank_en.pdf,11,,Annex – Financial statements,annex,,109,200,92,bookmark,ok
