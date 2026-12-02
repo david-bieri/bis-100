@@ -468,7 +468,30 @@ def chapters_from_bookmarks(doc):
                 out.append(j)
         return out
 
+    def ancestors(i):
+        out, lvl = [], toc[i][0]
+        for j in range(i - 1, -1, -1):
+            if toc[j][0] < lvl:
+                out.append(j)
+                lvl = toc[j][0]
+        return out[::-1]   # outermost first
+
     picked = [i for i in range(n) if toc[i][0] == level and eff[i] >= 1]
+    # several roots (2018 extract: "Annual Report" and "Financial statements"): entries under an
+    # annex-type root collapse into that root, and a root that opens before its first child keeps
+    # its opening pages (title, foreword, contents) as their own block
+    roots = [i for i in range(n) if toc[i][0] == 1 and eff[i] >= 1]
+    if level > 1 and len(roots) >= 2 and any(kind_of(" ".join(toc[i][1].split())) == "annex" for i in roots):
+        new = []
+        for i in picked:
+            anc = [a for a in ancestors(i) if eff[a] >= 1]
+            top_annex = next((a for a in anc if kind_of(" ".join(toc[a][1].split())) == "annex"), None)
+            j = top_annex if top_annex is not None else i
+            if top_annex is None and anc and eff[anc[0]] < eff[i] and anc[0] not in new:
+                new.append(anc[0])
+            if j not in new:
+                new.append(j)
+        picked = new
     for _ in range(2):  # expand long blocks, at most two levels down
         starts = sorted(eff[i] for i in picked)
         new = []
@@ -493,6 +516,17 @@ def chapters_from_bookmarks(doc):
         no, t2 = (m.group(1), m.group(2)) if m and len(m.group(2)) > 3 else ("", t)
         rows.append({"no": no, "title": t2, "printed": "", "idx": eff[i] - 1,
                      "check": "ok" if toc[i][2] >= 1 else "ok-child-page"})
+    rows.sort(key=lambda r: r["idx"])
+    for k, r in enumerate(list(rows)):
+        if kind_of(r["title"]) != "front":
+            continue
+        end = rows[k + 1]["idx"] if k + 1 < len(rows) else doc.page_count
+        for pno in range(r["idx"] + 1, end):
+            head = " ".join(doc[pno].get_text().split()[:6])
+            m = re.match(r"^(Foreword( by the [A-Z][\w ]*?(General Manager|Chair(man)?|President))?|Introduction|Overview)\b", head)
+            if m and not any(x["idx"] == pno for x in rows):
+                rows.append({"no": "", "title": m.group(0), "printed": "", "idx": pno, "check": "ok-heading"})
+                break
     rows.sort(key=lambda r: r["idx"])
     first_body = next((r["idx"] for r in rows if kind_of(r["title"]) == "body"), 0)
     rows = [r for r in rows if not (kind_of(r["title"]) == "front" and r["idx"] > first_body)]

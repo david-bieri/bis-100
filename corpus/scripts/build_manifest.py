@@ -319,7 +319,8 @@ def ordinal_in(text):
 
 
 # fetched from the fallback URL of its list (corpus-notes 2026-12-02)
-KNOWN_FALLBACK = {"raw/2008/ar2008_full_en.pdf"}
+KNOWN_FALLBACK = {"raw/2008/ar2008_full_en.pdf",
+                  "raw/2018/ar2018_bank_en.pdf"}  # bis.org blocked the 2026-12-02 refetch
 
 
 def fetch_sources(root: Path):
@@ -327,7 +328,8 @@ def fetch_sources(root: Path):
     order the corpus was built. The 2008-17 activities extracts were fetched under their
     _full_ name (download_list.csv) and renamed _bank_ on 2026-12-02."""
     order = ["manifest.csv", "download_list.csv", "download_gaps.csv", "download_gaps_wayback.csv",
-             "download_gaps_2008_2017.csv", "download_french_1932_1960.csv"]
+             "download_gaps_2008_2017.csv", "download_french_1932_1960.csv",
+             "download_fix_2018.csv"]
     src = {}
     for name in order:
         f = root / name

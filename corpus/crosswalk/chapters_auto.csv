@@ -1435,6 +1435,14 @@ year,part,lang,file,seq,chapter_no,chapter_title,kind,printed_page,first_page,la
 2018,aer,en,ar2018_aer_en.pdf,7,III,The financial sector: post-crisis adjustment and pressure points,body,,61,80,20,bookmark,ok
 2018,aer,en,ar2018_aer_en.pdf,8,IV,Moving forward with macroprudential frameworks,body,,81,108,28,bookmark,ok
 2018,aer,en,ar2018_aer_en.pdf,9,V,Cryptocurrencies: looking beyond the hype,body,,109,134,26,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,1,,Annual Report,front,,3,4,2,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,2,,Foreword by the BIS General Manager,body,,5,9,5,bookmark,ok-heading
+2018,bank,en,ar2018_bank_en.pdf,3,,The bank for central banks,body,,10,39,30,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,4,,Collaborative activities,body,,40,51,12,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,5,,Financial results and profit allocation,body,,52,59,8,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,6,,Governance and organisation,body,,60,73,14,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,7,,Financial statements,annex,,74,77,4,bookmark,ok
+2018,bank,en,ar2018_bank_en.pdf,8,,Financial statements,annex,,78,152,75,bookmark,ok
 2019,aer,en,ar2019_aer_en.pdf,1,,Graphs,front,,5,8,4,bookmark,ok
 2019,aer,en,ar2019_aer_en.pdf,2,,Tables,front,,5,8,4,bookmark,ok
 2019,aer,en,ar2019_aer_en.pdf,3,,Annual Economic Report 2019: Editorial,body,,9,14,6,bookmark,ok
