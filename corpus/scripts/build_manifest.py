@@ -7,8 +7,12 @@ Two modes:
                 with bytes, SHA-256, page count, PDF producer/creation date, the source URL
                 (and fallback URL) taken from the fetch lists that brought it in, and a
                 title-page identity check (is it the BIS report of that year?). Writes
-                manifest_full.csv and manifest_full.json. Page counts and the identity check
-                need PyMuPDF; without it those columns are left empty.
+                manifest.csv and manifest.json (the canonical manifest named in README,
+                CLAUDE.md and DECISIONS), plus manifest_full.csv/.json as identical copies.
+                Files set aside under raw/ (*.pdf.excluded) are listed too, status "excluded".
+                Page counts and the identity check need PyMuPDF; without it they are carried
+                over from the previous manifest for any file whose SHA-256 is unchanged, so
+                the script also runs in a shell without PyMuPDF (e.g. Git Bash).
 
   --scrape      read bis.org's listings (needs a machine that can reach www.bis.org) and
                 write manifest_scrape.csv, download_list.csv and listing_report.txt.
@@ -337,7 +341,7 @@ def fetch_sources(root: Path):
             continue
         for r in csv.DictReader(open(f, encoding="utf-8")):
             path = (r.get("local_path") or r.get("file") or "").replace("\\", "/")
-            url = r.get("url") or ""
+            url = r.get("url") or r.get("source_url") or ""
             if not path or not url:
                 continue
             m = NAME.search(path)
@@ -348,6 +352,7 @@ def fetch_sources(root: Path):
 
 
 def pdf_facts(path: Path):
+    """pages, producer, creation date and the first pages' text; {} without PyMuPDF."""
     try:
         import pymupdf
     except ImportError:
@@ -355,7 +360,7 @@ def pdf_facts(path: Path):
             import fitz as pymupdf
         except ImportError:
             return {}
-    with pymupdf.open(path) as doc:
+    with pymupdf.open(path, filetype="pdf") as doc:
         head = " ".join(doc[i].get_text() for i in range(min(8, doc.page_count)))
         md = doc.metadata or {}
         clean = lambda v: re.sub(r"[\x00-\x1f\x7f]", "", v or "").strip()
@@ -370,22 +375,46 @@ def inventory(args):
     ex = root / "crosswalk" / "exclude.csv"
     if ex.exists():
         excluded = {r["file"]: r["reason"] for r in csv.DictReader(open(ex, encoding="utf-8"))}
+    # previous inventory, by SHA-256: lets a run without PyMuPDF keep pages and title check
+    prev = {}
+    for name in ("manifest_full.csv", "manifest.csv"):  # the fuller inventory wins
+        f = root / name
+        if f.exists():
+            for r in csv.DictReader(open(f, encoding="utf-8")):
+                if r.get("sha256") and r.get("pages"):
+                    prev.setdefault(r["sha256"], r)
     rows = []
-    for pdf in sorted((root / "raw").rglob("*.pdf")):
+    raw = root / "raw"
+    files = sorted(set(raw.rglob("*.pdf")) | set(raw.rglob("*.pdf.excluded")))
+    for pdf in files:
         rel = pdf.relative_to(root).as_posix()
+        set_aside = pdf.name.endswith(".excluded")
         m = NAME.search(pdf.name)
         year, part, lang = (int(m.group(1)), m.group(2), m.group(3)) if m else (None, "", "")
+        if set_aside and year is None:
+            y = re.search(r"(?<!\d)(19[3-9]\d|20[0-2]\d)(?!\d)", rel)
+            year = int(y.group(1)) if y else None
         data = pdf.read_bytes()
+        sha = hashlib.sha256(data).hexdigest()
         facts = pdf_facts(pdf)
         head = facts.pop("head", "")
+        old = prev.get(sha, {}) if not facts else {}
+        if old:
+            pg = old.get("pages", "")
+            facts = {"pages": int(pg) if str(pg).isdigit() else pg, "pdf_producer": old.get("pdf_producer", ""),
+                     "pdf_created": old.get("pdf_created", "")}
         url, fallback, listname = src.get(rel, ("", "", ""))
         if rel in KNOWN_FALLBACK and fallback:
             url, fallback = fallback, url
         n = ordinal_in(head) if head else None
         bis = bool(re.search(r"international\s*settlements|r[èe]glements\s*internationaux",
                              re.sub(r"(?<=\w) (?=\w)", "", head), re.I)) if head else None
-        if not head:
-            check = ""
+        if set_aside:
+            check = old.get("title_check", "") if old else ""
+            if not check and head:
+                check = "NOT BIS" if not bis else "set aside"
+        elif not head:
+            check = old.get("title_check", "") if old else ""
         elif not bis:
             check = "NOT BIS"
         elif year and year >= 2018:
@@ -394,23 +423,28 @@ def inventory(args):
             check = "ordinal not read"
         else:
             check = "ok" if n == year - 1930 else f"ordinal {n} != {year - 1930}"
-        status = "excluded" if pdf.name in excluded else ("ok" if check in ("ok", "ordinal not read", "") else "check")
+        status = ("excluded" if set_aside or pdf.name in excluded
+                  else "ok" if check in ("ok", "ordinal not read", "") else "check")
+        note = excluded.get(pdf.name, "")
+        if set_aside and not note:
+            note = "set aside under raw/ (not a BIS report); safe to delete"
         rows.append({
-            "year": year, "ordinal": ordinal(year - 1930) if year else "", "part": part, "lang": lang,
+            "year": year, "ordinal": ordinal(year - 1930) if year and not set_aside else "", "part": part, "lang": lang,
             "file": rel, "bytes": len(data), "pages": facts.get("pages", ""),
-            "sha256": hashlib.sha256(data).hexdigest(),
+            "sha256": sha,
             "pdf_producer": facts.get("pdf_producer", ""), "pdf_created": facts.get("pdf_created", ""),
             "source_url": url, "fallback_url": fallback,
             "source_kind": ("wayback" if "web.archive.org" in url else "bis.org" if url else "unknown"),
             "fetch_list": listname, "title_check": check, "status": status,
-            "note": excluded.get(pdf.name, ""),
+            "note": note,
         })
     cols = list(rows[0].keys())
-    with open(root / "manifest_full.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols)
-        w.writeheader()
-        w.writerows(rows)
-    (root / "manifest_full.json").write_text(json.dumps(rows, indent=1), encoding="utf-8")
+    for stem in ("manifest", "manifest_full"):
+        with open(root / f"{stem}.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=cols)
+            w.writeheader()
+            w.writerows(rows)
+        (root / f"{stem}.json").write_text(json.dumps(rows, indent=1), encoding="utf-8")
     years_en = {r["year"] for r in rows if r["lang"] == "en" and r["part"] in ("full", "aer") and r["status"] == "ok"}
     miss = [y for y in range(1931, max(years_en) + 1) if y not in years_en]
     print(f"{len(rows)} files; English whole-report years {len(years_en)} (missing: {miss or 'none'}); "

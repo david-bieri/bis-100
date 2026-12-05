@@ -7,7 +7,8 @@ Research repository for *Serial Reinvention: A Centenary History of the Bank for
 ```
 proposal/          LaTeX book proposal, figures, appendix tables
 corpus/
-  manifest.csv     one row per fetched file: year, part, URL, pages, SHA-256, fetch time
+  manifest.csv     one row per file under raw/ (python corpus/scripts/build_manifest.py --out corpus):
+                   year, part, lang, bytes, pages, SHA-256, source + fallback URL, title check, status
   manifest.json    same, machine-readable
   raw/<year>/      original PDFs as downloaded (gitignored; see docs/corpus-notes.md to rebuild)
   text/            extracted text and the paragraph table (gitignored, derived)

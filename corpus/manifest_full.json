@@ -2451,6 +2451,25 @@
   "note": ""
  },
  {
+  "year": 2018,
+  "ordinal": "",
+  "part": "",
+  "lang": "",
+  "file": "raw/2018/ecb_wp3266_not_bis.pdf.excluded",
+  "bytes": 4141247,
+  "pages": "",
+  "sha256": "01c677d52edea22f3b714d994ecf5c63f4e818f3bab4afae532e7c08737e1ef6",
+  "pdf_producer": "",
+  "pdf_created": "",
+  "source_url": "",
+  "fallback_url": "",
+  "source_kind": "unknown",
+  "fetch_list": "",
+  "title_check": "",
+  "status": "excluded",
+  "note": "set aside under raw/ (not a BIS report); safe to delete"
+ },
+ {
   "year": 2019,
   "ordinal": "89th",
   "part": "aer",
